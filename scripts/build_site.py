@@ -295,6 +295,8 @@ with a list of further reading.</p>
 noblemen he met, the earlier authors he names, the places, his own works and the other books he read or saw, each with links to the paragraphs.</p>
 <p><b><a href="words.html">Index of foreign words</a></b>: the Italian, Spanish, French, Turkish and Arabic words that the Ḥida writes in Hebrew letters,
 with the Hebrew spelling, the meaning and links to the paragraphs of the full diary.</p>
+<p><b><a href="citations.html">Index of biblical and rabbinic citations</a></b>: the verses and the passages of the Mishnah, the Talmud and the Midrash
+that the Ḥida quotes or plays on in the full diary, in the order of the books.</p>
 
 <h2>The Hebrew text</h2>
 <ul>
@@ -468,6 +470,48 @@ diary (page of Freimann's edition, then the paragraph on that page).</p>
     print(f"wrote docs/words.html: {len(ents)} words")
 
 
+def citations_page():
+    """docs/citations.html: index of biblical and rabbinic citations in the full diary (scripts/citations_index.py)."""
+    import citations_index as ci
+    import words_index as wi
+    body, n = ci.page(ci.collect(wi.load_paras()))
+    page = HEAD.format(title="Index of citations — Ḥida, Ma'agal Tov") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Citations</span></nav>
+<p class="title-he" lang="he" dir="rtl">מעגל טוב</p>
+<h1>Index of biblical and rabbinic citations</h1>
+<p class="sub">The verses and the passages of the Mishnah, the Talmud and the Midrash that the Ḥida quotes or plays on, with links to the paragraphs</p>
+<details class="about"><summary>About this index</summary>
+<p class="meta">{n} places in the Bible and in rabbinic literature, from the full diary (Freimann's edition). The Ḥida
+builds his sentences from phrases of Scripture and of the sages, and he often changes a letter to make a point; the
+translation names the source in gray brackets, and this index collects those brackets. A number is a paragraph of the
+full diary (page of Freimann's edition, then the paragraph on that page). A number with a small <sup>n</sup> means that
+the reference stands only in a note to that paragraph: it explains a word or records a parallel, and it is not always
+a quotation by the Ḥida. The references were compared with the source texts in November 2026: for the Bible and the
+Babylonian Talmud by a word match with the Hebrew of the paragraph, which is weak evidence where only two words agree;
+the Mishnah and the Midrash were read on Sefaria. Chapter and verse follow the Hebrew Bible. Targum, Rashi, the prayer
+book, Maimonides and the Shulḥan Arukh are named in the notes but are not indexed here, and the 1885 parts are not
+searched.</p>
+</details>
+<style>
+details.cit {{ margin: .15em 0; }}
+details.cit summary {{ cursor: pointer; }}
+ul.idx.cit {{ margin: .2em 0 .9em 1.1em; columns: 2 18em; }}
+ul.idx.cit li {{ padding: 2px 0; border: 0; break-inside: avoid; }}
+ul.idx.cit .hits {{ display: inline; margin: 0; }}
+ul.idx.cit sup {{ color: var(--muted); }}
+</style>
+</header>
+<article class="names">
+{body}
+</article>
+<footer><nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav></footer>
+</body>
+</html>
+"""
+    (DOCS / "citations.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/citations.html: {n} places")
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     full_rows, full_anchors, back, full_blocks = build_full.build(HEAD, roman)
@@ -508,6 +552,7 @@ def main():
     anchors.update(full_anchors)
     names_page(anchors, full_blocks)
     words_page()
+    citations_page()
     work_json()
 
 
