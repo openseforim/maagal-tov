@@ -5,8 +5,9 @@ Hebron was collecting money in Venice, what a "piece" or a "sequin" was worth, w
 enter Livorno, or why he dates a visit to a Paris library by the weekly Torah reading. This note gives the background a
 reader today is most likely to need. It follows topics, not the order of the diary.
 
-*Written 24-Nov-2026 with Claude (Anthropic). What it says about the diary is checked against the English translation
-of parts 1–5 (scans 7–32 of the 1885 printing); the general history comes from the works listed at the end.
+*Written 24-Nov-2026 with Claude (Anthropic), updated 29-Nov-2026. What it says about the diary is checked against the
+English translation of parts 1–5 (scans 7–32 of the 1885 printing); the general history comes from the works listed at
+the end.
 Corrections are welcome on [GitHub](https://github.com/openseforim/maagal-tov/issues).*
 
 ---
@@ -148,6 +149,7 @@ community did, not to keep accounts.
 ## 6. People and titles
 
 - **Gevir** (גביר): a rich and powerful man, usually a leader of the community.
+- **Notable** (קצין): a leading layman of a community; the Ḥida often lodges or dines with one.
 - **Parnas, memunim, va'ad**: the elected or appointed wardens and council that ran a community's affairs and money.
 - **Signor** (סי'): the Italian title of respect that the Ḥida uses for laymen; rabbis are "the sage" (ח"ר) or "our
   teacher" (מוהר"ר, כמה"ר).
@@ -164,7 +166,8 @@ The Ḥida travelled by sailing ship, by hired carriage and by the public post, 
 chair sent by the wardens of Trieste. Travel was slow and dangerous: storms at sea, a Russian ship met off Tunis in
 wartime (the Russo-Turkish war of 1768–1774), a carriage overturned near Ancona and another broke on arrival at
 Avignon. He prays before each journey and thanks God after it; once he decides whether to go himself by drawing a
-biblical verse as a lot (part 2).
+biblical verse as a lot (part 2). The carriage he names most often is the *calesse*, a light Italian carriage; the
+translation keeps the word.
 
 He suffered often from what he calls "the black sickness" (*ha-shehorah*), melancholy, black bile in the medicine of
 the time: low spirits, headaches, sleeplessness. Physicians bled him and gave him rhubarb as a purge (parts 3 and 4).
@@ -208,6 +211,21 @@ The full diary (both journeys) follows Freimann's edition, read from the Nationa
 corner of pp. 119–120 is torn away and a few lines on pp. 50, 51 and 80 are covered by a stain or a repair strip; these
 words were restored from a second copy of the same edition (HebrewBooks 21838). For the Paris weeks of 1777–78 the
 readings were also checked against Marx and Liber's transcription from the autograph (1913, below).
+
+The Ḥida writes in the learned style of his time. He builds sentences from phrases of the Bible, the Mishnah, the
+Talmud, the Aramaic Targum and the prayer book, and he often changes one letter to make a point: צער ("distress") for
+שחר ("dawn"), or a word marked with double strokes (gershayim) that is at once a number, a name and a quotation. A
+first translation missed many of these. In November 2026 all seventeen parts of the full diary were read again for
+such allusions and word plays, and Freimann's footnotes were read on every page; where he and this edition disagree,
+the note gives both readings. The bracket references were then compared with the source texts (about 1,700
+references; three were wrong and are corrected). Names, dates and events were checked against outside sources, such as
+the Bingen cemetery register, the Ottoman court chronicle for the procession of 1757 and the catalogue of the Munich
+Talmud manuscript; the notes name the source where one was found. Much is still open, and the notes say so: a note
+without a firm statement is a proposal.
+
+One fault of the type is worth knowing. In Freimann's print the samekh (ס) and the final mem (ם) are nearly alike, so
+names that end in -s were first read with a mem: Treves (טריויס), Blanes (בלאניס). These are corrected where they were
+found; others may remain.
 
 ---
 
