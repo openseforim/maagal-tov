@@ -36,6 +36,16 @@ above all, as the first great bibliographer of Hebrew literature: *Shem ha-Gedol
 la-Ḥakhamim* lists books. Much of what went into those works was gathered on these journeys, which is why the diary
 stops so often in libraries.
 
+**His languages.** He writes the diary in Hebrew, with Aramaic from the Talmud. His spoken language with other
+Sephardim was Spanish (Judeo-Spanish, Ladino): at Nice in 1777 he preached "for about an hour and a half in Spanish",
+and in northern France he answered an official "in Spanish, for I perceived that he knew a little of it". His letters
+of credit were written "in the holy tongue, in Spanish and Italian". The diary does not say how well he spoke Italian,
+but it is full of Italian words for the things of the road, and he often gives them a Spanish shape: *palacio* for a
+palace in Mantua, *carroza* for a carriage. In Constantinople and Egypt he uses Turkish and Arabic words in the same
+way. Of the Jews of the German villages in 1754 he writes, in the words of Jeremiah, "a nation whose language I do
+not know". These words are collected in the
+[index of foreign words](words.html).
+
 ## 2. Hebron and the emissary system
 
 **Why Hebron needed money.** The Jewish communities of the Land of Israel under Ottoman rule (Jerusalem, Hebron, Safed
