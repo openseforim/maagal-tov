@@ -994,15 +994,23 @@
  {
   "id": "roquemartine",
   "type": "person",
-  "name": "Moses son of Joseph de Roquemartine, warden of Carpentras",
+  "name": "Moses son of Joseph de Roquemartine of Carpentras",
   "patterns": [
    "Rabbi Moses son of Joseph R\\. D\\. Sh\\.",
    "R\\. Moses de Roquemartine",
-   "R\\. Moses son of Joseph de Roquemartine",
+   "R\\. Moses son of Joseph de Roquemartine"
+  ],
+  "desc": "The Ḥida's friend at Carpentras in 1755 and his companion to Avignon in July 1777; probably the nephew of the warden R. M. d. R. M., who has the same initials (23 Av 1777)."
+ },
+ {
+  "id": "roquemartine-warden",
+  "type": "person",
+  "name": "R. M. de Roquemartine, warden of Carpentras",
+  "patterns": [
    "R\\. M\\. D\\.R\\.M\\.",
    "R\\. M\\. d\\. R\\. M\\."
   ],
-  "desc": "Warden of Carpentras and the Ḥida's friend there in 1755; in July 1777 his host, who went with him to Avignon and later spoke hard words over the mission. The Hebrew gives the family name in full (di Roquo Martino) and as the initials D. R. M., so the warden R. M. D. R. M. is of this family; on 23 Av 1777 the warden and his brother's son have the same initials, so Moses son of Joseph may be the nephew and the warden his uncle. Freimann takes the warden as Moses son of Michael de Milhaud."
+  "desc": "Warden of Carpentras in 1777, the Ḥida's host, who later spoke hard words over the mission. The Hebrew gives only the initials ר\"ם דר\"ם; the family name is written in full (di Roquo Martino) elsewhere. On 23 Av 1777 the warden and his brother's son have the same initials. Freimann takes the warden as Moses son of Michael de Milhaud."
  },
  {
   "id": "bagaio",
@@ -1017,17 +1025,17 @@
  {
   "id": "reuel",
   "type": "person",
-  "name": "Elijah Reuel",
+  "name": "Elijah Ravel",
   "patterns": [
-   "Elijah Reuel",
+   "Elijah (?:Reuel|Ravel)",
    {
     "rx": "R\\. Elijah",
     "at": [
      "4.0"
     ]
    },
-   "Eliau Rouget(?: \\[Reuel\\])?",
-   "Elijah Rouget(?: \\[Reuel\\])?",
+   "Eliau Rouget(?: \\[(?:Reuel|Ravel)\\])?",
+   "Elijah Rouget(?: \\[(?:Reuel|Ravel)\\])?",
    {
     "rx": "Eliau",
     "at": [
@@ -1035,7 +1043,7 @@
     ]
    }
   ],
-  "desc": "Of Avignon."
+  "desc": "Of Avignon. The Hebrew is ראויל, the Avignonese family name Ravel (\"Reuel\" in the translation of the 1885 printing)."
  },
  {
   "id": "gradis",
@@ -1256,7 +1264,7 @@
    "Marquise de Croix",
    "the marquise from Paris"
   ],
-  "desc": "Noblewoman of Paris who said she saw angels and spirits."
+  "desc": "Noblewoman of Paris who said she saw angels and spirits; probably the marquise de La Croix, née Jarente (portrait in the Musée Condé)."
  },
  {
   "id": "provence",
@@ -3851,7 +3859,7 @@
   "patterns": [
    "Signor Solomon Gentilomo"
   ],
-  "desc": "A qatzin of Pesaro at whose house the Ḥida spent the Sabbath."
+  "desc": "A notable of Pesaro at whose house the Ḥida spent the Sabbath."
  },
  {
   "id": "abraham-ha-kohen-ancona",
@@ -3981,7 +3989,7 @@
   "patterns": [
    "Signor Abraham Ḥazak"
   ],
-  "desc": "A qatzin of Modena who received the Ḥida into his house, where scholars met each night."
+  "desc": "A notable of Modena who received the Ḥida into his house, where scholars met each night."
  },
  {
   "id": "abraham-rava",
@@ -3990,7 +3998,7 @@
   "patterns": [
    "R\\. Abraham Rava"
   ],
-  "desc": "A qatzin of Reggio with whom the Ḥida lodged."
+  "desc": "A notable of Reggio with whom the Ḥida lodged."
  },
  {
   "id": "israel-bassan",
@@ -4054,19 +4062,20 @@
  {
   "id": "menahem-novara",
   "type": "person",
-  "name": "Menaḥem Novara of Verona",
+  "name": "Menaḥem Novara (Navarra, Noveira) of Verona",
   "patterns": [
-   "R\\. Menaḥem Novara"
+   "R\\. Menaḥem Novara",
+   "R\\. Menaḥem Navarra"
   ],
-  "desc": "The Ḥida's special friend in Verona."
+  "desc": "The Ḥida's special friend in Verona in 1754; probably the R. M. Navarra who came to greet him at Verona in 1776 (Freimann's identification). Author of works printed at Verona in 1756 and 1759 (Jewish Encyclopedia, \"Noveira, Menahem\")."
  },
  {
   "id": "luzzatto-padua",
   "type": "person",
-  "name": "Luzzatto, qatzin of Padua",
+  "name": "Luzzatto, notable of Padua",
   "patterns": [
    {
-    "rx": "(?<=qatzin )Luzzatto",
+    "rx": "(?:(?<=qatzin )|(?<=notable ))Luzzatto",
     "at": [
      "F1.45"
     ]
@@ -4091,7 +4100,7 @@
   "patterns": [
    "Signor Mordecai Padova"
   ],
-  "desc": "A qatzin of Venice with whom the Ḥida spent Sabbath days and Passover."
+  "desc": "A notable of Venice with whom the Ḥida spent Sabbath days and Passover."
  },
  {
   "id": "israel-sarusi",
@@ -4158,7 +4167,7 @@
   "patterns": [
    "Signor Virlingo"
   ],
-  "desc": "A qatzin of Verona with whom the Ḥida spent Shavuot 1754."
+  "desc": "A notable of Verona with whom the Ḥida spent Shavuot 1754."
  },
  {
   "id": "moses-bolzano",
@@ -4751,7 +4760,7 @@
   "patterns": [
    "R\\. Bendit Gumpel of Nijmegen"
   ],
-  "desc": "A famous qatzin, father of Feibelman of Cleve and Elia of Nijmegen."
+  "desc": "A famous notable, father of Feibelman of Cleve and Elia of Nijmegen."
  },
  {
   "id": "feibelman",
@@ -4760,7 +4769,7 @@
   "patterns": [
    "R\\. Feibelman"
   ],
-  "desc": "A qatzin of Cleve who lodged the Ḥida in royal rooms."
+  "desc": "A notable of Cleve who lodged the Ḥida in royal rooms."
  },
  {
   "id": "elia-nijmegen",
@@ -4960,7 +4969,7 @@
   "patterns": [
    "R\\. Johanan Hanover"
   ],
-  "desc": "A qatzin through whom Judah Scheyer sent the mission's money to the Ḥida in Amsterdam."
+  "desc": "A notable through whom Judah Scheyer sent the mission's money to the Ḥida in Amsterdam."
  },
  {
   "id": "moses-mendes-da-costa",
@@ -9798,7 +9807,7 @@
     ]
    }
   ],
-  "desc": "Nobleman of Ferrara who entertained the Ḥida; probably the qatzin Moses ha-Kohen at whose house he dined on the Sabbath in 1753. In 1776 he was in a tax quarrel with the congregation of Ferrara, and the Ḥida made the peace."
+  "desc": "Nobleman of Ferrara who entertained the Ḥida; probably the notable Moses ha-Kohen at whose house he dined on the Sabbath in 1753. In 1776 he was in a tax quarrel with the congregation of Ferrara, and the Ḥida made the peace."
  },
  {
   "id": "benjamin-solomon-minerbi",
@@ -10173,15 +10182,6 @@
    "Moses Menaḥem Finzi"
   ],
   "desc": "Young man who went with the Ḥida to Bozzolo."
- },
- {
-  "id": "m-navarra",
-  "type": "person",
-  "name": "Menaḥem Navarra of Verona",
-  "patterns": [
-   "R\\. Menaḥem Navarra"
-  ],
-  "desc": "Came to greet the Ḥida at Verona in 1776 (Freimann's identification); probably the Menaḥem Novara of 1754."
  },
  {
   "id": "gershon-verona",
@@ -11637,7 +11637,7 @@
    },
    "Signor Joshua ha-Kohen"
   ],
-  "desc": "Gevir of Guastalla, the Ḥida's host there in 1754 and in 1777; he helped buy him a faulty calash."
+  "desc": "Gevir of Guastalla, the Ḥida's host there in 1754 and in 1777; he helped buy him a faulty calesse."
  },
  {
   "id": "isaac-kohen-guastalla",
@@ -11646,7 +11646,7 @@
   "patterns": [
    "Signor Isaac Kohen"
   ],
-  "desc": "Helped buy the faulty calash."
+  "desc": "Helped buy the faulty calesse."
  },
  {
   "id": "ben-shemesh-ancona",
@@ -12527,7 +12527,7 @@
     ]
    }
   ],
-  "desc": "Escorted the Ḥida from Nice; was to take the broken calash back to Nice and sell it."
+  "desc": "Escorted the Ḥida from Nice; was to take the broken calesse back to Nice and sell it."
  },
  {
   "id": "isaac-de-montilitz",
@@ -14586,9 +14586,9 @@
  {
   "id": "mordecai-reuel",
   "type": "person",
-  "name": "Mordecai Reuel of Paris",
+  "name": "Mordecai Ravel of Paris",
   "patterns": [
-   "Signor Mordecai Reuel",
+   "Signor Mordecai (?:Reuel|Ravel)",
    {
     "rx": "Signor Mordecai(?! [A-Z])",
     "at": [
@@ -14596,16 +14596,16 @@
     ]
    }
   ],
-  "desc": "Mocked by Valabrègue, he answered him with abuse."
+  "desc": "Mocked by Valabrègue, he answered him with abuse. The Hebrew is ראויל, the Avignonese family name Ravel (\"Reuel\" in the translation of the 1885 printing)."
  },
  {
   "id": "solomon-reuel",
   "type": "person",
-  "name": "Solomon Reuel of Paris",
+  "name": "Solomon Ravel of Paris",
   "patterns": [
-   "(?:Signor )?Solomon Reuel"
+   "(?:Signor )?Solomon (?:Reuel|Ravel)"
   ],
-  "desc": "The Ḥida drank chocolate at his house; he escorted the Ḥida out of Paris."
+  "desc": "The Ḥida drank chocolate at his house; he escorted the Ḥida out of Paris. The Hebrew is ראויל, the Avignonese family name Ravel (\"Reuel\" in the translation of the 1885 printing)."
  },
  {
   "id": "mordecai-ashkenazi",
@@ -16496,11 +16496,11 @@
  {
   "id": "aaron-reuel",
   "type": "person",
-  "name": "Aaron Reuel of Lyon",
+  "name": "Aaron Ravel of Lyon",
   "patterns": [
-   "Aaron Reuel"
+   "Aaron (?:Reuel|Ravel)"
   ],
-  "desc": "With the Ḥida in Lyon, July 1778."
+  "desc": "With the Ḥida in Lyon, July 1778. The Hebrew is ראויל, the Avignonese family name Ravel (\"Reuel\" in the translation of the 1885 printing)."
  },
  {
   "id": "benjamin-de-monteux",
