@@ -6,7 +6,7 @@ Run it yourself in a terminal (the agent shell may not use the network):
 
 It needs the gcloud CLI. The bucket is public, so no sign-in is used. For each group below it lists
 gs://sefaria-export/json/<prefix>/**/Hebrew/merged.json and copies each file to
-C:\\Users\\ezrab\\Ezra Brandt\\Claude\\_corpora\\sefaria\\<group>\\<text>.json. Files that are there already are skipped
+C:\\Users\\ezrab\\Ezra Brandt\\Claude\\judaica\\corpora\\sefaria\\<group>\\<text>.json. Files that are there already are skipped
 (pass --force to download again), so a run that stops can be started again. If a prefix finds nothing, the script
 prints the folders that the bucket has at that level, so that the prefix can be corrected.
 """
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
-OUT = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\_corpora\sefaria")
+OUT = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\sefaria")
 BUCKET = "gs://sefaria-export/json"
 GROUPS = [  # (folder name here, prefix in the bucket)
     ("Tanakh", "Tanakh/Torah"), ("Tanakh", "Tanakh/Prophets"), ("Tanakh", "Tanakh/Writings"),
