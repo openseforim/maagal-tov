@@ -25,6 +25,9 @@ GROUPS = [  # (folder name here, prefix in the bucket)
     ("Mishnah", "Mishnah"),
     ("Tosefta", "Tosefta"),
     ("Yerushalmi", "Talmud/Yerushalmi"),
+    # the six orders only: the Bavli folder also holds commentaries, guides and the minor tractates
+    ("Bavli", "Talmud/Bavli/Seder Zeraim"), ("Bavli", "Talmud/Bavli/Seder Moed"), ("Bavli", "Talmud/Bavli/Seder Nashim"),
+    ("Bavli", "Talmud/Bavli/Seder Nezikin"), ("Bavli", "Talmud/Bavli/Seder Kodashim"), ("Bavli", "Talmud/Bavli/Seder Tahorot"),
     ("Midrash Rabbah", "Midrash/Aggadah/Midrash Rabbah"),
     ("Midrash Halakhah", "Midrash/Halakhah"),
     ("Siddur", "Liturgy/Siddur"),
