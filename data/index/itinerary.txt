@@ -1,0 +1,441 @@
+# The stops of the Ḥida's two journeys, in the order of the full diary (Freimann's edition).
+# Written by hand from the Hebrew and the English of each paragraph; scripts/map_page.py reads it and writes
+# data/index/itinerary.json. One stop per line:
+#   paragraph | place id (data/index/entities.json) | kind | by | date | note
+# kind: stay = he lodged or stopped there; pass = he went through; sea = seen or passed from the ship;
+#       trip = a short visit from the place before it, and back (a mark on the map, not a point of the route line).
+# by:   how he came there: sea, river (river or canal boat), or empty for a land road.
+# date: empty = the first civil date in the paragraph; d2, d3 = the second, third date; or YYYY-MM-DD.
+# A line "= 1" or "= 2" starts a journey. A line "~ text" is a stop left out, with the reason (for the report).
+
+= 1
+1.5 | jerusalem | stay | | | he set out on this day
+1.5 | place-halhul | pass
+1.5 | hebron | stay
+1.7 | place-dawaime | stay | | 1753-01-24
+2.1 | place-sumsum | pass
+2.1 | gaza | stay | | 1753-01-26 | about 50 days, to 17 March
+2.2 | place-deir | stay | | 1753-03-18
+2.4 | place-bir-el-abd | stay
+3.2 | place-mit-ghamr | stay
+~ 3.3 Bulaq: he set out for Bulaq by Nile boat; the diary does not say that he landed there
+3.5 | place-cairo | stay | river
+3.6 | place-rosetta | stay | river | d2
+3.7 | alexandria | stay | | 1753-05-13
+4.1 | livorno | stay | sea
+5.2 | pisa | stay
+5.3 | florence | stay
+5.4 | siena | stay | | d2
+5.5 | place-monte-san-savino | stay | | d2
+5.6 | place-lippiano | stay
+5.7 | place-urbino | stay | | 1753-11-13
+6.1 | pesaro | stay | | 1753-11-16
+6.2 | senigallia | stay
+6.3 | ancona | stay
+7.1 | senigallia | stay
+7.2 | pesaro | stay
+7.3 | rimini | stay
+7.3 | faenza | stay | | 1753-12-13
+7.4 | lugo | stay
+7.5 | place-argenta | stay
+7.5 | ferrara | stay | | 1753-12-20
+7.6 | place-finale | stay
+7.7 | modena | stay | | d2
+7.8 | reggio | stay
+8.1 | guastalla | stay
+8.2 | place-governolo | stay
+8.3 | mantua | stay | river
+8.4 | verona | stay
+8.5 | padua | stay | | d2
+8.6 | venice | stay | river
+10.1 | padua | stay
+10.3 | verona | stay
+10.5 | place-trento | pass
+12.1 | place-bolzano | stay
+12.3 | place-innsbruck | stay
+12.5 | place-pfersee | stay
+12.5 | place-kriegshaber | stay | | d2
+13.1 | place-buttenwiesen | stay
+13.2 | place-harburg | stay
+14.1 | place-oettingen | stay
+15.1 | place-wassertrudingen | stay
+16.1 | place-wittelshofen | stay
+16.2 | place-bechhofen | stay
+16.3 | place-ansbach | stay
+16.4 | place-lehrberg | trip | | | a visit to the rabbi of the province, and back to Ansbach
+16.5 | place-furth | stay
+18.1 | place-beiersdorf | stay
+18.2 | place-forchheim | pass
+18.2 | place-buttenheim | pass
+18.2 | place-hirschaid | pass
+18.2 | place-bamberg | stay
+19.1 | place-ebelsbach | stay
+19.2 | place-knetzgau | pass
+19.2 | place-hassfurt | stay | river
+19.3 | place-schonungen | stay | river
+19.4 | place-schweinfurt | pass | river
+19.4 | place-niederwerrn | stay
+20.1 | place-geldersheim | pass
+20.1 | place-arnstein | pass
+20.1 | place-thungen | stay
+20.2 | place-himmelstadt | pass
+20.2 | place-laudenbach | pass
+20.2 | place-zellingen | pass
+20.2 | place-leinach | pass
+20.3 | place-greusenheim | pass
+20.3 | place-hochberg | pass
+20.3 | place-heidingsfeld | stay
+20.4 | place-neubrunn | pass
+20.4 | place-wertheim | stay
+20.5 | place-fechenbach | pass
+20.5 | place-freudenberg | pass
+20.5 | place-miltenberg | pass
+20.5 | place-heubach | pass
+20.6 | place-klingenberg | pass
+20.6 | place-worth | pass
+20.6 | place-wallstadt | pass
+20.6 | place-aschaffenburg | stay
+20.7 | place-seligenstadt | stay
+20.8 | place-hanau | stay
+21.1 | frankfurt | stay | river
+23.1 | place-worms | stay | | 1754-08-07
+24.1 | place-gernsheim | stay
+25.1 | place-oppenheim | stay
+25.2 | place-mainz | stay
+25.3 | frankfurt | stay | river | | more than three months
+25.6 | place-mainz | stay
+26.1 | place-bingen | stay
+26.2 | place-sankt-goar | stay
+26.3 | place-boppard | pass
+26.3 | place-koblenz | stay
+26.4 | place-neuwied | stay
+26.5 | place-bonn | stay
+26.6 | place-deutz | stay | river
+26.7 | place-zons | stay
+26.8 | place-dusseldorf | stay | | | not let into the city; the Sabbath at an inn outside it
+26.9 | place-urdingen | stay
+26.10 | place-mors | stay
+26.11 | place-rheinberg | stay
+26.12 | place-xanten | stay
+26.13 | place-cleve | stay
+27.1 | place-nijmegen | stay
+28.1 | place-arnhem | stay
+28.2 | place-amersfoort | stay
+28.3 | amsterdam | stay | | | three months, to the eve of Passover 1755
+30.1 | hague | stay | river
+30.2 | rotterdam | stay | river
+30.3 | place-hellevoetsluis | stay
+30.5 | place-harwich | stay | sea
+31.2 | london | stay
+33.1 | place-dover | stay
+33.2 | place-calais | stay | sea
+33.4 | paris | stay
+35.2 | place-blaye | stay
+35.3 | bordeaux | stay | river
+36.2 | bayonne | stay | | d2
+37.1 | peyrehorade | stay
+37.2 | toulouse | stay | | d2
+37.3 | montpellier | stay | | d2
+37.4 | lunel | pass
+37.4 | nimes | stay
+37.5 | avignon | stay
+38.1 | carpentras | stay
+38.2 | lisle | stay
+38.3 | cavaillon | stay
+38.4 | avignon | stay | | 1755-11-23 | the Rhône flood, 30 November
+40.1 | nice | stay | | d2
+40.2 | braus-brouis | pass
+40.2 | colle-di-tenda | pass | | d2
+40.2 | cuneo | stay | | d3
+40.3 | fossano | stay
+40.4 | carmagnola | stay
+40.5 | turin | stay
+41.1 | vercelli | stay | | d2
+41.2 | casale | stay
+41.3 | alessandria | stay
+41.4 | genoa | stay | | d2
+41.5 | livorno | stay | sea | 1756-04-03 | by felucca; in Livorno to 14 June 1757
+42.4 | portoferraio | sea
+42.4 | piombino | sea
+42.5 | civitavecchia | sea
+42.6 | naples | sea
+42.7 | stromboli-vulcano | sea
+42.8 | messina | sea
+~ 42.9 the islands of the Morea, 42.10 Candia (Crete), 46.3 Cyprus ("very far off"): seen from the ship; no single point to mark
+42.10 | cerigo | sea
+42.11 | chios | sea
+42.12 | kara-burun | sea
+42.12 | candarli | stay | sea | | taken by a corsair and held six days
+43.1 | izmir | stay | sea
+43.3 | dardanelles | stay | sea
+43.4 | gallipoli | pass | sea
+43.5 | tekirdag | stay | sea
+43.6 | constantinople | stay | sea | | to 10 March 1758
+45.5 | marmara | stay | sea
+45.6 | tekirdag | sea
+45.7 | gallipoli | sea
+45.8 | dardanelles | stay | sea
+45.10 | chios | sea
+45.11 | samos | sea
+45.12 | kos | sea
+45.12 | patmos | stay | sea | | held by a head wind
+46.2 | rhodes | sea
+46.5 | beirut | stay | sea
+46.6 | jaffa | stay | sea
+46.7 | ramla | stay
+46.8 | jerusalem | stay
+~ 47.2-48.3 the journey of 1764 (Jerusalem to Jaffa, a ship that turned back, and home): no dates for the road, and it is not one of the two missions
+
+= 2
+49.4 | hebron | stay | | | he set out on this day
+50.2 | el-arish | stay
+50.3 | qatya | stay | | 1772-11-02
+51.2 | bilbeis | stay
+~ 51.2-51.5 Cairo, winter 1772-73: the diary breaks off at Bilbeis and takes up again at Passover 1773 in the house of Signor Samuel; the city is not named
+53.3 | alexandria | stay | | | he sailed from here; his coming to the city is not told
+~ 53.3 Cao Dukra, a cape on the voyage to Sousse: not identified
+54.1 | sousse | stay | sea
+55.1 | rigl-al-qaro | stay
+55.2 | tunis | stay | | | to 5 April 1774
+64.1 | bizerte | stay
+65.2 | livorno | stay | sea | | the lazaretto from 1 May, the city from 8 June
+67.1 | pisa | stay
+~ 68.2 the inn Casa Bianca between Pisa and Siena: no place of the index
+68.2 | siena | stay | | 1774-10-19
+68.8 | poggibonsi | stay
+68.8 | florence | stay | | 1774-11-01
+69.3 | pontedera | stay
+69.3 | pisa | stay | | 1774-11-17
+69.4 | livorno | stay
+69.6 | pisa | stay
+69.7 | livorno | stay | | | to 6 June 1775
+70.2 | pisa | stay
+70.4 | bagni-san-giuliano | trip | river | | by gondola, to bathe
+70.5 | asciano | trip | | | the source of the water of Pisa
+70.6 | livorno | trip | | 1775-06-22 | one night, about the printing
+70.11 | pontedera | pass
+70.12 | scala | stay
+70.12 | florence | stay | | 1775-08-10
+71.2 | maschere | stay
+71.3 | pietramala | stay
+~ 71.4 the inns Osteria Nuova and San Pietro near Bologna: no place of the index
+71.4 | bologna | pass | | | round the city; he did not enter it
+71.5 | faenza | stay | | 1775-08-15
+71.5 | cesena | stay
+71.6 | pesaro | pass
+71.6 | senigallia | stay
+71.7 | ancona | stay | | | eight months, to 21 April 1776
+75.3 | casa-bruciata | pass
+75.3 | senigallia | stay
+75.5 | marotta | pass
+75.5 | pesaro | stay
+76.3 | rimini | stay
+76.4 | cesena | pass
+76.4 | forli | pass
+76.4 | faenza | stay
+76.5 | lugo | stay
+77.4 | ferrara | stay
+79.7 | felonica | pass
+79.7 | sermide | pass
+79.7 | revere | stay
+79.8 | mantua | stay
+80.3 | virgiliana | trip
+80.5 | bozzolo | pass
+80.5 | rivarolo | stay
+80.6 | bozzolo | stay
+80.7 | mantua | stay
+81.3 | verona | stay
+82.2 | montebello | stay
+82.3 | vicenza | stay | | 1776-08-28
+82.3 | padua | stay
+83.1 | fusina | pass
+83.1 | venice | stay | river | | by gondola from Fusina
+86.1 | mestre | pass | river
+86.1 | conegliano | stay
+86.3 | fontanafredda | stay | | 1777-01-07
+86.3 | valvasone | stay
+86.4 | codroipo | pass
+86.4 | udine | stay
+86.5 | nogaredo | pass
+86.5 | gradisca | stay
+87.3 | gorizia | stay
+87.7 | trieste | stay
+88.9 | place-san-giovanni | pass
+89.1 | gorizia | stay
+89.1 | gradisca | stay | | 1777-02-20
+89.3 | nogaredo | pass
+89.4 | gaurim | stay
+89.6 | sacile | stay
+89.6 | conegliano | pass | | 1777-02-27
+89.6 | mestre | pass | | 1777-02-27
+89.6 | venice | stay | river | 1777-02-27
+89.7 | polesella | pass | river
+89.8 | pontelagoscuro | stay | river
+89.8 | ferrara | stay | river | 1777-03-10
+90.3 | pontelagoscuro | pass | river
+90.3 | bondeno | pass | river
+90.4 | place-finale | stay | river
+91.1 | modena | stay | river
+92.2 | reggio | stay
+93.1 | modena | stay
+93.6 | reggio | stay
+93.7 | guastalla | stay
+93.8 | mantua | stay
+93.11 | virgiliana | trip | | | some days in the country house; back to Mantua on 16 May
+94.13 | virgiliana | stay
+95.3 | guastalla | stay
+95.6 | brescello | stay
+96.6 | parma | pass | | | an inn near the city
+96.6 | borgo | pass
+96.6 | fiorenzuola | stay
+97.1 | piacenza | pass
+97.2 | castel-san-giovanni | stay | | 1777-06-16
+97.2 | voghera | pass
+97.2 | tortona | stay
+97.3 | novi | pass
+97.3 | campomorone | stay
+97.4 | genoa | stay
+98.6 | porto-noli | stay | sea
+98.8 | nice | stay | sea
+99.9 | antibes | pass | | 1777-07-13
+99.9 | cannes | stay | | 1777-07-13 | a wheel broke before La Napoule, and they went back to Cannes
+99.10 | frejus | stay
+100.2 | brignoles | stay | | 1777-07-15
+100.3 | aix | stay | | 1777-07-16
+100.4 | avignon | stay
+100.7 | carpentras | stay
+103.1 | avignon | stay
+104.4 | cavaillon | stay
+105.3 | lisle | stay
+106.1 | carpentras | stay
+106.4 | avignon | stay
+107.1 | villeneuve | pass
+107.2 | nimes | stay | | 1777-09-01
+107.3 | lunel | stay | | 1777-09-02
+107.3 | montpellier | stay
+108.3 | pezenas | stay
+108.4 | narbonne | stay
+108.5 | meze | pass
+108.5 | carcassonne | stay
+108.6 | alzonne | pass
+108.7 | castelnaudary | stay | | 1777-09-10
+108.7 | villefranche | pass
+108.8 | castanet | stay | | 1777-09-11
+108.8 | toulouse | stay
+109.1 | lisle-jourdain | pass
+109.2 | gimont | stay | | 1777-09-14
+109.2 | auch | pass
+109.3 | mirande | stay | | 1777-09-15
+109.3 | rabastens | pass
+109.4 | tarbes | stay | | 1777-09-16
+109.4 | pau | pass
+109.5 | orthez | stay | | 1777-09-17
+109.5 | puyoo | pass
+110.1 | peyrehorade | stay | | 1777-09-18
+110.2 | bayonne | stay | | 1777-09-19 | the Jewish quarter of Saint-Esprit; to 2 November
+113.3 | saint-vincent | stay | | 1777-11-02
+113.3 | castets | pass
+113.4 | laharie | stay | | 1777-11-03
+113.4 | labouheyre | pass
+113.5 | le-muret | stay | | 1777-11-04
+113.5 | belin | pass
+113.6 | bordeaux | stay | | 1777-11-05
+118.2 | place-carbon-blanc | pass
+118.3 | place-saint-andre-de-cubzac | stay | | 1777-12-07
+118.4 | place-pelatzut | pass
+118.5 | place-chevanceaux | stay | | 1777-12-08
+118.5 | place-barbezieux | pass
+118.6 | place-angouleme | stay | | 1777-12-09
+118.6 | place-mansle | pass
+118.7 | place-ruffec | stay | | 1777-12-10
+118.7 | place-chaunay | pass
+118.8 | place-vivonne | stay | | 1777-12-11
+118.8 | place-poitiers | stay
+119.1 | place-chatellerault | pass
+119.2 | place-port-de-piles | stay | | 1777-12-14
+119.2 | place-dibona | pass
+119.3 | place-tours | stay | | 1777-12-15
+119.3 | place-amboise | pass
+119.4 | place-blois | stay | | 1777-12-16
+119.4 | place-beaugency | pass
+119.5 | place-orleans | stay | | 1777-12-17
+119.6 | place-toury | stay | | 1777-12-18
+119.6 | place-etampes | stay
+119.8 | place-longjumeau | stay
+119.9 | paris | stay
+123.4 | versailles | trip | | d2 | the court; Louis XVI passed by
+124.4 | place-louvres | pass
+124.5 | place-han-louis | stay | | 1778-01-11
+124.5 | place-gournay | pass
+124.6 | place-roye | stay | | 1778-01-12
+124.6 | place-peronne | pass
+125.1 | place-epehy | stay | | 1778-01-13
+125.2 | place-cambrai | pass | | 1778-01-14
+125.3 | valenciennes | stay | | 1778-01-14
+125.4 | place-mons | pass | | 1778-01-15
+126.1 | place-soignies | stay | | 1778-01-15
+126.1 | brussels | stay | | d2
+126.4 | place-mechelen | pass | | 1778-01-18
+126.4 | place-antwerp | stay | | 1778-01-18
+127.1 | place-moerdijk | stay | | 1778-01-19
+127.2 | place-puttershoek | stay | | 1778-01-20
+127.2 | rotterdam | stay | river | 1778-01-21
+128.3 | place-dragaho | pass | | 1778-01-25 | he took the night boat to Amsterdam from here
+128.4 | amsterdam | stay | river | 1778-01-26 | to June 1778
+153.3 | place-leiden | pass | river
+153.3 | place-leidschendam | pass | river
+153.3 | hague | stay | river
+155.1 | place-scheveningen | trip | | | the seashore
+159.2 | rotterdam | stay
+160.1 | place-delft | trip | | 1778-06-21
+~ 161.1 Middelburg: he crossed the water "by which one goes to Middelburg"; he was not in the town
+160.5 | place-lillo | stay | river
+161.1 | place-pelipo | pass | river
+161.1 | place-antwerp | stay
+161.3 | place-mechelen | pass
+161.3 | brussels | stay
+161.4 | place-soignies | pass
+162.1 | valenciennes | stay | | 1778-06-29
+162.2 | place-cambrai | pass
+162.3 | place-pont-sainte-maxence | pass | | 1778-07-01
+162.3 | paris | stay | | 1778-07-01
+165.4 | place-chailly | pass | | 1778-07-14
+165.5 | place-pont-sur-yonne | stay | | 1778-07-14
+165.5 | place-joigny | pass
+165.6 | place-vermenton | stay | | 1778-07-15
+165.6 | place-houvrai | pass
+165.7 | place-arnay-le-duc | stay | | 1778-07-16
+165.7 | place-chalon | stay
+166.1 | place-macon | stay | river | 1778-07-19
+166.3 | place-reyssouze | pass | river | 1778-07-20
+166.3 | place-lyon | stay | river | 1778-07-20
+169.5 | place-la-verpilliere | pass
+169.5 | place-la-tour-du-pin | pass
+170.1 | place-pont-de-beauvoisin | stay | | 1778-08-09
+170.1 | place-les-echelles | pass
+170.1 | place-chambery | pass
+170.3 | place-laniza | stay
+170.3 | place-aiguebelle | pass | | 1778-08-11
+170.3 | place-la-chapelle | pass | | 1778-08-11
+170.4 | place-saint-jean-de-maurienne | stay
+170.4 | place-modane | pass | | 1778-08-12
+170.5 | place-lanslebourg | stay | | 1778-08-12
+170.5 | place-mont-cenis | pass
+170.5 | place-novalesa | pass
+171.1 | place-sant-ambrogio | stay | | 1778-08-13
+171.1 | turin | stay
+173.3 | place-chivasso | stay
+174.1 | vercelli | stay | | 1778-08-28
+174.4 | casale | stay
+175.4 | alessandria | stay
+176.1 | novi | pass
+176.2 | place-voltaggio | stay
+176.2 | place-bocchetta | pass | | 1778-09-11
+176.2 | campomorone | pass | | 1778-09-11
+176.2 | genoa | stay | | 1778-09-11
+176.8 | place-lerici | pass | sea | 1778-09-16 | by felucca from Genoa
+177.1 | place-massa | stay | | 1778-09-16
+177.1 | pisa | stay
+177.4 | place-stagno | pass
+177.4 | livorno | stay | | | the end of the second mission
+~ 177.6-180.12 the years in Livorno, 1778-94 (Pisa in 1778, 1782 and 1784): after the mission; not on the map

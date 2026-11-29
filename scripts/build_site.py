@@ -291,6 +291,8 @@ he saw, and his own grief and melancholy. It was not printed in his lifetime.</p
 <p><b><a href="background.html">Background for the reader</a></b>: the Ḥida's missions, Hebron and the emissaries,
 the places he passed through, dates and hours, money, people and titles, travel, books, and the history of the text,
 with a list of further reading.</p>
+<p><b><a href="map.html">Map of the journeys</a></b>: the two missions, 1753–58 and 1772–78, stop by stop on a map,
+with the date of each stop and a link to its paragraph in the full diary.</p>
 <p><b><a href="names.html">Index of people, places and books</a></b>: the Ḥida's family, the rabbis, gevirim and
 noblemen he met, the earlier authors he names, the places, his own works and the other books he read or saw, each with links to the paragraphs.</p>
 <p><b><a href="words.html">Index of foreign words</a></b>: the Italian, Spanish, French, Turkish and Arabic words that the Ḥida writes in Hebrew letters,
@@ -512,6 +514,51 @@ ul.idx.cit sup {{ color: var(--muted); }}
     print(f"wrote docs/citations.html: {n} places")
 
 
+def map_page():
+    """docs/map.html: map of the two journeys (scripts/map_page.py, data/index/itinerary.txt)."""
+    import map_page as mp
+    import words_index as wi
+    stops, left, bad = mp.load(wi.load_paras())
+    if bad:
+        sys.exit("map: " + "; ".join(bad))
+    mp.write_json(stops, left)
+    mp.report(stops, left, bad)
+    on_map = [s for s in stops if "lat" in s]
+    n_places = len({s["place"] for s in on_map})
+    n_unc = len({s["place"] for s in on_map if not s["certain"]})
+    page = HEAD.format(title="Map of the journeys — Ḥida, Ma'agal Tov") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Map</span></nav>
+<p class="title-he" lang="he" dir="rtl">מעגל טוב</p>
+<h1>Map of the Ḥida's journeys</h1>
+<p class="sub">The two missions, 1753–58 and 1772–78, stop by stop, with links to the paragraphs of the full diary</p>
+<details class="about"><summary>About this map</summary>
+<p class="meta">{len(stops)} stops at {n_places} places, taken from the full diary (Freimann's edition) in its own order. A stop
+is a place where the diary says that the Ḥida lodged, stopped or passed. Places that he only speaks of (a letter from
+Hebron, a story about Constantinople) are not stops. A line joins each stop to the next one; it is a straight line and
+not the road or the course of the ship. A dashed line means that he came by sea, by river or by canal boat. Places
+that he saw from the ship ("opposite Messina") are small open marks. A thin line goes to a place that he visited
+from his lodging and came back from. The date is the civil date that the translation adds in brackets to the Ḥida's
+Hebrew date; a Hebrew day begins at nightfall, so an arrival "on the night of Friday" has the date of Thursday. Where
+the diary gives no day for a place, the stop has the date of its paragraph.</p>
+<p class="meta">Coordinates are from GeoNames, and from Wikidata for villages, passes and islands; they are those of
+the modern place. The identification of {n_unc} places is uncertain (for example Dragaho, probably Gouda; Laniza,
+perhaps Planaise); they have a dashed open mark. Each land leg was compared with the time between its two dates: a leg
+that is too long for a day's road shows a wrong match or a missing stop, and six matches were corrected in this way.
+Stops that have no place on the map, and passages that the map leaves out, are listed at the end of the page. Map
+tiles: OpenStreetMap, with today's borders and names.</p>
+</details>
+</header>
+<article class="names mappage">
+{mp.page(stops, left)}
+</article>
+<footer><nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav></footer>
+</body>
+</html>
+"""
+    (DOCS / "map.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/map.html: {len(stops)} stops, {n_places} places on the map")
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     full_rows, full_anchors, back, full_blocks = build_full.build(HEAD, roman)
@@ -553,6 +600,7 @@ def main():
     names_page(anchors, full_blocks)
     words_page()
     citations_page()
+    map_page()
     work_json()
 
 
