@@ -57,12 +57,6 @@
  "barco": {
   "lang": "es"
  },
- "baule": {
-  "rx": "\\S*בא?[הא]ול\\S*"
- },
- "bauli": {
-  "rx": "\\S*בא?[הא]ול\\S*"
- },
  "baúl": {
   "lang": "es",
   "rx": "\\S*בא?[הא]ול\\S*"
@@ -77,15 +71,14 @@
  "biddag": {
   "skip": true
  },
- "biglietti": {
+ "billete": {
+  "lang": "es",
+  "rx": "\\S*ביי?לי?יט\\S*"
+ },
+ "billetes": {
+  "lang": "es",
   "mean": "tickets",
   "rx": "\\S*ביי?לי?יט\\S*"
- },
- "biglietto": {
-  "rx": "\\S*ביי?לי?יט\\S*"
- },
- "billete": {
-  "lang": "es"
  },
  "bishvil": {
   "skip": true
@@ -132,6 +125,10 @@
  "carretta": {
   "rx": "\\S*קארי?ט[אה]\\S*"
  },
+ "carroza": {
+  "lang": "es",
+  "mean": "carriage"
+ },
  "cartas": {
   "lang": "es",
   "mean": "cards"
@@ -155,15 +152,19 @@
   "mean": "size (glue)",
   "rx": "\\S*קול[אה]\\b"
  },
- "complimento": {
-  "note": "The Hebrew follows the Spanish form (cumplimiento)"
- },
  "corcho": {
+  "lang": "es"
+ },
+ "cuadro": {
   "lang": "es"
  },
  "cuadros": {
   "lang": "es",
   "mean": "pictures"
+ },
+ "cumplimiento": {
+  "lang": "es",
+  "mean": "compliment, a visit of courtesy"
  },
  "curiosidad": {
   "lang": "es"
@@ -177,6 +178,11 @@
  },
  "de l'altea": {
   "mean": "of marshmallow (the plant)"
+ },
+ "dedal": {
+  "he": "דיראל",
+  "lang": "es",
+  "mean": "thimble"
  },
  "deliberación": {
   "lang": "es"
@@ -193,13 +199,8 @@
  "dibas": {
   "lang": "tr"
  },
- "diligenza": {
-  "note": "The Hebrew follows the Spanish form (diligencia)"
- },
- "ditale": {
-  "he": "דיראל",
-  "mean": "thimble",
-  "note": "The Hebrew follows the Spanish form (dedal)"
+ "diligencia": {
+  "lang": "es"
  },
  "dobla": {
   "lang": "es",
@@ -231,6 +232,9 @@
   "lang": "es"
  },
  "espineta": {
+  "lang": "es"
+ },
+ "estado": {
   "lang": "es"
  },
  "estatuas": {
@@ -269,9 +273,11 @@
   "lang": "es",
   "mean": "printed sheets"
  },
- "fragole": {
+ "fraulas": {
   "he": "פראולאס",
-  "note": "The Hebrew has the Spanish-sounding form fraulas"
+  "lang": "es",
+  "mean": "strawberries",
+  "note": "Ladino for strawberries; Freimann glosses it by Italian fragole"
  },
  "fábricas": {
   "lang": "es"
@@ -288,8 +294,8 @@
  "giochi d'acqua": {
   "mean": "water-works"
  },
- "governatore": {
-  "note": "The Hebrew follows the Spanish form (gobernador)"
+ "gobernador": {
+  "lang": "es"
  },
  "gruppi": {
   "mean": "sealed money bags",
@@ -376,8 +382,10 @@
   "mean": "liqueurs",
   "rx": "\\S*ליקור\\S*"
  },
- "liti": {
-  "he": "ליטאס"
+ "lites": {
+  "he": "ליטאס",
+  "lang": "es",
+  "mean": "lawsuits"
  },
  "lock": {
   "form": "chiusa",
@@ -462,7 +470,8 @@
  "noble": {
   "mean": "noble"
  },
- "notaro": {
+ "notario": {
+  "lang": "es",
   "mean": "notary"
  },
  "occhiale": {
@@ -473,18 +482,23 @@
   "lang": "tr",
   "mean": "room"
  },
+ "oficiales": {
+  "he": "האופיסייאלים",
+  "lang": "es"
+ },
  "ordre azul": {
   "lang": "es",
   "mean": "the blue order (a ribbon of knighthood)"
  },
- "orologio": {
-  "note": "The Hebrew follows the Spanish form (reloj)"
+ "palacio": {
+  "lang": "es",
+  "mean": "palace"
  },
  "palacios": {
   "lang": "es"
  },
  "palazzo": {
-  "note": "The Hebrew follows the Spanish form (palacio)"
+  "lang": "it"
  },
  "pan esponjado": {
   "lang": "es",
@@ -505,6 +519,10 @@
  },
  "patron di carretta": {
   "mean": "master carter"
+ },
+ "pavón": {
+  "lang": "es",
+  "mean": "peacock"
  },
  "peten": {
   "skip": true
@@ -550,17 +568,11 @@
  "qeretz": {
   "skip": true
  },
- "quadro": {
-  "note": "The Hebrew follows the Spanish form (cuadro)"
- },
  "rabarbaro": {
   "mean": "rhubarb"
  },
  "raccolta": {
   "mean": "collection"
- },
- "raccomandazione": {
-  "note": "The Hebrew follows the Spanish form (recomendación)"
  },
  "raḥam raḥamatayim": {
   "skip": true
@@ -569,8 +581,11 @@
   "lang": "es"
  },
  "recomendación": {
-  "he": "ריקו'",
   "lang": "es"
+ },
+ "refresco": {
+  "lang": "es",
+  "mean": "refreshment"
  },
  "relogio": {
   "he": "רילוייוזו",
@@ -593,15 +608,14 @@
   "he": "ביטראטו",
   "lang": "es"
  },
- "rinfresco": {
-  "mean": "refreshment"
- },
- "ruota": {
+ "roda": {
   "he": "רוד\"א",
-  "note": "The Hebrew has the Spanish or Portuguese form (rueda, roda)"
+  "lang": "es",
+  "note": "Portuguese and Ladino for wheel (Spanish rueda)"
  },
- "ruote": {
-  "he": "רודאס"
+ "rodas": {
+  "he": "רודאס",
+  "lang": "es"
  },
  "sala": {
   "rx": "\\S*[סש]אל[אה]\\b"
@@ -634,8 +648,8 @@
  "semikha": {
   "skip": true
  },
- "senato": {
-  "note": "The Hebrew follows the Spanish form (senado)"
+ "senado": {
+  "lang": "es"
  },
  "sequestro": {
   "mean": "sequestration"
@@ -660,9 +674,6 @@
  "specola": {
   "mean": "observatory"
  },
- "stato": {
-  "note": "The Hebrew follows the Spanish form (estado)"
- },
  "tabacchiera": {
   "mean": "snuffbox"
  },
@@ -685,8 +696,9 @@
  "topçu": {
   "lang": "tr"
  },
- "torre torta": {
-  "note": "The Hebrew follows the Spanish form (torre tuerta)"
+ "torre tuerta": {
+  "lang": "es",
+  "mean": "the leaning tower (of Pisa)"
  },
  "transito": {
   "mean": "transit"
@@ -705,9 +717,6 @@
  },
  "tzur": {
   "skip": true
- },
- "ufficiali": {
-  "note": "The Hebrew follows the Spanish form (oficiales)"
  },
  "ungari": {
   "mean": "Hungarian ducats"

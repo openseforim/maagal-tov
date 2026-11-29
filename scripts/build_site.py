@@ -451,10 +451,10 @@ def words_page():
 heard: a carriage, a spyglass, a passport, an officer of the Ottoman court. The translation gives such a word in round
 brackets after its English, and this index collects those brackets. The Hebrew spelling is the one in the text, with
 any prefixed particle (ה, ב, ל, ו) as it stands there; where the word comes more than once, up to three spellings are
-shown. The Latin-letter form is the one in the translation, which mostly uses the Italian word. The Ḥida's own speech
-was Judeo-Spanish, and his spelling often follows the Spanish form (פלאסיו, palacio, for a palace in Italy); a note says
-so where it is plain. The language of each word was set by hand and can be wrong for words that Italian, Spanish and
-Portuguese share. Words that the translation keeps in the running text without brackets (calesse, gevir, Signor) and
+shown. The Latin-letter form is the one in the translation. The Ḥida's own speech was Judeo-Spanish, and in Italy he
+often writes the Spanish word and not the Italian one (פלאסיו, palacio, for a palace in Mantua; קארוסה, carroza, for a
+carriage); the translation gives the form that the Hebrew spells. The language of each word was set by hand and can
+be wrong for words that Italian, Spanish and Portuguese share. Words that the translation keeps in the running text without brackets (calesse, gevir, Signor) and
 the names of coins are not listed, and the 1885 parts are not searched. Numbers are paragraph numbers of the full
 diary (page of Freimann's edition, then the paragraph on that page).</p>
 </details>
