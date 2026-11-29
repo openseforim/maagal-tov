@@ -1,0 +1,433 @@
+livorno	Livorno
+tunis	Tunis
+sousse	Sousse
+egypt	Egypt
+algiers	Algiers
+tripoli	Tripoli
+jerusalem	Jerusalem
+hebron	Hebron
+safed	Safed
+constantinople	Constantinople
+izmir	Izmir
+salonika	Salonika
+belgrade	Belgrade
+bosnia	Bosnia
+vienna	Vienna
+italy	Italy
+pisa	Pisa
+romagna	Romagna
+florence	Florence
+senigallia	Senigallia
+ancona	Ancona
+padua	Padua
+fusina	Fusina
+venice	Venice
+san-marco	San Marco
+rialto	Rialto
+arsenal	Arsenal
+zecca	Zecca
+ragusa	Ragusa
+genoa	Genoa
+ferrara	Ferrara
+verona	Verona
+friuli	Friuli
+gradisca	Gradisca
+modena	Modena
+reggio	Reggio
+mantua	Mantua
+trieste	Trieste
+turin	Turin
+moncalvo	Moncalvo
+france	France
+avignon	Avignon
+paris	Paris
+seine	Seine
+versailles	Versailles
+nimes	Nîmes
+montpellier	Montpellier
+pezenas	Pézenas
+narbonne	Narbonne
+bordeaux	Bordeaux
+bayonne	Bayonne
+valenciennes	Valenciennes
+brussels	Brussels
+flanders	Flanders
+amsterdam	Amsterdam
+rotterdam	Rotterdam
+london	London
+germany	Germany
+lisbon	Lisbon
+arabistan	Arabistan
+china	China
+przemysl	Przemyśl
+place-halhul	Ḥalḥul
+place-dawaime	ed-Dawa'ime
+place-sumsum	Sumsum
+place-deir	Deir
+place-bir-el-abd	Bir el-Abd
+place-mit-ghamr	Mit Ghamr
+place-bulaq	Bulaq
+place-cairo	Cairo
+place-rosetta	Rosetta
+place-monte-san-savino	Monte San Savino
+place-lippiano	Lippiano
+place-urbino	Urbino
+place-argenta	Argenta
+place-finale	Finale di Modena
+place-governolo	Governolo
+place-tyrol	Tyrol
+place-trento	Trento
+place-bolzano	Bolzano
+place-innsbruck	Innsbruck
+place-pfersee	Pfersee
+place-kriegshaber	Kriegshaber
+place-buttenwiesen	Buttenwiesen
+place-harburg	Harburg
+place-oettingen	Oettingen
+place-wassertrudingen	Wassertrüdingen
+place-ansbach	Ansbach
+place-wittelshofen	Wittelshofen
+place-bechhofen	Bechhofen
+place-lehrberg	Lehrberg
+place-furth	Fürth
+place-beiersdorf	Baiersdorf
+place-forchheim	Forchheim
+place-buttenheim	Buttenheim
+place-hirschaid	Hirschaid
+place-bamberg	Bamberg
+place-ebelsbach	Ebelsbach
+place-knetzgau	Knetzgau
+place-main	River Main
+place-hassfurt	Hassfurt
+place-schonungen	Schonungen
+place-schweinfurt	Schweinfurt
+place-niederwerrn	Niederwerrn
+place-geldersheim	Geldersheim
+place-arnstein	Arnstein
+place-thungen	Thüngen
+place-himmelstadt	Himmelstadt
+place-laudenbach	Laudenbach
+place-zellingen	Zellingen
+place-leinach	Leinach
+place-greusenheim	Greusenheim
+place-hochberg	Höchberg
+place-heidingsfeld	Heidingsfeld
+place-neubrunn	Neubrunn
+place-wertheim	Wertheim
+place-fechenbach	Fechenbach
+place-freudenberg	Freudenberg
+place-miltenberg	Miltenberg
+place-heubach	Heubach
+place-klingenberg	Klingenberg
+place-worth	Wörth
+place-wallstadt	Kleinwallstadt
+place-aschaffenburg	Aschaffenburg
+place-seligenstadt	Seligenstadt
+place-mainz	Mainz
+place-hanau	Hanau
+place-metz	Metz
+place-kaluszyn	Kałuszyn
+place-worms	Worms
+place-hamburg	Hamburg
+place-altona	Altona
+place-wandsbek	Wandsbek
+place-poland	Poland
+place-gernsheim	Gernsheim
+place-oppenheim	Oppenheim
+place-bingen	Bingen
+place-sankt-goar	Sankt Goar
+place-boppard	Boppard
+place-koblenz	Koblenz
+place-neuwied	Neuwied
+place-bonn	Bonn
+place-deutz	Deutz
+place-cologne	Cologne
+place-zons	Zons
+place-dusseldorf	Düsseldorf
+place-urdingen	Uerdingen
+place-mors	Moers
+place-rheinberg	Rheinberg
+place-xanten	Xanten
+place-cleve	Cleve
+place-nijmegen	Nijmegen
+place-noorden	Naarden near Amsterdam
+place-arnhem	Arnhem
+place-amersfoort	Amersfoort
+place-hellevoetsluis	Hellevoetsluis
+place-holland	Holland
+place-england	England
+place-harwich	Harwich
+place-tower-of-london	Tower of London
+place-dover	Dover
+place-calais	Calais
+place-blaye	Blaye
+saint-esprit	Saint-Esprit
+peyrehorade	Peyrehorade
+toulouse	Toulouse
+lunel	Lunel
+carpentras	Carpentras
+lisle	L'Isle
+cavaillon	Cavaillon
+rhone	Rhône
+spain	Spain
+portugal	Portugal
+nice	Nice
+braus-brouis	Col de Braus and Col de Brouis
+colle-di-tenda	Colle di Tenda
+cuneo	Cuneo
+fossano	Fossano
+carmagnola	Carmagnola
+vercelli	Vercelli
+casale	Casale Monferrato
+alessandria	Alessandria
+portoferraio	Portoferraio
+piombino	Piombino
+civitavecchia	Civitavecchia
+rome	Rome
+naples	Naples
+sicily	Sicily
+stromboli-vulcano	Stromboli and Vulcano
+messina	Messina
+morea	Morea
+cerigo	Cerigo
+candia	Candia
+archipelago	Archipelago
+chios	Chios
+kara-burun	Kara Burun
+candarli	Çandarlı
+dardanelles	Boğaz Hisar
+gallipoli	Gallipoli
+tekirdag	Tekirdağ
+marmara	Marmara
+samos	Samos
+kos	Kos
+patmos	Patmos
+rhodes	Rhodes
+cyprus	Cyprus
+beirut	Beirut
+jaffa	Jaffa
+ramla	Ramla
+battir	Battir
+sidon	Sidon
+kapotkia	Kapotkia
+yatta-samu	Yatta and Samu
+el-arish	El-Arish
+gaza	Gaza
+qatya	Qaṭya
+bilbeis	Bilbeis
+alexandria	Alexandria
+damascus	Damascus
+mecca	Mecca
+acre	Acre
+cao-dukra	Cao Dukra
+rigl-al-qaro	Rigl al-Qaro
+dar-al-yafriha	Dar al-Yafriḥa
+aleppo	Aleppo
+bizerte	Bizerte
+siena	Siena
+poggibonsi	Poggibonsi
+pontedera	Pontedera
+asciano	Asciano
+scala	Scala
+bagni-san-giuliano	Bagni di San Giuliano
+piazza-dei-cavalieri	Piazza dei Cavalieri
+giardino-dei-semplici	Giardino dei Semplici
+boboli	Boboli Gardens
+tuscany	Tuscany
+bologna	Bologna
+maschere	Maschere
+pietramala	Pietramala
+faenza	Faenza
+cesena	Cesena
+lugo	Lugo
+pesaro	Pesaro
+loreto	Loreto
+casa-bruciata	Casa Bruciata
+marotta	Marotta
+place-piedmont	Piedmont
+rimini	Rimini
+forli	Forlì
+felonica	Felonica
+sermide	Sermide
+revere	Revere
+bozzolo	Bozzolo
+rivarolo	Rivarolo
+colorno	Colorno
+virgiliana	Virgiliana
+palazzo-te	Palazzo Te
+arena-verona	Arena of Verona
+giardino-gazzola	Giardino Gazzola
+montebello	Montebello
+vicenza	Vicenza
+pappafava	Garden of Pappafava
+bucintoro	Bucintoro
+milan	Milan
+parma	Parma
+hungary	Hungary
+athens	Athens
+barcelona	Barcelona
+mestre	Mestre
+conegliano	Conegliano
+fontanafredda	Fontanafredda
+valvasone	Valvasone
+tagliamento	Tagliamento
+codroipo	Codroipo
+udine	Udine
+torre	Torre
+nogaredo	Nogaredo
+gorizia	Gorizia
+wilmersdorf	Wilhermsdorf
+place-san-giovanni	San Giovanni
+gaurim	Chiavris
+san-daniele	San Daniele
+sacile	Sacile
+polesella	Polesine
+pontelagoscuro	Pontelagoscuro
+bondeno	Bondeno
+guastalla	Guastalla
+brescello	Brescello
+place-ostrog	Ostrog
+checiny	Chęciny
+taro	Taro
+fiorenzuola	Fiorenzuola
+borgo	Borgo
+piacenza	Piacenza
+trebbia	Trebbia
+castel-san-giovanni	Castel San Giovanni
+voghera	Voghera
+tortona	Tortona
+novi	Novi
+campomorone	Campomorone
+zante	Zante
+porto-noli	Porto Noli
+var	Var
+antibes	Antibes
+la-napoule	La Napoule
+cannes	Cannes
+frejus	Fréjus
+brignoles	Brignoles
+aix	Aix
+comtat	Comtat Venaissin
+durance	Durance
+prague	Prague
+marseille	Marseille
+apta	Apta
+frankfurt	Frankfurt am Main
+salon	Salon
+beaucaire	Beaucaire
+villeneuve	Villeneuve
+mannheim	Mannheim
+carcassonne	Carcassonne
+meze	Moux
+alzonne	Alzonne
+castelnaudary	Castelnaudary
+villefranche	Villefranche
+castanet	Castanet
+tolosa	Tolosa
+languedoc	Languedoc
+lisle-jourdain	L'Isle-Jourdain
+gimont	Gimont
+auch	Auch
+mirande	Mirande
+rabastens	Rabastens
+tarbes	Tarbes
+pau	Pau
+orthez	Orthez
+puyoo	Puyoô
+saint-vincent	Saint-Vincent-de-Tyrosse
+castets	Castets
+laharie	Laharie
+labouheyre	Labouheyre
+le-muret	Le Muret
+belin	Belin
+place-carbon-blanc	Carbon-Blanc
+place-saint-andre-de-cubzac	Saint-André-de-Cubzac
+place-pelatzut	Pelatzut
+place-chevanceaux	Chevanceaux
+place-barbezieux	Barbezieux
+place-angouleme	Angoulême
+place-mansle	Mansle
+place-ruffec	Ruffec
+place-chaunay	Chaunay
+place-vivonne	Vivonne
+place-poitiers	Poitiers
+place-chatellerault	Châtellerault
+place-port-de-piles	Port-de-Piles
+place-dibona	Dibona
+place-tours	Tours
+place-amboise	Amboise
+place-blois	Blois
+place-beaugency	Beaugency
+place-orleans	Orléans
+place-toury	Toury
+place-etampes	Étampes
+place-longjumeau	Longjumeau
+place-havre	Le Havre
+place-picquigny	Picquigny
+place-louvres	Louvres
+place-han-louis	Ḥan Louis
+place-gournay	Gournay
+place-roye	Roye
+place-peronne	Péronne
+place-epehy	Paï
+place-cambrai	Cambrai
+place-mons	Mons
+place-soignies	Soignies
+place-antwerp	Antwerp
+place-mechelen	Mechelen
+place-moerdijk	Moerdijk
+place-brabant	Brabant
+place-puttershoek	Puttershoek
+place-dragaho	Dragaho
+place-berlin	Berlin
+place-lerida	Lérida
+place-bolechow	Bolechów
+place-maarssen	Maarssen
+place-angora	Angora
+place-america	America
+place-leiden	Leiden
+place-leidschendam	Leidschendam
+place-scheveningen	Scheveningen
+place-eisenstadt	Eisenstadt
+place-delft	Delft
+place-zeeland	Zeeland
+place-lillo	Lillo
+place-middelburg	Middelburg
+place-pelipo	Pelipo
+place-pont-sainte-maxence	Pont-Sainte-Maxence
+place-lyon	Lyon
+place-chailly	Chailly
+place-pont-sur-yonne	Pont-sur-Yonne
+place-joigny	Joigny
+place-vermenton	Vermenton
+place-houvrai	Rouvray
+place-arnay-le-duc	Arnay-le-Duc
+place-chalon	Chalon
+place-macon	Mâcon
+place-reyssouze	Reyssouze
+place-saone	Saône
+place-geneva	Geneva
+place-basel	Basel
+place-savoy	Savoy
+place-la-verpilliere	La Verpillière
+place-la-tour-du-pin	La Tour-du-Pin
+place-pont-de-beauvoisin	Pont-de-Beauvoisin
+place-chambery	Chambéry
+place-aiguebelle	Aiguebelle
+place-les-echelles	Les Échelles
+place-laniza	Laniza
+place-la-chapelle	La Chapelle
+place-saint-jean-de-maurienne	Saint-Jean-de-Maurienne
+place-modane	Modane
+place-mont-cenis	Mont Cenis
+place-lanslebourg	Lanslebourg
+place-novalesa	Novalesa
+place-sant-ambrogio	Sant'Ambrogio
+place-chivasso	Chivasso
+place-dora	Dora
+place-voltaggio	Voltaggio
+place-bocchetta	Bocchetta
+place-lerici	Lerici
+place-massa	Massa
+place-stagno	Stagno
+place-lucca	Lucca
