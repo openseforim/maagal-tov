@@ -19,7 +19,8 @@ mother's father, Joseph Bialer, was an Ashkenazi who had come to the Land of Isr
 1700. He studied with the leading Jerusalem scholars of his youth, among them Ḥayyim ibn Attar (the *Or ha-Ḥayyim*), and
 later belonged to the circle of kabbalists around Shalom Sharabi.
 
-He left the Land of Israel twice as an emissary of the Jews of Hebron:
+He left the Land of Israel twice as an emissary of the Jews of Hebron (both routes are on the
+[map of the journeys](map.html)):
 
 - **1753–1758:** Egypt, Italy, Germany, Holland, France and England. In Amsterdam he was offered, and refused, the post of
   rabbi of the Sephardi community.
@@ -79,8 +80,9 @@ Amsterdam to the Holy Land.
 
 ## 3. The map of the second journey
 
-The parts in this reader move through very different political worlds. Each place he names is in the
-[index of people, places and books](names.html#t-place), with links to the paragraphs.
+The parts in this reader move through very different political worlds. The [map of the journeys](map.html) shows
+both missions stop by stop, 1753–58 and 1772–78, and each stop links to its paragraph. Each place he names is also in
+the [index of people, places and books](names.html#t-place).
 
 **Tunis.** A province of the Ottoman Empire in name, ruled in fact by its own Husainid beys. The Jewish community was
 divided between the old local Jews and the "Livornese" (*Grana*), merchants of Italian and Sephardi origin. A Jewish
