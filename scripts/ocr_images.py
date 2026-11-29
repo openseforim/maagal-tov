@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import split_image  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
-KRAKEN = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\syriac-ocr\.venv\Scripts\kraken.exe")
+KRAKEN = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\syriac-ocr\.venv\Scripts\kraken.exe")
 MODEL = Path(r"C:\Users\ezrab\AppData\Local\htrmopo\htrmopo\1980fa54-b49e-5256-95b6-928290bc48f8\medium.safetensors")
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
 a = sys.argv[1:]

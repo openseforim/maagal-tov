@@ -1,7 +1,7 @@
 # Brief: proofread and translate one unit of the Ḥida's *Ma'agal Tov* (Freimann's edition)
 
 You work on the Open Seforim reader of the Ḥida's travel diary *Ma'agal Tov* (Ḥayyim Yosef David Azulai, 1724–1806).
-The 1885 printing is already translated (C:\Users\ezrab\Ezra Brandt\Claude\maagal-tov\data\en\part-NN.en.txt). Now we add
+The 1885 printing is already translated (C:\Users\ezrab\Ezra Brandt\Claude\judaica\maagal-tov\data\en\part-NN.en.txt). Now we add
 the full diary from A. Freimann's edition, *Ma'agal Tov ha-Shalem* (Berlin 1921, Jerusalem 1934), pp. 1–180: the first
 journey (1753–58, pp. 1–48) and the second journey (1772–78, pp. 49–180). Your unit is five printed pages.
 
@@ -58,7 +58,7 @@ so you do not know the people of the pages before yours: identify people from yo
   and his blessings and formulas short ("may God heal her", "praise God").
 - Dates: Freimann's entries begin "Month Day. Weekday". Render as `17 Av [Wednesday 20 August 1777]:` — Hebrew day and
   month as written, then the civil date in gray brackets. Work out the civil date and check the weekday with
-  `py -3.13 -I C:\Users\ezrab\Ezra Brandt\Claude\maagal-tov\scripts\hebdate.py <year> <month> <day>` (months: Nisan=1 …
+  `py -3.13 -I C:\Users\ezrab\Ezra Brandt\Claude\judaica\maagal-tov\scripts\hebdate.py <year> <month> <day>` (months: Nisan=1 …
   Elul=6, Tishrei=7 … Adar=12, Adar II=13). Find the Jewish year from the year headings and the previous entries; the
   weekday must agree. Night (ליל, בתחילת הלילה) belongs to the next Hebrew day: give the civil evening ("[the evening of
   …]"). Where the weekday does not fit, say so in a note.
@@ -105,7 +105,7 @@ is the evening before Thursday, so do not write "Thursday night".
 
 ## 4. Output
 
-Write `C:\Users\ezrab\Ezra Brandt\Claude\maagal-tov\data\fr\uNN.json` (UTF-8, `ensure_ascii=False`, indent 1):
+Write `C:\Users\ezrab\Ezra Brandt\Claude\judaica\maagal-tov\data\fr\uNN.json` (UTF-8, `ensure_ascii=False`, indent 1):
 
 ```json
 {"unit": 22, "pages": [106, 110],

@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-PDF = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\openseforim-scans\scans\hida-maagal-tov\hebrewbooks_21838_freimann.pdf")
+PDF = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\scans\hida-maagal-tov\hebrewbooks_21838_freimann.pdf")
 OUT = ROOT / "data" / "lines"      # variant s2: 2x, softened
 SCALE = 2
 

@@ -2,7 +2,7 @@
 
     py -3.13 -I tools\\match_geonames.py
 
-Input: C:\\Users\\ezrab\\Ezra Brandt\\Claude\\_corpora\\geonames\\cities500.zip (downloaded by the owner from
+Input: C:\\Users\\ezrab\\Ezra Brandt\\Claude\\judaica\\corpora\\geonames\\cities500.zip (downloaded by the owner from
 download.geonames.org; every place of more than 500 people). A place is matched by its name, its ASCII name or one of
 its alternate names. Where several places have the name, the one in a country of the Ḥida's journeys with the most
 people is taken, and the entry is marked "check": true when a second candidate in those countries is not much
@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-ZIP = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\_corpora\geonames\cities500.zip")
+ZIP = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\corpora\geonames\cities500.zip")
 COUNTRIES = set("IT FR NL DE BE GB CH AT TN EG TR IL PS LB SY GR CY LY DZ HR SI MT MC SM ES PT PL CZ HU JO SA RU UA".split())
 SKIP = re.compile(r"^(Sights|Congregations|Synagogues|The |Land of|Holy Land)", re.I)
 

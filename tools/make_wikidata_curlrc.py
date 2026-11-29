@@ -15,7 +15,7 @@ from urllib.parse import quote
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-OUT_DIR = "C:/Users/ezrab/Ezra Brandt/Claude/_corpora/wikidata/coords"
+OUT_DIR = "C:/Users/ezrab/Ezra Brandt/Claude/judaica/corpora/wikidata/coords"
 SKIP = re.compile(r"^(Sights|Congregations|Synagogues|The |Land of|Holy Land)", re.I)
 
 ents = json.loads((ROOT / "data" / "index" / "entities.json").read_text(encoding="utf-8"))
@@ -28,7 +28,7 @@ for x in ents:
         rows.append((x["id"], name))
 lines = [
     "# Wikidata items and coordinates for the places of Ma'agal Tov (issue 9, the map). Run in a terminal:",
-    '#   curl.exe --config "C:/Users/ezrab/Ezra Brandt/Claude/maagal-tov/tools/wikidata_coords.curlrc"',
+    '#   curl.exe --config "C:/Users/ezrab/Ezra Brandt/Claude/judaica/maagal-tov/tools/wikidata_coords.curlrc"',
     "# %d requests of 50 places, two seconds apart. One JSON file per request is written to the output-dir." % ((len(rows) + 49) // 50),
     "location", "create-dirs", "show-error", "retry = 5", "retry-delay = 10", 'rate = "30/m"',
     'user-agent = "maagal-tov-map/0.2 (research script)"',

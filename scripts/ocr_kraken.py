@@ -17,8 +17,8 @@ from PIL import Image, ImageFilter
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-PDF = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\openseforim-scans\scans\hida-maagal-tov\hebrewbooks_21838_freimann.pdf")
-KRAKEN = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\syriac-ocr\.venv\Scripts\kraken.exe")
+PDF = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\scans\hida-maagal-tov\hebrewbooks_21838_freimann.pdf")
+KRAKEN = Path(r"C:\Users\ezrab\Ezra Brandt\Claude\judaica\syriac-ocr\.venv\Scripts\kraken.exe")
 MODEL = Path(r"C:\Users\ezrab\AppData\Local\htrmopo\htrmopo\1980fa54-b49e-5256-95b6-928290bc48f8\medium.safetensors")
 ENV = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
 

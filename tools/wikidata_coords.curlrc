@@ -1,5 +1,5 @@
 # Wikidata items and coordinates for the places of Ma'agal Tov (issue 9, the map). Run in a terminal:
-#   curl.exe --config "C:/Users/ezrab/Ezra Brandt/Claude/maagal-tov/tools/wikidata_coords.curlrc"
+#   curl.exe --config "C:/Users/ezrab/Ezra Brandt/Claude/judaica/maagal-tov/tools/wikidata_coords.curlrc"
 # 9 requests of 50 places, two seconds apart. One JSON file per request is written to the output-dir.
 location
 create-dirs
@@ -8,7 +8,7 @@ retry = 5
 retry-delay = 10
 rate = "30/m"
 user-agent = "maagal-tov-map/0.2 (research script)"
-output-dir = "C:/Users/ezrab/Ezra Brandt/Claude/_corpora/wikidata/coords"
+output-dir = "C:/Users/ezrab/Ezra Brandt/Claude/judaica/corpora/wikidata/coords"
 url = "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Livorno%7CTunis%7CSousse%7CEgypt%7CAlgiers%7CTripoli%7CJerusalem%7CHebron%7CSafed%7CConstantinople%7CIzmir%7CSalonika%7CBelgrade%7CBosnia%7CVienna%7CItaly%7CPisa%7CRomagna%7CFlorence%7CSenigallia%7CAncona%7CPadua%7CFusina%7CVenice%7CSan%20Marco%7CRialto%7CArsenal%7CZecca%7CRagusa%7CGenoa%7CFerrara%7CVerona%7CFriuli%7CGradisca%7CModena%7CReggio%7CMantua%7CTrieste%7CTurin%7CMoncalvo%7CFrance%7CAvignon%7CParis%7CSeine%7CVersailles%7CN%C3%AEmes%7CMontpellier%7CP%C3%A9zenas%7CNarbonne%7CBordeaux&props=claims%7Clabels%7Cdescriptions%7Csitelinks&languages=en&sitefilter=enwiki&format=json"
 output = "batch01.json"
 url = "https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Bayonne%7CValenciennes%7CBrussels%7CFlanders%7CAmsterdam%7CRotterdam%7CLondon%7CGermany%7CLisbon%7CArabistan%7CChina%7CPrzemy%C5%9Bl%7C%E1%B8%A4al%E1%B8%A5ul%7Ced-Dawa%27ime%7CSumsum%7CDeir%7CBir%20el-Abd%7CMit%20Ghamr%7CBulaq%7CCairo%7CRosetta%7CMonte%20San%20Savino%7CLippiano%7CUrbino%7CArgenta%7CFinale%20di%20Modena%7CGovernolo%7CTyrol%7CTrento%7CBolzano%7CInnsbruck%7CPfersee%7CKriegshaber%7CButtenwiesen%7CHarburg%7COettingen%7CWassertr%C3%BCdingen%7CAnsbach%7CWittelshofen%7CBechhofen%7CLehrberg%7CF%C3%BCrth%7CBaiersdorf%7CForchheim%7CButtenheim%7CHirschaid%7CBamberg%7CEbelsbach%7CKnetzgau%7CRiver%20Main&props=claims%7Clabels%7Cdescriptions%7Csitelinks&languages=en&sitefilter=enwiki&format=json"

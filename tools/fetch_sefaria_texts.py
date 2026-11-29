@@ -2,7 +2,7 @@
 
 Run it yourself in a terminal (the agent shell may not use the network):
 
-    py -3.13 "C:\\Users\\ezrab\\Ezra Brandt\\Claude\\maagal-tov\\tools\\fetch_sefaria_texts.py"
+    py -3.13 "C:\\Users\\ezrab\\Ezra Brandt\\Claude\\judaica\\maagal-tov\\tools\\fetch_sefaria_texts.py"
 
 It needs the gcloud CLI. The bucket is public, so no sign-in is used. For each group below it lists
 gs://sefaria-export/json/<prefix>/**/Hebrew/merged.json and copies each file to
