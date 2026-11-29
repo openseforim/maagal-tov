@@ -293,6 +293,8 @@ the places he passed through, dates and hours, money, people and titles, travel,
 with a list of further reading.</p>
 <p><b><a href="names.html">Index of people, places and books</a></b>: the Ḥida's family, the rabbis, gevirim and
 noblemen he met, the earlier authors he names, the places, his own works and the other books he read or saw, each with links to the paragraphs.</p>
+<p><b><a href="words.html">Index of foreign words</a></b>: the Italian, Spanish, French, Turkish and Arabic words that the Ḥida writes in Hebrew letters,
+with the Hebrew spelling, the meaning and links to the paragraphs of the full diary.</p>
 
 <h2>The Hebrew text</h2>
 <ul>
@@ -432,6 +434,40 @@ educated guess that the note on that passage explains; such guesses are marked "
     print(f"wrote docs/names.html: {n} entries")
 
 
+def words_page():
+    """docs/words.html: index of foreign words in the full diary (scripts/words_index.py, data/index/words.json)."""
+    import words_index as wi
+    ents = wi.entries(wi.load_paras())
+    body = wi.page(ents)
+    page = HEAD.format(title="Index of foreign words — Ḥida, Ma'agal Tov") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Foreign words</span></nav>
+<p class="title-he" lang="he" dir="rtl">מעגל טוב</p>
+<h1>Index of foreign words</h1>
+<p class="sub">Italian, Spanish, French, Turkish and Arabic words that the Ḥida writes in Hebrew letters, with links to the paragraphs</p>
+<details class="about"><summary>About this index</summary>
+<p class="meta">{len(ents)} words from the full diary (Freimann's edition). The Ḥida names many things by the word he
+heard: a carriage, a spyglass, a passport, an officer of the Ottoman court. The translation gives such a word in round
+brackets after its English, and this index collects those brackets. The Hebrew spelling is the one in the text, with
+any prefixed particle (ה, ב, ל, ו) as it stands there; where the word comes more than once, up to three spellings are
+shown. The Latin-letter form is the one in the translation, which mostly uses the Italian word. The Ḥida's own speech
+was Judeo-Spanish, and his spelling often follows the Spanish form (פלאסיו, palacio, for a palace in Italy); a note says
+so where it is plain. The language of each word was set by hand and can be wrong for words that Italian, Spanish and
+Portuguese share. Words that the translation keeps in the running text without brackets (calesse, gevir, Signor) and
+the names of coins are not listed, and the 1885 parts are not searched. Numbers are paragraph numbers of the full
+diary (page of Freimann's edition, then the paragraph on that page).</p>
+</details>
+</header>
+<article class="names">
+{body}
+</article>
+<footer><nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav></footer>
+</body>
+</html>
+"""
+    (DOCS / "words.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/words.html: {len(ents)} words")
+
+
 def main():
     DOCS.mkdir(exist_ok=True)
     full_rows, full_anchors, back, full_blocks = build_full.build(HEAD, roman)
@@ -471,6 +507,7 @@ def main():
     background_page()
     anchors.update(full_anchors)
     names_page(anchors, full_blocks)
+    words_page()
     work_json()
 
 

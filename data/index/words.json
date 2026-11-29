@@ -1,0 +1,761 @@
+{
+ "_default_lang": "it",
+ "acciones": {
+  "lang": "es",
+  "rx": "א[קכ]?[סצ]יי?ונ\\S*"
+ },
+ "adia": {
+  "skip": true
+ },
+ "anchovas": {
+  "he": "אינ'ג'וב'אם",
+  "lang": "es",
+  "mean": "anchovies"
+ },
+ "artificio": {
+  "mean": "device"
+ },
+ "arzuhal": {
+  "lang": "tr",
+  "mean": "petition"
+ },
+ "atlas": {
+  "lang": "tr",
+  "mean": "satin"
+ },
+ "auberge": {
+  "lang": "fr",
+  "mean": "inn"
+ },
+ "avvocatos": {
+  "lang": "es",
+  "mean": "advocates"
+ },
+ "azul": {
+  "lang": "es",
+  "mean": "blue",
+  "rx": "אזול\\S*"
+ },
+ "ba-shamayim": {
+  "skip": true
+ },
+ "bacina": {
+  "lang": "es",
+  "mean": "basin"
+ },
+ "bagni": {
+  "rx": "\\S*באנ?יי?[וי]\\S*"
+ },
+ "baheret": {
+  "skip": true
+ },
+ "ballena": {
+  "he": "ואלינה",
+  "lang": "es",
+  "mean": "whale"
+ },
+ "barco": {
+  "lang": "es"
+ },
+ "baule": {
+  "rx": "\\S*בא?[הא]ול\\S*"
+ },
+ "bauli": {
+  "rx": "\\S*בא?[הא]ול\\S*"
+ },
+ "baúl": {
+  "lang": "es",
+  "rx": "\\S*בא?[הא]ול\\S*"
+ },
+ "baúles": {
+  "lang": "es",
+  "rx": "\\S*בא?[הא]ול\\S*"
+ },
+ "beten": {
+  "skip": true
+ },
+ "biddag": {
+  "skip": true
+ },
+ "biglietti": {
+  "mean": "tickets",
+  "rx": "\\S*ביי?לי?יט\\S*"
+ },
+ "biglietto": {
+  "rx": "\\S*ביי?לי?יט\\S*"
+ },
+ "billete": {
+  "lang": "es"
+ },
+ "bishvil": {
+  "skip": true
+ },
+ "bolsa": {
+  "lang": "es"
+ },
+ "bucintoro": {
+  "mean": "the state barge of Venice"
+ },
+ "by the name he had given it": {
+  "skip": true
+ },
+ "büyük imrahor": {
+  "lang": "tr",
+  "mean": "great master of the horse"
+ },
+ "caja": {
+  "lang": "es",
+  "mean": "case, box",
+  "rx": "\\S*קא[שחזג][\"']?[אה]\\S*"
+ },
+ "calma": {
+  "lang": "es"
+ },
+ "campana": {
+  "he": "קאנפאנה",
+  "mean": "bell"
+ },
+ "campanas": {
+  "he": "קאנפאנאם",
+  "lang": "es"
+ },
+ "canapé": {
+  "lang": "fr",
+  "mean": "sofa"
+ },
+ "captain": {
+  "form": "reis",
+  "lang": "tr",
+  "mean": "captain of a ship",
+  "rx": "\\S*ראי[זס]\\b"
+ },
+ "carretta": {
+  "rx": "\\S*קארי?ט[אה]\\S*"
+ },
+ "cartas": {
+  "lang": "es",
+  "mean": "cards"
+ },
+ "cebeci": {
+  "lang": "tr",
+  "mean": "armorers",
+  "rx": "\\S*גיביגי\\S*"
+ },
+ "che strapazzò alla servitù": {
+  "mean": "who ill-used the servants"
+ },
+ "churl": {
+  "skip": true
+ },
+ "cioccolata": {
+  "mean": "chocolate",
+  "rx": "\\S*[גצש][\"'י]?ו?קולא?ט\\S*"
+ },
+ "colla": {
+  "mean": "size (glue)",
+  "rx": "\\S*קול[אה]\\b"
+ },
+ "complimento": {
+  "note": "The Hebrew follows the Spanish form (cumplimiento)"
+ },
+ "corcho": {
+  "lang": "es"
+ },
+ "cuadros": {
+  "lang": "es",
+  "mean": "pictures"
+ },
+ "curiosidad": {
+  "lang": "es"
+ },
+ "dados": {
+  "lang": "es"
+ },
+ "dames": {
+  "lang": "es",
+  "mean": "ladies"
+ },
+ "de l'altea": {
+  "mean": "of marshmallow (the plant)"
+ },
+ "deliberación": {
+  "lang": "es"
+ },
+ "deputados": {
+  "lang": "es"
+ },
+ "derekh": {
+  "skip": true
+ },
+ "derekh eretz": {
+  "skip": true
+ },
+ "dibas": {
+  "lang": "tr"
+ },
+ "diligenza": {
+  "note": "The Hebrew follows the Spanish form (diligencia)"
+ },
+ "ditale": {
+  "he": "דיראל",
+  "mean": "thimble",
+  "note": "The Hebrew follows the Spanish form (dedal)"
+ },
+ "dobla": {
+  "lang": "es",
+  "mean": "a double piece (coin)",
+  "rx": "\\S*דובל\\S*"
+ },
+ "ducati correnti": {
+  "mean": "current ducats"
+ },
+ "eco": {
+  "he": "היק\"ו",
+  "mean": "echo"
+ },
+ "eli": {
+  "skip": true
+ },
+ "enfants trouvés": {
+  "lang": "fr",
+  "mean": "the foundling hospital",
+  "rx": "\\S*אינפאן טרובי"
+ },
+ "eretz": {
+  "skip": true
+ },
+ "esbirro": {
+  "mean": "constable"
+ },
+ "especieria": {
+  "lang": "es"
+ },
+ "espineta": {
+  "lang": "es"
+ },
+ "estatuas": {
+  "lang": "es"
+ },
+ "estofas": {
+  "lang": "es",
+  "mean": "stuffs"
+ },
+ "estuche": {
+  "lang": "es",
+  "mean": "case"
+ },
+ "evangelion": {
+  "skip": true
+ },
+ "eḥad": {
+  "skip": true
+ },
+ "fazzoletti": {
+  "mean": "handkerchiefs"
+ },
+ "filatura": {
+  "mean": "spinning mill"
+ },
+ "fincan": {
+  "lang": "tr",
+  "mean": "cup"
+ },
+ "flat boat": {
+  "form": "piatta",
+  "he": "פיאות\"א",
+  "mean": "flat boat"
+ },
+ "folios": {
+  "lang": "es",
+  "mean": "printed sheets"
+ },
+ "fragole": {
+  "he": "פראולאס",
+  "note": "The Hebrew has the Spanish-sounding form fraulas"
+ },
+ "fábricas": {
+  "lang": "es"
+ },
+ "gabinete": {
+  "lang": "es"
+ },
+ "galletta": {
+  "mean": "silk cocoons"
+ },
+ "gemilut ḥasadim": {
+  "skip": true
+ },
+ "giochi d'acqua": {
+  "mean": "water-works"
+ },
+ "governatore": {
+  "note": "The Hebrew follows the Spanish form (gobernador)"
+ },
+ "gruppi": {
+  "mean": "sealed money bags",
+  "rx": "\\S*גרופ\\S*"
+ },
+ "ha-gomel": {
+  "skip": true
+ },
+ "hazinedar": {
+  "lang": "tr"
+ },
+ "historias": {
+  "lang": "es",
+  "rx": "\\S*י?סטורי\\S*"
+ },
+ "inoculazione": {
+  "mean": "inoculation (against smallpox)"
+ },
+ "ishon": {
+  "skip": true
+ },
+ "jardin": {
+  "lang": "fr",
+  "rx": "\\S*[גח][\"']?ארדי\\S*"
+ },
+ "jardins": {
+  "he": "גיארדינים",
+  "lang": "fr"
+ },
+ "jardín": {
+  "lang": "es",
+  "rx": "\\S*[גח][\"']?ארדי\\S*"
+ },
+ "kaik": {
+  "lang": "tr",
+  "mean": "caique, a small boat"
+ },
+ "kalkan": {
+  "lang": "tr",
+  "mean": "shield"
+ },
+ "kaplan": {
+  "lang": "tr"
+ },
+ "kemer": {
+  "lang": "tr",
+  "mean": "money belt"
+ },
+ "kemitzah": {
+  "skip": true
+ },
+ "keres": {
+  "skip": true
+ },
+ "kinyan": {
+  "skip": true
+ },
+ "kor": {
+  "skip": true
+ },
+ "kurt": {
+  "lang": "tr"
+ },
+ "küçük imrahor": {
+  "lang": "tr",
+  "mean": "lesser master of the horse"
+ },
+ "l'église": {
+  "he": "אינגליג'ה",
+  "lang": "fr"
+ },
+ "lancha": {
+  "lang": "es",
+  "mean": "launch"
+ },
+ "leave that aside": {
+  "skip": true
+ },
+ "lefaḥot": {
+  "skip": true
+ },
+ "licores": {
+  "lang": "es",
+  "mean": "liqueurs",
+  "rx": "\\S*ליקור\\S*"
+ },
+ "liti": {
+  "he": "ליטאס"
+ },
+ "lock": {
+  "form": "chiusa",
+  "he": "גיוז\"ה",
+  "mean": "lock of a canal"
+ },
+ "lotto": {
+  "mean": "lottery"
+ },
+ "ma'amad": {
+  "skip": true
+ },
+ "macchina pneumatica": {
+  "mean": "air pump"
+ },
+ "macchina ruinata": {
+  "mean": "ruined machine"
+ },
+ "magistrados": {
+  "lang": "es"
+ },
+ "many": {
+  "skip": true
+ },
+ "mas'et": {
+  "skip": true
+ },
+ "matara": {
+  "lang": "tr",
+  "mean": "water flask"
+ },
+ "mauz": {
+  "he": "מואיז",
+  "lang": "ar",
+  "mean": "banana"
+ },
+ "meshatteh": {
+  "skip": true
+ },
+ "metropoli": {
+  "lang": "la"
+ },
+ "mevasser": {
+  "skip": true
+ },
+ "minḥah": {
+  "skip": true
+ },
+ "mipanav": {
+  "skip": true
+ },
+ "mipnei": {
+  "skip": true
+ },
+ "mishteh": {
+  "skip": true
+ },
+ "mont": {
+  "lang": "fr",
+  "mean": "mount"
+ },
+ "moral": {
+  "he": "מוראל",
+  "lang": "es",
+  "mean": "mulberry tree"
+ },
+ "moscatello": {
+  "mean": "muscatel wine"
+ },
+ "mücevveze": {
+  "lang": "tr",
+  "mean": "ceremonial turban",
+  "rx": "\\S*מוזאביג\\S*"
+ },
+ "natural": {
+  "lang": "es",
+  "mean": "nature"
+ },
+ "naḥash": {
+  "skip": true
+ },
+ "noble": {
+  "mean": "noble"
+ },
+ "notaro": {
+  "mean": "notary"
+ },
+ "occhiale": {
+  "he": "אוג'אל"
+ },
+ "oda": {
+  "he": "הודה",
+  "lang": "tr",
+  "mean": "room"
+ },
+ "ordre azul": {
+  "lang": "es",
+  "mean": "the blue order (a ribbon of knighthood)"
+ },
+ "orologio": {
+  "note": "The Hebrew follows the Spanish form (reloj)"
+ },
+ "palacios": {
+  "lang": "es"
+ },
+ "palazzo": {
+  "note": "The Hebrew follows the Spanish form (palacio)"
+ },
+ "pan esponjado": {
+  "lang": "es",
+  "mean": "sponge cake"
+ },
+ "papagayos": {
+  "lang": "es",
+  "mean": "parrots"
+ },
+ "pappagallo": {
+  "mean": "parrot"
+ },
+ "partidos": {
+  "lang": "es"
+ },
+ "passaporto": {
+  "rx": "\\S*פא?[סש]א?פורט\\S*"
+ },
+ "patron di carretta": {
+  "mean": "master carter"
+ },
+ "peten": {
+  "skip": true
+ },
+ "peḥetet": {
+  "skip": true
+ },
+ "pidyon": {
+  "skip": true
+ },
+ "piliers": {
+  "lang": "fr",
+  "mean": "pillars"
+ },
+ "plaza": {
+  "lang": "es",
+  "mean": "square"
+ },
+ "pliego": {
+  "he": "פליגו",
+  "lang": "es",
+  "mean": "sheet of paper"
+ },
+ "portogalli": {
+  "mean": "oranges"
+ },
+ "posate": {
+  "mean": "sets of cutlery",
+  "rx": "\\S*פו[זס]א[רד]\\S*"
+ },
+ "princesa": {
+  "lang": "es"
+ },
+ "privilegio": {
+  "note": "The Hebrew follows the Spanish form (privilegio)"
+ },
+ "protection money": {
+  "form": "ghafar",
+  "he": "גאפאר",
+  "lang": "ar",
+  "mean": "protection money"
+ },
+ "qeretz": {
+  "skip": true
+ },
+ "quadro": {
+  "note": "The Hebrew follows the Spanish form (cuadro)"
+ },
+ "rabarbaro": {
+  "mean": "rhubarb"
+ },
+ "raccolta": {
+  "mean": "collection"
+ },
+ "raccomandazione": {
+  "note": "The Hebrew follows the Spanish form (recomendación)"
+ },
+ "raḥam raḥamatayim": {
+  "skip": true
+ },
+ "recado": {
+  "lang": "es"
+ },
+ "recomendación": {
+  "he": "ריקו'",
+  "lang": "es"
+ },
+ "relogio": {
+  "he": "רילוייוזו",
+  "lang": "es",
+  "mean": "watch"
+ },
+ "reloj": {
+  "lang": "es",
+  "rx": "\\S*רי?לו[גזח]\\S*"
+ },
+ "remos": {
+  "lang": "es",
+  "mean": "oars"
+ },
+ "rentes": {
+  "lang": "es",
+  "mean": "funds (annuities)"
+ },
+ "retrato": {
+  "he": "ביטראטו",
+  "lang": "es"
+ },
+ "rinfresco": {
+  "mean": "refreshment"
+ },
+ "ruota": {
+  "he": "רוד\"א",
+  "note": "The Hebrew has the Spanish or Portuguese form (rueda, roda)"
+ },
+ "ruote": {
+  "he": "רודאס"
+ },
+ "sala": {
+  "rx": "\\S*[סש]אל[אה]\\b"
+ },
+ "sandak": {
+  "skip": true
+ },
+ "sandal": {
+  "lang": "tr",
+  "mean": "a small boat"
+ },
+ "sanità": {
+  "mean": "the health office"
+ },
+ "sappaḥat": {
+  "skip": true
+ },
+ "sasson": {
+  "skip": true
+ },
+ "scatola": {
+  "mean": "box"
+ },
+ "se'et": {
+  "skip": true
+ },
+ "sefaḥeni": {
+  "skip": true
+ },
+ "semikha": {
+  "skip": true
+ },
+ "senato": {
+  "note": "The Hebrew follows the Spanish form (senado)"
+ },
+ "sequestro": {
+  "mean": "sequestration"
+ },
+ "servito maestri": {
+  "mean": "sense uncertain"
+ },
+ "shevil": {
+  "skip": true
+ },
+ "ship's boat": {
+  "form": "galupa",
+  "mean": "ship's boat",
+  "rx": "\\S*[גש]אלופ\\S*"
+ },
+ "shirim": {
+  "skip": true
+ },
+ "shulḥan": {
+  "skip": true
+ },
+ "specola": {
+  "mean": "observatory"
+ },
+ "stato": {
+  "note": "The Hebrew follows the Spanish form (estado)"
+ },
+ "tabacchiera": {
+  "mean": "snuffbox"
+ },
+ "tassa": {
+  "mean": "basin, cup"
+ },
+ "telas": {
+  "lang": "es",
+  "mean": "cloths"
+ },
+ "tevah": {
+  "skip": true
+ },
+ "timsah": {
+  "he": "מימסאח",
+  "lang": "ar",
+  "mean": "crocodile",
+  "note": "So printed; the word is timsāḥ"
+ },
+ "topçu": {
+  "lang": "tr"
+ },
+ "torre torta": {
+  "note": "The Hebrew follows the Spanish form (torre tuerta)"
+ },
+ "transito": {
+  "mean": "transit"
+ },
+ "tse'akah": {
+  "skip": true
+ },
+ "tseḥikah": {
+  "skip": true
+ },
+ "tsirim": {
+  "skip": true
+ },
+ "tza'ir": {
+  "skip": true
+ },
+ "tzur": {
+  "skip": true
+ },
+ "ufficiali": {
+  "note": "The Hebrew follows the Spanish form (oficiales)"
+ },
+ "ungari": {
+  "mean": "Hungarian ducats"
+ },
+ "veglia": {
+  "mean": "vigil (the watch night before a circumcision)",
+  "rx": "\\S*ווי?לי?י?[אה]\\S*"
+ },
+ "vele": {
+  "he": "וילאות"
+ },
+ "vetturino": {
+  "mean": "coachman"
+ },
+ "yedek": {
+  "he": "יידיקים",
+  "lang": "tr",
+  "mean": "led horse"
+ },
+ "yeniçeri": {
+  "lang": "tr"
+ },
+ "yeshivah": {
+  "skip": true
+ },
+ "yiḥud": {
+  "skip": true
+ },
+ "yiḥudim": {
+  "skip": true
+ },
+ "zakhar": {
+  "skip": true
+ },
+ "zamarras": {
+  "lang": "es",
+  "mean": "sheepskin coats"
+ },
+ "zecchini": {
+  "mean": "sequins"
+ },
+ "üsküf": {
+  "lang": "tr",
+  "mean": "a ceremonial cap"
+ },
+ "ḥiram": {
+  "he": "חי\"ראם",
+  "lang": "ar",
+  "mean": "blanket"
+ }
+}
