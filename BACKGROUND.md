@@ -79,7 +79,8 @@ Amsterdam to the Holy Land.
 
 ## 3. The map of the second journey
 
-The parts in this reader move through very different political worlds.
+The parts in this reader move through very different political worlds. Each place he names is in the
+[index of people, places and books](names.html#t-place), with links to the paragraphs.
 
 **Tunis.** A province of the Ottoman Empire in name, ruled in fact by its own Husainid beys. The Jewish community was
 divided between the old local Jews and the "Livornese" (*Grana*), merchants of Italian and Sephardi origin. A Jewish
@@ -158,6 +159,10 @@ community did, not to keep accounts.
 
 ## 6. People and titles
 
+The diary names more than eight hundred people: rabbis, wardens, hosts, servants, noblemen. The
+[index of people, places and books](names.html) lists each of them with a short description and links to the
+paragraphs. The titles that the Ḥida gives them are these:
+
 - **Gevir** (גביר): a rich and powerful man, usually a leader of the community.
 - **Notable** (קצין): a leading layman of a community; the Ḥida often lodges or dines with one.
 - **Parnas, memunim, va'ad**: the elected or appointed wardens and council that ran a community's affairs and money.
@@ -188,7 +193,8 @@ After recovering he said the blessing *ha-gomel*.
 Wherever he went, the Ḥida asked to see manuscripts and early prints, and noted them: tractates of the Talmud on
 parchment in a library in Florence (part 2), sixteen volumes of Cordovero's *Or Yakar* copied in Safed in 1582,
 fifteenth-century Hebrew prints in Reggio (part 3), and in Paris the royal library with its "several thousand"
-manuscripts (part 5). These notes went into *Shem ha-Gedolim*. He also printed his own books while travelling, mainly in
+manuscripts (part 5). These notes went into *Shem ha-Gedolim*. The books he read or saw, and the earlier authors he
+names, are in the [index of people, places and books](names.html#t-book). He also printed his own books while travelling, mainly in
 Livorno, and visited the Bragadin press in Venice, one of the oldest Hebrew presses, then run by a Jewish manager for
 the Venetian noble family whose name it carried (part 2).
 
@@ -228,7 +234,8 @@ Talmud, the Aramaic Targum and the prayer book, and he often changes one letter 
 first translation missed many of these. In November 2026 all seventeen parts of the full diary were read again for
 such allusions and word plays, and Freimann's footnotes were read on every page; where he and this edition disagree,
 the note gives both readings. The bracket references were then compared with the source texts (about 1,700
-references; three were wrong and are corrected). Names, dates and events were checked against outside sources, such as
+references; three were wrong and are corrected); they are collected in the
+[index of biblical and rabbinic citations](citations.html). Names, dates and events were checked against outside sources, such as
 the Bingen cemetery register, the Ottoman court chronicle for the procession of 1757 and the catalogue of the Munich
 Talmud manuscript; the notes name the source where one was found. Much is still open, and the notes say so: a note
 without a firm statement is a proposal.
