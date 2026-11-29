@@ -40,11 +40,14 @@ def gcloud(*args):
 
 done = failed = skipped = 0
 for group, prefix in GROUPS:
-    code, out, err = gcloud("ls", f'"{BUCKET}/{prefix}/**/Hebrew/merged.json"')
-    files = [x.strip() for x in out.splitlines() if x.strip().endswith("merged.json")]
+    code, out, err = gcloud("ls", f"{BUCKET}/{prefix}/**/Hebrew/merged.json")
+    files = [x.strip() for x in out.splitlines() if x.strip().endswith("merged.json")
+             and not any(c in x for c in (" on Mishnah/", " on Talmud/", "/Commentary/", "Modern Commentary", " on Tosefta/", " on Jerusalem Talmud/"))]
+    if code and err.strip():
+        print(f"{group}: gcloud said: {err.strip()[:300]}", flush=True)
     if not files:
         parent = prefix.rsplit("/", 1)[0] if "/" in prefix else ""
-        _, sib, _ = gcloud("ls", f'"{BUCKET}/{parent}/"' if parent else f'"{BUCKET}/"')
+        _, sib, _ = gcloud("ls", f"{BUCKET}/{parent}/" if parent else f"{BUCKET}/")
         print(f"{group}: nothing found under {prefix}. The bucket has at that level:", flush=True)
         for x in sib.splitlines()[:40]:
             print("   ", x.strip(), flush=True)
@@ -57,7 +60,7 @@ for group, prefix in GROUPS:
         if dest.exists() and dest.stat().st_size > 0 and "--force" not in sys.argv:
             skipped += 1
             continue
-        code, _, err = gcloud("cp", f'"{src}"', f'"{dest}"', "-q")
+        code, _, err = gcloud("cp", src, str(dest), "-q")
         if code or not dest.exists():
             failed += 1
             print(f"  FAILED {text}: {err.strip()[:200]}", flush=True)
