@@ -608,5 +608,6 @@ if __name__ == "__main__":
     main()
     import subprocess
     tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    if tool.exists():
-        subprocess.run([sys.executable, str(tool), "maagal-tov", str(DOCS)], check=False)
+    if not tool.exists():
+        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
+    subprocess.run([sys.executable, str(tool), "maagal-tov", str(DOCS)], check=True)
