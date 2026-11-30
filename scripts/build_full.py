@@ -7,6 +7,7 @@ data/collation/collation.json by scripts/collate_freimann.py's output when that 
 
 Paragraph numbers: "103.2" = the second paragraph that begins on Freimann's p. 103 (anchor #fr103-2). They do not
 depend on the part division, so links stay valid when parts are regrouped."""
+import hashlib
 import html
 import json
 import re
@@ -109,6 +110,37 @@ def fmt_he(text):
                        f'the scan is at the National Library of Israel">p. {m.group(1)}</a>', out)
 
 
+def seg_hash(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
+
+
+def seg_split(text, cuts):
+    """The sentence pieces of a row at the cut positions of data/seg/full-NN.seg.json (scripts/seg_align.py)."""
+    b = [0] + cuts + [len(text)]
+    return [text[b[i]:b[i + 1]].strip() for i in range(len(b) - 1)]
+
+
+def part_groups(paras):
+    """(parts, [[paragraphs of part 1], [part 2], ...]): a paragraph goes to the last part that starts at or before it."""
+    parts = json.loads((FR / "parts.json").read_text(encoding="utf-8"))
+    starts = [pl(p["start"]) for p in parts]
+    groups = [[] for _ in parts]
+    for p in paras:
+        k = max(i for i, s in enumerate(starts) if s <= pl(p["start"])) if any(s <= pl(p["start"]) for s in starts) else 0
+        groups[k].append(p)
+    return parts, groups
+
+
+def rows(ps):
+    """[(row id, head, Hebrew, English)] as the reader shows them: a paragraph with {p} breaks gives several rows."""
+    out = []
+    for p in ps:
+        ens, hes = p["en"].split(PBREAK), p["he"].split(PBREAK)
+        for j, (en_j, he_j) in enumerate(zip(ens, hes)):
+            out.append((p["anchor"] + ("" if j == 0 else "abcdefghij"[j]), bool(p.get("head")), he_j.strip(), en_j.strip()))
+    return out
+
+
 def build(head_html, roman):
     """Write docs/full-NN.html and return (rows for the index page, {(part key, block): (href, label)},
     {1885 (part, para): [(href, label)]} for links back from the 1885 parts, {part key: [English]} for the names index).
@@ -116,22 +148,19 @@ def build(head_html, roman):
     paras = load_paras()
     if not paras:
         return [], {}, {}, {}
-    parts = json.loads((FR / "parts.json").read_text(encoding="utf-8"))
-    starts = [pl(p["start"]) for p in parts]
+    parts, groups = part_groups(paras)
     m = map_1885()
     # each Freimann paragraph covers its start up to the next paragraph's start
     for i, p in enumerate(paras):
         a = pl(p["start"])
         b = pl(paras[i + 1]["start"]) if i + 1 < len(paras) else (999, 0)
         p["x1885"] = [(pt, pa) for pt, pa, f, t in m if f < b and t >= a]
-    groups = [[] for _ in parts]
-    for p in paras:
-        k = max(i for i, s in enumerate(starts) if s <= pl(p["start"])) if any(s <= pl(p["start"]) for s in starts) else 0
-        groups[k].append(p)
     index_rows, anchors, back, blocks = [], {}, {}, {}
     for i, (part, ps) in enumerate(zip(parts, groups)):
         num = i + 1
         fname = f"full-{num:02d}.html"
+        segf = ROOT / "data" / "seg" / f"full-{num:02d}.seg.json"
+        segs = json.loads(segf.read_text(encoding="utf-8"))["rows"] if segf.exists() else {}
         rows, notes, off = [], [], 0
         for b, p in enumerate(ps):
             loc = {int(k): v for k, v in p.get("notes", {}).items()}
@@ -154,10 +183,23 @@ def build(head_html, roman):
             seen = set()
             for j, (en_j, he_j) in enumerate(zip(ens, hes)):
                 sfx = "" if j == 0 else "abcdefghij"[j]
-                rows.append(f'<div class="row{" head" if head else ""}{" cont" if j else ""}" id="{p["anchor"]}{sfx}" data-label="Freimann p. {p["no"].split(".")[0]}, paragraph {p["no"]}{sfx}">'
+                en_j, he_j = en_j.strip(), he_j.strip()
+                sg = segs.get(p["anchor"] + sfx)
+                if sg and (sg["he"] != seg_hash(he_j) or sg["en"] != seg_hash(en_j)):
+                    print(f"full diary {num}: row {p['anchor']}{sfx} changed since it was aligned; shown as one "
+                          f"paragraph (run scripts/seg_align.py)")
+                    sg = None
+                if sg:
+                    en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s, off, seen, loc)}</span>'
+                                       for k, s in enumerate(seg_split(en_j, sg["en_cuts"]), 1))
+                    he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(s)}</span>'
+                                       for k, s in enumerate(seg_split(he_j, sg["he_cuts"]), 1))
+                else:
+                    en_html, he_html = fmt_en(en_j, off, seen, loc), fmt_he(he_j)
+                rows.append(f'<div class="row{" head" if head else ""}{" cont" if j else ""}{" segd" if sg else ""}" id="{p["anchor"]}{sfx}" data-label="Freimann p. {p["no"].split(".")[0]}, paragraph {p["no"]}{sfx}">'
                             f'<a class="ln" href="#{p["anchor"]}{sfx}">{p["no"]}{sfx}</a>'
-                            f'<p class="en">{fmt_en(en_j.strip(), off, seen, loc)}{x if j == 0 else ""}</p>'
-                            f'<p class="he" lang="he" dir="rtl">{fmt_he(he_j.strip())}</p></div>')
+                            f'<p class="en">{en_html}{x if j == 0 else ""}</p>'
+                            f'<p class="he" lang="he" dir="rtl">{he_html}</p></div>')
             off += max(loc) if loc else 0
             anchors[(f"F{num}", b)] = (f"{fname}#{p['anchor']}", p["no"])
             blocks.setdefault(f"F{num}", []).append(p["en"].replace(PBREAK, " "))
