@@ -17,3 +17,4 @@ data/fr/work/
 data/index/work/
 # sentence alignment dumps (scripts/seg_align.py dump)
 data/seg/*.dump.txt
+data/seg/*.jsonl
