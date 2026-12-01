@@ -1,0 +1,8021 @@
+[
+ {
+  "1885": "בקבלת",
+  "freimann": "בקבלה",
+  "at": "59:2",
+  "kind": "one letter",
+  "part": 0,
+  "para": "xii",
+  "score": 3
+ },
+ {
+  "1885": "יהושע",
+  "freimann": "יאושע",
+  "at": "57:12",
+  "kind": "one letter",
+  "part": 0,
+  "para": "xiii",
+  "score": 3
+ },
+ {
+  "1885": "ונחלתי",
+  "freimann": "והחליתי",
+  "at": "61:17",
+  "kind": "word",
+  "part": 1,
+  "para": "1",
+  "score": 3
+ },
+ {
+  "1885": "כזאת",
+  "freimann": "כזו",
+  "at": "61:18",
+  "kind": "word",
+  "part": 1,
+  "para": "1",
+  "score": 3
+ },
+ {
+  "1885": "תורת",
+  "freimann": "דת",
+  "at": "64:33",
+  "kind": "word",
+  "part": 1,
+  "para": "4",
+  "score": 3
+ },
+ {
+  "1885": "מסי'",
+  "freimann": "סי'",
+  "at": "66:13",
+  "kind": "number/abbreviation",
+  "part": 1,
+  "para": "7",
+  "score": 3
+ },
+ {
+  "1885": "לר'",
+  "freimann": "לך'",
+  "at": "74:4",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "18",
+  "score": 3
+ },
+ {
+  "1885": "לפלאס\"ו",
+  "freimann": "לפאלאסיו",
+  "at": "83:19",
+  "kind": "word",
+  "part": 2,
+  "para": "21",
+  "score": 3
+ },
+ {
+  "1885": "ענינים",
+  "freimann": "בנינים",
+  "at": "83:21",
+  "kind": "one letter",
+  "part": 2,
+  "para": "21",
+  "score": 3
+ },
+ {
+  "1885": "ות\"ך",
+  "freimann": "ות\"ק",
+  "at": "84:1",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "23",
+  "score": 3
+ },
+ {
+  "1885": "ולאחר",
+  "freimann": "ואחר",
+  "at": "85:10",
+  "kind": "word",
+  "part": 3,
+  "para": "29",
+  "score": 3
+ },
+ {
+  "1885": "בכה\"ר",
+  "freimann": "די",
+  "at": "86:5",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "34",
+  "score": 3
+ },
+ {
+  "1885": "הכס\"א",
+  "freimann": "הנשי\"א'",
+  "at": "91:23",
+  "kind": "word",
+  "part": 3,
+  "para": "36",
+  "score": 3
+ },
+ {
+  "1885": "מג'",
+  "freimann": "מנ'",
+  "at": "93:13",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "39",
+  "score": 3
+ },
+ {
+  "1885": "רד\"ש.",
+  "freimann": "דר\"ם",
+  "at": "103:2",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "43",
+  "score": 3
+ },
+ {
+  "1885": "מי\"ג",
+  "freimann": "מי\"נ",
+  "at": "103:16",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "44",
+  "score": 3
+ },
+ {
+  "1885": "כר\"ו",
+  "freimann": "נר\"ו",
+  "at": "87:31",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "48",
+  "score": 3
+ },
+ {
+  "1885": "וביוש\"ק",
+  "freimann": "ובבקר",
+  "at": "78:3",
+  "kind": "word",
+  "part": 4,
+  "para": "53",
+  "score": 3
+ },
+ {
+  "1885": "רז\"כיר",
+  "freimann": "אזכיר",
+  "at": "121:11",
+  "kind": "one letter",
+  "part": 4,
+  "para": "58",
+  "score": 3
+ },
+ {
+  "1885": "שרי",
+  "freimann": "ערי",
+  "at": "121:17",
+  "kind": "one letter",
+  "part": 4,
+  "para": "58",
+  "score": 3
+ },
+ {
+  "1885": "דמיץ,",
+  "freimann": "נימיץ.",
+  "at": "121:18",
+  "kind": "word",
+  "part": 4,
+  "para": "58",
+  "score": 3
+ },
+ {
+  "1885": "מקבלת",
+  "freimann": "מקבלה",
+  "at": "121:35",
+  "kind": "one letter",
+  "part": 5,
+  "para": "59",
+  "score": 3
+ },
+ {
+  "1885": "פירפיגיאן",
+  "freimann": "פירפינייאן",
+  "at": "122:2",
+  "kind": "word",
+  "part": 5,
+  "para": "59",
+  "score": 3
+ },
+ {
+  "1885": "באלף",
+  "freimann": "אלף",
+  "at": "122:26",
+  "kind": "word",
+  "part": 5,
+  "para": "60",
+  "score": 3
+ },
+ {
+  "1885": "יהודאי",
+  "freimann": "יאודה",
+  "at": "122:33",
+  "kind": "word",
+  "part": 5,
+  "para": "60",
+  "score": 3
+ },
+ {
+  "1885": "שומרים",
+  "freimann": "עומדים",
+  "at": "123:22",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 3
+ },
+ {
+  "1885": "וברכתים",
+  "freimann": "ובירכתי",
+  "at": "124:6",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 3
+ },
+ {
+  "1885": "לואיז",
+  "freimann": "לואים",
+  "at": "124:11",
+  "kind": "one letter",
+  "part": 5,
+  "para": "62",
+  "score": 3
+ },
+ {
+  "1885": "ראקומינדאסיון",
+  "freimann": "ריקו'",
+  "at": "125:30",
+  "kind": "word",
+  "part": 5,
+  "para": "64",
+  "score": 3
+ },
+ {
+  "1885": "והולכין",
+  "freimann": "והולכים",
+  "at": "129:3",
+  "kind": "one letter",
+  "part": 6,
+  "para": "69",
+  "score": 3
+ },
+ {
+  "1885": "מג\"א",
+  "freimann": "מנ\"א",
+  "at": "129:10",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "70",
+  "score": 3
+ },
+ {
+  "1885": "לכו",
+  "freimann": "לנו",
+  "at": "129:11",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "70",
+  "score": 3
+ },
+ {
+  "1885": "להגבי'",
+  "freimann": "להנביר",
+  "at": "129:22",
+  "kind": "word",
+  "part": 6,
+  "para": "70",
+  "score": 3
+ },
+ {
+  "1885": "הליכתי",
+  "freimann": "שהלכתי",
+  "at": "129:30",
+  "kind": "word",
+  "part": 6,
+  "para": "73",
+  "score": 3
+ },
+ {
+  "1885": "חמשה",
+  "freimann": "ה'",
+  "at": "137:37",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "75",
+  "score": 3
+ },
+ {
+  "1885": "מעלה",
+  "freimann": "מעלי",
+  "at": "141:2",
+  "kind": "one letter",
+  "part": 7,
+  "para": "83",
+  "score": 3
+ },
+ {
+  "1885": "וטי",
+  "freimann": "ומי",
+  "at": "141:2",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "83",
+  "score": 3
+ },
+ {
+  "1885": "ואביזרים.",
+  "freimann": "ואביזריה",
+  "at": "141:2",
+  "kind": "one letter",
+  "part": 7,
+  "para": "83",
+  "score": 3
+ },
+ {
+  "1885": "נער",
+  "freimann": "ונער",
+  "at": "143:18",
+  "kind": "word",
+  "part": 7,
+  "para": "87",
+  "score": 3
+ },
+ {
+  "1885": "כשמים",
+  "freimann": "בשמים",
+  "at": "143:34",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "89",
+  "score": 3
+ },
+ {
+  "1885": "בביהכ\"נ",
+  "freimann": "בבה\"כ",
+  "at": "144:19",
+  "kind": "word",
+  "part": 7,
+  "para": "91",
+  "score": 3
+ },
+ {
+  "1885": "הפאדרינים",
+  "freimann": "הפאדרינוס",
+  "at": "150:28",
+  "kind": "word",
+  "part": 7,
+  "para": "96",
+  "score": 3
+ },
+ {
+  "1885": "בפנקס",
+  "freimann": "בפנקם",
+  "at": "150:29",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "96",
+  "score": 3
+ },
+ {
+  "1885": "גינה",
+  "freimann": "ננה",
+  "at": "154:8",
+  "kind": "word",
+  "part": 8,
+  "para": "102",
+  "score": 3
+ },
+ {
+  "1885": "ומיני",
+  "freimann": "ועיני",
+  "at": "156:20",
+  "kind": "one letter",
+  "part": 8,
+  "para": "105",
+  "score": 3
+ },
+ {
+  "1885": "היזק.",
+  "freimann": "נזק",
+  "at": "158:4",
+  "kind": "word",
+  "part": 8,
+  "para": "106",
+  "score": 3
+ },
+ {
+  "1885": "נעניתי",
+  "freimann": "נעויתי",
+  "at": "158:8",
+  "kind": "one letter",
+  "part": 8,
+  "para": "106",
+  "score": 3
+ },
+ {
+  "1885": "ונסים",
+  "freimann": "נסים",
+  "at": "160:14",
+  "kind": "word",
+  "part": 8,
+  "para": "108",
+  "score": 3
+ },
+ {
+  "1885": "מחתן",
+  "freimann": "מזמן",
+  "at": "173:16",
+  "kind": "word",
+  "part": 9,
+  "para": "114",
+  "score": 3
+ },
+ {
+  "1885": "וקסת",
+  "freimann": "קסת",
+  "at": "177:7",
+  "kind": "word",
+  "part": 9,
+  "para": "117",
+  "score": 3
+ },
+ {
+  "1885": "יו\"ט",
+  "freimann": "ויט'",
+  "at": "179:35",
+  "kind": "number/abbreviation",
+  "part": 9,
+  "para": "122",
+  "score": 3
+ },
+ {
+  "1885": "ע\"פ",
+  "freimann": "עס\"י",
+  "at": "58:3",
+  "kind": "number/abbreviation",
+  "part": 0,
+  "para": "xiv",
+  "score": 2
+ },
+ {
+  "1885": "סדר",
+  "freimann": "ז'",
+  "at": "61:5",
+  "kind": "number/abbreviation",
+  "part": 1,
+  "para": "1",
+  "score": 2
+ },
+ {
+  "1885": "נראה",
+  "freimann": "גר'",
+  "at": "63:27",
+  "kind": "number/abbreviation",
+  "part": 1,
+  "para": "3",
+  "score": 2
+ },
+ {
+  "1885": "פ'",
+  "freimann": "ס",
+  "at": "64:36",
+  "kind": "number/abbreviation",
+  "part": 1,
+  "para": "5",
+  "score": 2
+ },
+ {
+  "1885": "הר\"י",
+  "freimann": "חר\"י",
+  "at": "66:16",
+  "kind": "number/abbreviation",
+  "part": 1,
+  "para": "7",
+  "score": 2
+ },
+ {
+  "1885": "שעכ\"פ",
+  "freimann": "שעכ\"ם",
+  "at": "68:30",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "12",
+  "score": 2
+ },
+ {
+  "1885": "יו\"ד",
+  "freimann": "עשרת",
+  "at": "83:25",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "22",
+  "score": 2
+ },
+ {
+  "1885": "בן",
+  "freimann": "ז'",
+  "at": "84:29",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "25",
+  "score": 2
+ },
+ {
+  "1885": "הנז'",
+  "freimann": "נד'",
+  "at": "85:4",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "27",
+  "score": 2
+ },
+ {
+  "1885": "לסי'",
+  "freimann": "למי'",
+  "at": "85:5",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "27",
+  "score": 2
+ },
+ {
+  "1885": "ה\"ר",
+  "freimann": "ח\"ר",
+  "at": "85:6",
+  "kind": "number/abbreviation",
+  "part": 2,
+  "para": "27",
+  "score": 2
+ },
+ {
+  "1885": "ו'",
+  "freimann": "הו'",
+  "at": "85:27",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "32",
+  "score": 2
+ },
+ {
+  "1885": "סי'",
+  "freimann": "מי'",
+  "at": "86:2",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "34",
+  "score": 2
+ },
+ {
+  "1885": "הי\"ו",
+  "freimann": "נ\"י",
+  "at": "86:4",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "34",
+  "score": 2
+ },
+ {
+  "1885": "סי'",
+  "freimann": "מי'",
+  "at": "86:7",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "34",
+  "score": 2
+ },
+ {
+  "1885": "וסי'",
+  "freimann": "סי'",
+  "at": "86:9",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "34",
+  "score": 2
+ },
+ {
+  "1885": "וסי'",
+  "freimann": "מי'",
+  "at": "86:12",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "35",
+  "score": 2
+ },
+ {
+  "1885": "וסי'",
+  "freimann": "ס'",
+  "at": "86:13",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "35",
+  "score": 2
+ },
+ {
+  "1885": "עמנו.",
+  "freimann": "הנז'",
+  "at": "91:22",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "36",
+  "score": 2
+ },
+ {
+  "1885": "הזוה'",
+  "freimann": "הזהר",
+  "at": "91:32",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "37",
+  "score": 2
+ },
+ {
+  "1885": "ז\"ל.",
+  "freimann": "זצ\"ל.",
+  "at": "91:33",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "37",
+  "score": 2
+ },
+ {
+  "1885": "שכ'",
+  "freimann": "מ\"ש",
+  "at": "91:33",
+  "kind": "number/abbreviation",
+  "part": 3,
+  "para": "37",
+  "score": 2
+ },
+ {
+  "1885": "שכ\"ז",
+  "freimann": "שכ\"ו",
+  "at": "103:14",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "44",
+  "score": 2
+ },
+ {
+  "1885": "עכ\"ז",
+  "freimann": "בכ\"ן",
+  "at": "103:21",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "44",
+  "score": 2
+ },
+ {
+  "1885": "כמה\"ר",
+  "freimann": "כמוה'",
+  "at": "87:31",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "48",
+  "score": 2
+ },
+ {
+  "1885": "ט\"ו",
+  "freimann": "מ\"ו",
+  "at": "120:6",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "55",
+  "score": 2
+ },
+ {
+  "1885": "הנז'",
+  "freimann": "הנו'",
+  "at": "120:9",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "55",
+  "score": 2
+ },
+ {
+  "1885": "ב'",
+  "freimann": "שתי",
+  "at": "120:27",
+  "kind": "number/abbreviation",
+  "part": 4,
+  "para": "56",
+  "score": 2
+ },
+ {
+  "1885": "מכ\"י",
+  "freimann": "כ\"י",
+  "at": "122:26",
+  "kind": "number/abbreviation",
+  "part": 5,
+  "para": "60",
+  "score": 2
+ },
+ {
+  "1885": "וטו\"ב",
+  "freimann": "ומו\"ב",
+  "at": "122:27",
+  "kind": "number/abbreviation",
+  "part": 5,
+  "para": "60",
+  "score": 2
+ },
+ {
+  "1885": "וערבונות",
+  "freimann": "ועברונות",
+  "at": "122:29",
+  "kind": "transposition",
+  "part": 5,
+  "para": "60",
+  "score": 2
+ },
+ {
+  "1885": "כג'",
+  "freimann": "כשלש",
+  "at": "129:2",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "69",
+  "score": 2
+ },
+ {
+  "1885": "ח'",
+  "freimann": "וז'",
+  "at": "129:18",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "70",
+  "score": 2
+ },
+ {
+  "1885": "הי\"ו",
+  "freimann": "נר\"ו",
+  "at": "130:22",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "74",
+  "score": 2
+ },
+ {
+  "1885": "כג'",
+  "freimann": "כנ'",
+  "at": "130:24",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "74",
+  "score": 2
+ },
+ {
+  "1885": "וסי'",
+  "freimann": "ומי'",
+  "at": "137:37",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "75",
+  "score": 2
+ },
+ {
+  "1885": "עז\"ת",
+  "freimann": "עזרת",
+  "at": "138:1",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "75",
+  "score": 2
+ },
+ {
+  "1885": "הי\"ו",
+  "freimann": "נר\"ו",
+  "at": "138:9",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "76",
+  "score": 2
+ },
+ {
+  "1885": "ג'",
+  "freimann": "נ'",
+  "at": "139:13",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "78",
+  "score": 2
+ },
+ {
+  "1885": "בן",
+  "freimann": "ז'",
+  "at": "140:14",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "81",
+  "score": 2
+ },
+ {
+  "1885": "ד'",
+  "freimann": "ב'",
+  "at": "140:15",
+  "kind": "number/abbreviation",
+  "part": 6,
+  "para": "81",
+  "score": 2
+ },
+ {
+  "1885": "בן",
+  "freimann": "ז'",
+  "at": "141:1",
+  "kind": "number/abbreviation",
+  "part": 7,
+  "para": "83",
+  "score": 2
+ },
+ {
+  "1885": "ב'",
+  "freimann": "שתי",
+  "at": "145:7",
+  "kind": "number/abbreviation",
+  "part": 7,
+  "para": "93",
+  "score": 2
+ },
+ {
+  "1885": "אייר",
+  "freimann": "הנז'",
+  "at": "150:7",
+  "kind": "number/abbreviation",
+  "part": 7,
+  "para": "94",
+  "score": 2
+ },
+ {
+  "1885": "הי\"ו",
+  "freimann": "נ\"י",
+  "at": "150:30",
+  "kind": "number/abbreviation",
+  "part": 7,
+  "para": "96",
+  "score": 2
+ },
+ {
+  "1885": "ב'",
+  "freimann": "שני",
+  "at": "150:31",
+  "kind": "number/abbreviation",
+  "part": 7,
+  "para": "96",
+  "score": 2
+ },
+ {
+  "1885": "סג\"ל",
+  "freimann": "סנ\"ל",
+  "at": "160:17",
+  "kind": "number/abbreviation",
+  "part": 8,
+  "para": "108",
+  "score": 2
+ },
+ {
+  "1885": "רי\"ר",
+  "freimann": "רי\"ד",
+  "at": "163:26",
+  "kind": "number/abbreviation",
+  "part": 8,
+  "para": "110",
+  "score": 2
+ },
+ {
+  "1885": "כ'",
+  "freimann": "ד'",
+  "at": "169:29",
+  "kind": "number/abbreviation",
+  "part": 8,
+  "para": "113",
+  "score": 2
+ },
+ {
+  "1885": "ב'",
+  "freimann": "ד'",
+  "at": "172:30",
+  "kind": "number/abbreviation",
+  "part": 9,
+  "para": "114",
+  "score": 2
+ },
+ {
+  "1885": "גדו\"ל",
+  "freimann": "נדו\"ל",
+  "at": "177:28",
+  "kind": "number/abbreviation",
+  "part": 9,
+  "para": "119",
+  "score": 2
+ },
+ {
+  "1885": "ובכמה",
+  "freimann": "וכנמה",
+  "at": "49:2",
+  "kind": "word",
+  "part": 0,
+  "para": "ix",
+  "score": 1
+ },
+ {
+  "1885": "ושיכויי",
+  "freimann": "ושנוי\"י",
+  "at": "49:2",
+  "kind": "word",
+  "part": 0,
+  "para": "ix",
+  "score": 1
+ },
+ {
+  "1885": "זוטר",
+  "freimann": "זוטרא",
+  "at": "49:8",
+  "kind": "word",
+  "part": 0,
+  "para": "x",
+  "score": 1
+ },
+ {
+  "1885": "ונשאתי",
+  "freimann": "ומצאתי",
+  "at": "57:14",
+  "kind": "word",
+  "part": 0,
+  "para": "xiii",
+  "score": 1
+ },
+ {
+  "1885": "בתונס.",
+  "freimann": "בתונים.",
+  "at": "57:25",
+  "kind": "word",
+  "part": 0,
+  "para": "xiii",
+  "score": 1
+ },
+ {
+  "1885": "לגבירתה",
+  "freimann": "לגבירה.",
+  "at": "60:36",
+  "kind": "word",
+  "part": 0,
+  "para": "xv",
+  "score": 1
+ },
+ {
+  "1885": "עושר",
+  "freimann": "ועושר",
+  "at": "61:4",
+  "kind": "word",
+  "part": 0,
+  "para": "xv",
+  "score": 1
+ },
+ {
+  "1885": "ופתחתים",
+  "freimann": "וסתחתים",
+  "at": "61:6",
+  "kind": "one letter",
+  "part": 1,
+  "para": "1",
+  "score": 1
+ },
+ {
+  "1885": "פני.",
+  "freimann": "סני",
+  "at": "61:13",
+  "kind": "one letter",
+  "part": 1,
+  "para": "1",
+  "score": 1
+ },
+ {
+  "1885": "יהודה",
+  "freimann": "יאודה",
+  "at": "61:13",
+  "kind": "one letter",
+  "part": 1,
+  "para": "1",
+  "score": 1
+ },
+ {
+  "1885": "פלפול",
+  "freimann": "פלסול",
+  "at": "61:26",
+  "kind": "one letter",
+  "part": 1,
+  "para": "1",
+  "score": 1
+ },
+ {
+  "1885": "פתחון",
+  "freimann": "סתחון",
+  "at": "64:25",
+  "kind": "one letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "משדי.",
+  "freimann": "משרי.",
+  "at": "64:26",
+  "kind": "look-alike letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "אספר",
+  "freimann": "אססר",
+  "at": "64:26",
+  "kind": "one letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "ליגורניזיס",
+  "freimann": "ליגורניזים",
+  "at": "64:29",
+  "kind": "look-alike letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "מאזון",
+  "freimann": "מאסון",
+  "at": "64:30",
+  "kind": "one letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "מתונס",
+  "freimann": "מתונם",
+  "at": "64:35",
+  "kind": "look-alike letter",
+  "part": 1,
+  "para": "4",
+  "score": 1
+ },
+ {
+  "1885": "איספונג\"אדו",
+  "freimann": "היספונניידו.",
+  "at": "66:14",
+  "kind": "word",
+  "part": 1,
+  "para": "7",
+  "score": 1
+ },
+ {
+  "1885": "בתונס.",
+  "freimann": "בתונים.",
+  "at": "66:16",
+  "kind": "word",
+  "part": 1,
+  "para": "7",
+  "score": 1
+ },
+ {
+  "1885": "ופלא",
+  "freimann": "וסלא",
+  "at": "67:14",
+  "kind": "one letter",
+  "part": 1,
+  "para": "9",
+  "score": 1
+ },
+ {
+  "1885": "פיסא",
+  "freimann": "פיזא",
+  "at": "67:28",
+  "kind": "one letter",
+  "part": 1,
+  "para": "11",
+  "score": 1
+ },
+ {
+  "1885": "אחרים",
+  "freimann": "אחרות",
+  "at": "67:29",
+  "kind": "word",
+  "part": 1,
+  "para": "11",
+  "score": 1
+ },
+ {
+  "1885": "ג\"ארדין",
+  "freimann": "חארדין",
+  "at": "68:36",
+  "kind": "one letter",
+  "part": 2,
+  "para": "12",
+  "score": 1
+ },
+ {
+  "1885": "מוצש\"ק",
+  "freimann": "מוש\"ק",
+  "at": "70:25",
+  "kind": "word",
+  "part": 2,
+  "para": "15",
+  "score": 1
+ },
+ {
+  "1885": "פסוק",
+  "freimann": "פי",
+  "at": "70:26",
+  "kind": "word",
+  "part": 2,
+  "para": "15",
+  "score": 1
+ },
+ {
+  "1885": "דברים",
+  "freimann": "סיבות",
+  "at": "73:27",
+  "kind": "word",
+  "part": 2,
+  "para": "17",
+  "score": 1
+ },
+ {
+  "1885": "עמו",
+  "freimann": "עמון",
+  "at": "73:29",
+  "kind": "word",
+  "part": 2,
+  "para": "17",
+  "score": 1
+ },
+ {
+  "1885": "לספר",
+  "freimann": "לדבר",
+  "at": "74:11",
+  "kind": "word",
+  "part": 2,
+  "para": "18",
+  "score": 1
+ },
+ {
+  "1885": "והוצאות",
+  "freimann": "והמצאות",
+  "at": "74:12",
+  "kind": "one letter",
+  "part": 2,
+  "para": "18",
+  "score": 1
+ },
+ {
+  "1885": "ורמז",
+  "freimann": "ורמו",
+  "at": "115:3",
+  "kind": "look-alike letter",
+  "part": 2,
+  "para": "19",
+  "score": 1
+ },
+ {
+  "1885": "שליח",
+  "freimann": "שליה",
+  "at": "115:4",
+  "kind": "look-alike letter",
+  "part": 2,
+  "para": "19",
+  "score": 1
+ },
+ {
+  "1885": "בגונדולה",
+  "freimann": "בנונדולא",
+  "at": "83:15",
+  "kind": "word",
+  "part": 2,
+  "para": "20",
+  "score": 1
+ },
+ {
+  "1885": "לבלם",
+  "freimann": "לבלש",
+  "at": "83:16",
+  "kind": "one letter",
+  "part": 2,
+  "para": "20",
+  "score": 1
+ },
+ {
+  "1885": "ומאגיסטראדוס.",
+  "freimann": "ומאניסטראדום",
+  "at": "83:20",
+  "kind": "word",
+  "part": 2,
+  "para": "21",
+  "score": 1
+ },
+ {
+  "1885": "הרילוג\"ו",
+  "freimann": "הרילוש",
+  "at": "83:20",
+  "kind": "word",
+  "part": 2,
+  "para": "21",
+  "score": 1
+ },
+ {
+  "1885": "סאן",
+  "freimann": "עאן",
+  "at": "83:21",
+  "kind": "one letter",
+  "part": 2,
+  "para": "21",
+  "score": 1
+ },
+ {
+  "1885": "אלטה",
+  "freimann": "אלטו",
+  "at": "83:27",
+  "kind": "one letter",
+  "part": 2,
+  "para": "22",
+  "score": 1
+ },
+ {
+  "1885": "מקושטא",
+  "freimann": "מקושמ'",
+  "at": "83:28",
+  "kind": "word",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "הצריך",
+  "freimann": "הנצרך",
+  "at": "83:32",
+  "kind": "word",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "קאנוניס",
+  "freimann": "קאניונים",
+  "at": "84:3",
+  "kind": "word",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "קאנוניס",
+  "freimann": "קאניונים.",
+  "at": "84:5",
+  "kind": "word",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "ונכנסין",
+  "freimann": "ונכנסים",
+  "at": "84:11",
+  "kind": "one letter",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "שכירים",
+  "freimann": "שכיריה",
+  "at": "84:11",
+  "kind": "one letter",
+  "part": 2,
+  "para": "23",
+  "score": 1
+ },
+ {
+  "1885": "סאן",
+  "freimann": "חאן",
+  "at": "84:18",
+  "kind": "one letter",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "לקאנפאניל",
+  "freimann": "לקאנפאנילא",
+  "at": "84:19",
+  "kind": "word",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "הקאנפאנאר.",
+  "freimann": "הקאנפאנאם",
+  "at": "84:19",
+  "kind": "one letter",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "דוקאדוס.",
+  "freimann": "דוקאטים.",
+  "at": "84:20",
+  "kind": "word",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "ובפתח",
+  "freimann": "ובפתה",
+  "at": "84:22",
+  "kind": "look-alike letter",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "סאן",
+  "freimann": "חאן",
+  "at": "84:27",
+  "kind": "one letter",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "והסאן",
+  "freimann": "והחאן",
+  "at": "84:27",
+  "kind": "one letter",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "מושל",
+  "freimann": "ימשול",
+  "at": "84:28",
+  "kind": "word",
+  "part": 2,
+  "para": "24",
+  "score": 1
+ },
+ {
+  "1885": "סחורה",
+  "freimann": "מחורה",
+  "at": "84:34",
+  "kind": "look-alike letter",
+  "part": 2,
+  "para": "26",
+  "score": 1
+ },
+ {
+  "1885": "ובקונטריס",
+  "freimann": "ובקונטרם",
+  "at": "85:15",
+  "kind": "word",
+  "part": 3,
+  "para": "29",
+  "score": 1
+ },
+ {
+  "1885": "לאבו",
+  "freimann": "צהבו",
+  "at": "85:25",
+  "kind": "word",
+  "part": 3,
+  "para": "30",
+  "score": 1
+ },
+ {
+  "1885": "יום",
+  "freimann": "ויום",
+  "at": "85:25",
+  "kind": "word",
+  "part": 3,
+  "para": "30",
+  "score": 1
+ },
+ {
+  "1885": "ברכה",
+  "freimann": "ברכות",
+  "at": "85:21",
+  "kind": "word",
+  "part": 3,
+  "para": "31",
+  "score": 1
+ },
+ {
+  "1885": "קלונימוס",
+  "freimann": "קולונימום",
+  "at": "85:27",
+  "kind": "word",
+  "part": 3,
+  "para": "32",
+  "score": 1
+ },
+ {
+  "1885": "הסעודה",
+  "freimann": "בסעודה",
+  "at": "85:32",
+  "kind": "one letter",
+  "part": 3,
+  "para": "34",
+  "score": 1
+ },
+ {
+  "1885": "טריויס.",
+  "freimann": "טריוים.",
+  "at": "85:33",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "34",
+  "score": 1
+ },
+ {
+  "1885": "זולת",
+  "freimann": "וולח",
+  "at": "85:35",
+  "kind": "word",
+  "part": 3,
+  "para": "34",
+  "score": 1
+ },
+ {
+  "1885": "עשה",
+  "freimann": "הטה",
+  "at": "86:8",
+  "kind": "word",
+  "part": 3,
+  "para": "34",
+  "score": 1
+ },
+ {
+  "1885": "ונראה",
+  "freimann": "וכנראה",
+  "at": "91:23",
+  "kind": "word",
+  "part": 3,
+  "para": "36",
+  "score": 1
+ },
+ {
+  "1885": "וסידור",
+  "freimann": "ומדור",
+  "at": "91:26",
+  "kind": "word",
+  "part": 3,
+  "para": "36",
+  "score": 1
+ },
+ {
+  "1885": "סאנגויכיטי",
+  "freimann": "סאננוי'",
+  "at": "91:30",
+  "kind": "word",
+  "part": 3,
+  "para": "37",
+  "score": 1
+ },
+ {
+  "1885": "מספר",
+  "freimann": "מס",
+  "at": "91:31",
+  "kind": "word",
+  "part": 3,
+  "para": "37",
+  "score": 1
+ },
+ {
+  "1885": "דלניעותא",
+  "freimann": "דצניעותא",
+  "at": "91:32",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "37",
+  "score": 1
+ },
+ {
+  "1885": "סיקיני",
+  "freimann": "מיקיני",
+  "at": "91:34",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "37",
+  "score": 1
+ },
+ {
+  "1885": "פלאיו",
+  "freimann": "פלאסיו",
+  "at": "91:34",
+  "kind": "word",
+  "part": 3,
+  "para": "37",
+  "score": 1
+ },
+ {
+  "1885": "דפים",
+  "freimann": "דפין",
+  "at": "92:17",
+  "kind": "one letter",
+  "part": 3,
+  "para": "38",
+  "score": 1
+ },
+ {
+  "1885": "דפים",
+  "freimann": "דפין",
+  "at": "92:18",
+  "kind": "one letter",
+  "part": 3,
+  "para": "38",
+  "score": 1
+ },
+ {
+  "1885": "בלישבונא",
+  "freimann": "לישבונא",
+  "at": "92:19",
+  "kind": "word",
+  "part": 3,
+  "para": "38",
+  "score": 1
+ },
+ {
+  "1885": "בשערה",
+  "freimann": "בשערח",
+  "at": "93:8",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "39",
+  "score": 1
+ },
+ {
+  "1885": "אחד",
+  "freimann": "אחר",
+  "at": "93:18",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "40",
+  "score": 1
+ },
+ {
+  "1885": "הרופאים",
+  "freimann": "רופאים",
+  "at": "94:26",
+  "kind": "word",
+  "part": 3,
+  "para": "42",
+  "score": 1
+ },
+ {
+  "1885": "והקזתי",
+  "freimann": "והקותי,",
+  "at": "94:26",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "42",
+  "score": 1
+ },
+ {
+  "1885": "וחזרה",
+  "freimann": "והזרה",
+  "at": "103:3",
+  "kind": "look-alike letter",
+  "part": 3,
+  "para": "43",
+  "score": 1
+ },
+ {
+  "1885": "שהשליח",
+  "freimann": "שהשליה",
+  "at": "103:14",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "44",
+  "score": 1
+ },
+ {
+  "1885": "סיבת",
+  "freimann": "מיבה",
+  "at": "103:15",
+  "kind": "word",
+  "part": 4,
+  "para": "44",
+  "score": 1
+ },
+ {
+  "1885": "שהיה",
+  "freimann": "שיש",
+  "at": "103:15",
+  "kind": "word",
+  "part": 4,
+  "para": "44",
+  "score": 1
+ },
+ {
+  "1885": "לכל",
+  "freimann": "בכל",
+  "at": "103:19",
+  "kind": "one letter",
+  "part": 4,
+  "para": "44",
+  "score": 1
+ },
+ {
+  "1885": "להתריס.",
+  "freimann": "להתרים.",
+  "at": "103:20",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "44",
+  "score": 1
+ },
+ {
+  "1885": "לקחתי",
+  "freimann": "לקחני",
+  "at": "87:28",
+  "kind": "one letter",
+  "part": 4,
+  "para": "47",
+  "score": 1
+ },
+ {
+  "1885": "לטריאיסטי",
+  "freimann": "למריאיסטי",
+  "at": "87:28",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "47",
+  "score": 1
+ },
+ {
+  "1885": "הלילה",
+  "freimann": "חלילה",
+  "at": "87:28",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "47",
+  "score": 1
+ },
+ {
+  "1885": "מארקו",
+  "freimann": "מרקו",
+  "at": "88:6",
+  "kind": "word",
+  "part": 4,
+  "para": "50",
+  "score": 1
+ },
+ {
+  "1885": "לאפדון",
+  "freimann": "לאפרון",
+  "at": "88:6",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "50",
+  "score": 1
+ },
+ {
+  "1885": "טריויס",
+  "freimann": "טריוים",
+  "at": "88:6",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "50",
+  "score": 1
+ },
+ {
+  "1885": "ארשיל",
+  "freimann": "יירשיל",
+  "at": "88:10",
+  "kind": "word",
+  "part": 4,
+  "para": "51",
+  "score": 1
+ },
+ {
+  "1885": "מארקו",
+  "freimann": "מרקו",
+  "at": "88:19",
+  "kind": "word",
+  "part": 4,
+  "para": "52",
+  "score": 1
+ },
+ {
+  "1885": "והשלשול",
+  "freimann": "ושלשול",
+  "at": "78:5",
+  "kind": "word",
+  "part": 4,
+  "para": "53",
+  "score": 1
+ },
+ {
+  "1885": "והמבואות",
+  "freimann": "ומבואות",
+  "at": "120:6",
+  "kind": "word",
+  "part": 4,
+  "para": "55",
+  "score": 1
+ },
+ {
+  "1885": "מסתפקת.",
+  "freimann": "מסתפקא",
+  "at": "120:8",
+  "kind": "one letter",
+  "part": 4,
+  "para": "55",
+  "score": 1
+ },
+ {
+  "1885": "קאדימייאס",
+  "freimann": "קאדימייאם",
+  "at": "120:13",
+  "kind": "look-alike letter",
+  "part": 4,
+  "para": "55",
+  "score": 1
+ },
+ {
+  "1885": "טרח",
+  "freimann": "טורה",
+  "at": "120:30",
+  "kind": "word",
+  "part": 4,
+  "para": "56",
+  "score": 1
+ },
+ {
+  "1885": "הגוים",
+  "freimann": "הנויים",
+  "at": "121:13",
+  "kind": "word",
+  "part": 4,
+  "para": "58",
+  "score": 1
+ },
+ {
+  "1885": "ליהודים",
+  "freimann": "ליאודים",
+  "at": "121:13",
+  "kind": "one letter",
+  "part": 4,
+  "para": "58",
+  "score": 1
+ },
+ {
+  "1885": "והיו",
+  "freimann": "והרי",
+  "at": "121:16",
+  "kind": "word",
+  "part": 4,
+  "para": "58",
+  "score": 1
+ },
+ {
+  "1885": "בגופם",
+  "freimann": "בנופס",
+  "at": "121:19",
+  "kind": "word",
+  "part": 4,
+  "para": "58",
+  "score": 1
+ },
+ {
+  "1885": "שזה",
+  "freimann": "שוה",
+  "at": "121:35",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "59",
+  "score": 1
+ },
+ {
+  "1885": "סוף",
+  "freimann": "מוף",
+  "at": "122:1",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "59",
+  "score": 1
+ },
+ {
+  "1885": "והלכנו",
+  "freimann": "והלכתי",
+  "at": "122:2",
+  "kind": "word",
+  "part": 5,
+  "para": "59",
+  "score": 1
+ },
+ {
+  "1885": "להוצאה",
+  "freimann": "לרוצאה",
+  "at": "122:4",
+  "kind": "one letter",
+  "part": 5,
+  "para": "59",
+  "score": 1
+ },
+ {
+  "1885": "מארקיס",
+  "freimann": "מארקים",
+  "at": "123:14",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "איטאליאנו",
+  "freimann": "איטלייאנו",
+  "at": "123:15",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "וביום",
+  "freimann": "והיום",
+  "at": "123:16",
+  "kind": "one letter",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "לווירסאלייס",
+  "freimann": "לוירסאלייאם",
+  "at": "123:17",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "מצוייר",
+  "freimann": "מסוייד",
+  "at": "123:21",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "מצוייר",
+  "freimann": "מסוייד",
+  "at": "123:23",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "ביד",
+  "freimann": "כיד",
+  "at": "123:24",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "מינוטוס,",
+  "freimann": "מינוטו",
+  "at": "123:28",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "אינבשאדור",
+  "freimann": "אינבאשאדור",
+  "at": "123:31",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "מאדאמה",
+  "freimann": "מאדמא",
+  "at": "123:34",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "לואיס,",
+  "freimann": "לואים.",
+  "at": "123:35",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "ממנו",
+  "freimann": "מעט",
+  "at": "123:37",
+  "kind": "word",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "החסדים",
+  "freimann": "החמדים",
+  "at": "124:8",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "61",
+  "score": 1
+ },
+ {
+  "1885": "באביניון",
+  "freimann": "באויניון",
+  "at": "124:14",
+  "kind": "one letter",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "יהודים",
+  "freimann": "יאודים",
+  "at": "124:14",
+  "kind": "one letter",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "וזדונו",
+  "freimann": "וודונו",
+  "at": "124:16",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "מלאות",
+  "freimann": "מלאים",
+  "at": "124:18",
+  "kind": "word",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "כתיב'",
+  "freimann": "בכתיבה",
+  "at": "124:20",
+  "kind": "word",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "והביבליאוטיקה",
+  "freimann": "וביבליאומיקא",
+  "at": "124:21",
+  "kind": "word",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "המיוחדת",
+  "freimann": "המיוחדה",
+  "at": "124:23",
+  "kind": "one letter",
+  "part": 5,
+  "para": "62",
+  "score": 1
+ },
+ {
+  "1885": "המכס",
+  "freimann": "המכם",
+  "at": "125:14",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "63",
+  "score": 1
+ },
+ {
+  "1885": "גוים",
+  "freimann": "נויים",
+  "at": "125:14",
+  "kind": "word",
+  "part": 5,
+  "para": "63",
+  "score": 1
+ },
+ {
+  "1885": "המכס",
+  "freimann": "המכם",
+  "at": "125:14",
+  "kind": "look-alike letter",
+  "part": 5,
+  "para": "63",
+  "score": 1
+ },
+ {
+  "1885": "פאסאפורטו",
+  "freimann": "פאספורטו",
+  "at": "125:31",
+  "kind": "word",
+  "part": 5,
+  "para": "64",
+  "score": 1
+ },
+ {
+  "1885": "גוים",
+  "freimann": "נויים",
+  "at": "128:28",
+  "kind": "word",
+  "part": 6,
+  "para": "68",
+  "score": 1
+ },
+ {
+  "1885": "שליח",
+  "freimann": "שליה",
+  "at": "128:32",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "68",
+  "score": 1
+ },
+ {
+  "1885": "הגאון",
+  "freimann": "הנ'",
+  "at": "129:8",
+  "kind": "word",
+  "part": 6,
+  "para": "70",
+  "score": 1
+ },
+ {
+  "1885": "פרכים",
+  "freimann": "פירכוס",
+  "at": "129:17",
+  "kind": "word",
+  "part": 6,
+  "para": "70",
+  "score": 1
+ },
+ {
+  "1885": "סדר",
+  "freimann": "בשבת",
+  "at": "129:28",
+  "kind": "word",
+  "part": 6,
+  "para": "72",
+  "score": 1
+ },
+ {
+  "1885": "יום",
+  "freimann": "שבט",
+  "at": "129:32",
+  "kind": "word",
+  "part": 6,
+  "para": "73",
+  "score": 1
+ },
+ {
+  "1885": "הפרנסים",
+  "freimann": "לפרנסים",
+  "at": "129:32",
+  "kind": "one letter",
+  "part": 6,
+  "para": "73",
+  "score": 1
+ },
+ {
+  "1885": "המארקיזה",
+  "freimann": "המארקיוה",
+  "at": "129:33",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "73",
+  "score": 1
+ },
+ {
+  "1885": "ליל",
+  "freimann": "שבט",
+  "at": "130:24",
+  "kind": "word",
+  "part": 6,
+  "para": "74",
+  "score": 1
+ },
+ {
+  "1885": "ליל",
+  "freimann": "שבט",
+  "at": "130:25",
+  "kind": "word",
+  "part": 6,
+  "para": "74",
+  "score": 1
+ },
+ {
+  "1885": "איספינגאד\"ו",
+  "freimann": "היספונג'אדו",
+  "at": "137:35",
+  "kind": "word",
+  "part": 6,
+  "para": "75",
+  "score": 1
+ },
+ {
+  "1885": "הירש",
+  "freimann": "רידיש",
+  "at": "138:13",
+  "kind": "word",
+  "part": 6,
+  "para": "76",
+  "score": 1
+ },
+ {
+  "1885": "והמן",
+  "freimann": "המן",
+  "at": "138:17",
+  "kind": "word",
+  "part": 6,
+  "para": "76",
+  "score": 1
+ },
+ {
+  "1885": "בגוונים",
+  "freimann": "בנוונין",
+  "at": "138:18",
+  "kind": "word",
+  "part": 6,
+  "para": "76",
+  "score": 1
+ },
+ {
+  "1885": "סעודה",
+  "freimann": "מעודה",
+  "at": "139:4",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "77",
+  "score": 1
+ },
+ {
+  "1885": "והבהמ\"ז",
+  "freimann": "וברהמ\"ז",
+  "at": "139:5",
+  "kind": "word",
+  "part": 6,
+  "para": "77",
+  "score": 1
+ },
+ {
+  "1885": "ברהמ\"ז",
+  "freimann": "ברהמ\"ו",
+  "at": "139:6",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "77",
+  "score": 1
+ },
+ {
+  "1885": "שסירבנו",
+  "freimann": "שמרבו",
+  "at": "139:24",
+  "kind": "word",
+  "part": 6,
+  "para": "79",
+  "score": 1
+ },
+ {
+  "1885": "הוטב",
+  "freimann": "הומב",
+  "at": "139:25",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "79",
+  "score": 1
+ },
+ {
+  "1885": "זאת",
+  "freimann": "זה",
+  "at": "139:27",
+  "kind": "word",
+  "part": 6,
+  "para": "79",
+  "score": 1
+ },
+ {
+  "1885": "שלהם",
+  "freimann": "שלחם",
+  "at": "139:33",
+  "kind": "look-alike letter",
+  "part": 6,
+  "para": "80",
+  "score": 1
+ },
+ {
+  "1885": "איבילזמאן.",
+  "freimann": "פיבילזמאן",
+  "at": "140:14",
+  "kind": "one letter",
+  "part": 6,
+  "para": "81",
+  "score": 1
+ },
+ {
+  "1885": "איבילזמאן",
+  "freimann": "פיבילזמאן",
+  "at": "140:15",
+  "kind": "one letter",
+  "part": 6,
+  "para": "81",
+  "score": 1
+ },
+ {
+  "1885": "קרוביו",
+  "freimann": "מקרוביו",
+  "at": "141:2",
+  "kind": "word",
+  "part": 7,
+  "para": "83",
+  "score": 1
+ },
+ {
+  "1885": "רחמתים.",
+  "freimann": "רחמיכם",
+  "at": "141:5",
+  "kind": "word",
+  "part": 7,
+  "para": "83",
+  "score": 1
+ },
+ {
+  "1885": "באיטאליא",
+  "freimann": "באיטליא",
+  "at": "143:15",
+  "kind": "word",
+  "part": 7,
+  "para": "86",
+  "score": 1
+ },
+ {
+  "1885": "גוטייארה",
+  "freimann": "נוטייראם",
+  "at": "143:27",
+  "kind": "word",
+  "part": 7,
+  "para": "89",
+  "score": 1
+ },
+ {
+  "1885": "שטיות",
+  "freimann": "שמיות",
+  "at": "143:35",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "פת\"אח",
+  "freimann": "פאתאח",
+  "at": "144:1",
+  "kind": "word",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "רזאק",
+  "freimann": "ראזאק",
+  "at": "144:1",
+  "kind": "word",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "כארים",
+  "freimann": "עאלים",
+  "at": "144:1",
+  "kind": "word",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "בערביסמאן.",
+  "freimann": "בערביסטאן.",
+  "at": "144:2",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "ועל",
+  "freimann": "על",
+  "at": "144:10",
+  "kind": "word",
+  "part": 7,
+  "para": "90",
+  "score": 1
+ },
+ {
+  "1885": "ונזדמן",
+  "freimann": "ונודמן",
+  "at": "144:22",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "91",
+  "score": 1
+ },
+ {
+  "1885": "דברי",
+  "freimann": "אמרי",
+  "at": "144:29",
+  "kind": "word",
+  "part": 7,
+  "para": "91",
+  "score": 1
+ },
+ {
+  "1885": "ובהא\"ג",
+  "freimann": "וכהא\"ג",
+  "at": "144:29",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "91",
+  "score": 1
+ },
+ {
+  "1885": "בקארטין",
+  "freimann": "בקרמין",
+  "at": "145:7",
+  "kind": "word",
+  "part": 7,
+  "para": "93",
+  "score": 1
+ },
+ {
+  "1885": "ואבטח",
+  "freimann": "ואבטה",
+  "at": "150:9",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "94",
+  "score": 1
+ },
+ {
+  "1885": "ולונדריס",
+  "freimann": "ולונדרים",
+  "at": "150:12",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "95",
+  "score": 1
+ },
+ {
+  "1885": "האשכנזים",
+  "freimann": "אשכנזים",
+  "at": "150:28",
+  "kind": "word",
+  "part": 7,
+  "para": "96",
+  "score": 1
+ },
+ {
+  "1885": "שלהם",
+  "freimann": "להם",
+  "at": "150:31",
+  "kind": "word",
+  "part": 7,
+  "para": "96",
+  "score": 1
+ },
+ {
+  "1885": "וייחוס",
+  "freimann": "וייחום",
+  "at": "152:1",
+  "kind": "look-alike letter",
+  "part": 7,
+  "para": "97",
+  "score": 1
+ },
+ {
+  "1885": "הזאת",
+  "freimann": "הזו",
+  "at": "153:14",
+  "kind": "word",
+  "part": 8,
+  "para": "101",
+  "score": 1
+ },
+ {
+  "1885": "ונותנת",
+  "freimann": "וכותבת",
+  "at": "153:15",
+  "kind": "word",
+  "part": 8,
+  "para": "101",
+  "score": 1
+ },
+ {
+  "1885": "חסד",
+  "freimann": "חמד",
+  "at": "153:20",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "101",
+  "score": 1
+ },
+ {
+  "1885": "מלא",
+  "freimann": "מיני",
+  "at": "156:4",
+  "kind": "word",
+  "part": 8,
+  "para": "103",
+  "score": 1
+ },
+ {
+  "1885": "אלו",
+  "freimann": "אלה",
+  "at": "156:7",
+  "kind": "one letter",
+  "part": 8,
+  "para": "104",
+  "score": 1
+ },
+ {
+  "1885": "ופאפאגאליוס",
+  "freimann": "ופאפאנאלייום",
+  "at": "156:18",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "באגואה",
+  "freimann": "באנוואה",
+  "at": "156:18",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "עורן",
+  "freimann": "עורם",
+  "at": "156:19",
+  "kind": "one letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "גם",
+  "freimann": "נס",
+  "at": "156:20",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "מיני",
+  "freimann": "כלי",
+  "at": "156:21",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "לחסר",
+  "freimann": "לחמר",
+  "at": "156:23",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "דיאמאנטי.",
+  "freimann": "דיאמאנמי",
+  "at": "156:25",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "זאפירה.",
+  "freimann": "ספירה",
+  "at": "156:25",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "דמות",
+  "freimann": "כמות",
+  "at": "156:26",
+  "kind": "one letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "רמון",
+  "freimann": "דמון",
+  "at": "156:26",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "טוניליס",
+  "freimann": "מונילים.",
+  "at": "156:27",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "נכבשים",
+  "freimann": "ככבשים",
+  "at": "156:29",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "ובתוכם",
+  "freimann": "ובתוך",
+  "at": "156:36",
+  "kind": "word",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "כמגדלים",
+  "freimann": "במגדלים",
+  "at": "157:1",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "105",
+  "score": 1
+ },
+ {
+  "1885": "לענן",
+  "freimann": "לערן",
+  "at": "159:8",
+  "kind": "one letter",
+  "part": 8,
+  "para": "107",
+  "score": 1
+ },
+ {
+  "1885": "מהברכה",
+  "freimann": "מברכה",
+  "at": "160:16",
+  "kind": "word",
+  "part": 8,
+  "para": "108",
+  "score": 1
+ },
+ {
+  "1885": "לאלהים",
+  "freimann": "לאלדים",
+  "at": "160:20",
+  "kind": "one letter",
+  "part": 8,
+  "para": "108",
+  "score": 1
+ },
+ {
+  "1885": "לגוי",
+  "freimann": "להגוי",
+  "at": "162:30",
+  "kind": "word",
+  "part": 8,
+  "para": "109",
+  "score": 1
+ },
+ {
+  "1885": "לנועה",
+  "freimann": "צנועה",
+  "at": "164:7",
+  "kind": "look-alike letter",
+  "part": 8,
+  "para": "111",
+  "score": 1
+ },
+ {
+  "1885": "בהגדה",
+  "freimann": "באנדה",
+  "at": "164:12",
+  "kind": "word",
+  "part": 8,
+  "para": "111",
+  "score": 1
+ },
+ {
+  "1885": "מהגדה.",
+  "freimann": "מאגדה",
+  "at": "164:13",
+  "kind": "one letter",
+  "part": 8,
+  "para": "111",
+  "score": 1
+ },
+ {
+  "1885": "באיטאלייאנו",
+  "freimann": "בטאלייאנו",
+  "at": "169:30",
+  "kind": "word",
+  "part": 8,
+  "para": "113",
+  "score": 1
+ },
+ {
+  "1885": "אלול",
+  "freimann": "הזמינני",
+  "at": "172:28",
+  "kind": "word",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "לואיס",
+  "freimann": "לואים",
+  "at": "172:32",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "של",
+  "freimann": "על",
+  "at": "173:3",
+  "kind": "one letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "החלונות",
+  "freimann": "חחלונות",
+  "at": "173:4",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "ליהודים",
+  "freimann": "ליאודים",
+  "at": "173:9",
+  "kind": "one letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "פרינסיפי",
+  "freimann": "פרינציפי",
+  "at": "173:13",
+  "kind": "one letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "מהשליח",
+  "freimann": "מהשליה",
+  "at": "173:18",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "114",
+  "score": 1
+ },
+ {
+  "1885": "רץ",
+  "freimann": "הרץ",
+  "at": "174:27",
+  "kind": "word",
+  "part": 9,
+  "para": "115",
+  "score": 1
+ },
+ {
+  "1885": "יהיה",
+  "freimann": "יהיו",
+  "at": "174:30",
+  "kind": "one letter",
+  "part": 9,
+  "para": "115",
+  "score": 1
+ },
+ {
+  "1885": "קטן.",
+  "freimann": "הקטן.",
+  "at": "174:31",
+  "kind": "word",
+  "part": 9,
+  "para": "115",
+  "score": 1
+ },
+ {
+  "1885": "הרץ.",
+  "freimann": "חרץ",
+  "at": "174:31",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "115",
+  "score": 1
+ },
+ {
+  "1885": "שהיה",
+  "freimann": "שיש",
+  "at": "175:10",
+  "kind": "word",
+  "part": 9,
+  "para": "116",
+  "score": 1
+ },
+ {
+  "1885": "ורידומיקה",
+  "freimann": "רידומיקא",
+  "at": "177:6",
+  "kind": "word",
+  "part": 9,
+  "para": "117",
+  "score": 1
+ },
+ {
+  "1885": "דידאל",
+  "freimann": "דיראל",
+  "at": "177:6",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "117",
+  "score": 1
+ },
+ {
+  "1885": "פירידאס",
+  "freimann": "פיריראס",
+  "at": "177:14",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "יהודה",
+  "freimann": "יאודה",
+  "at": "177:15",
+  "kind": "one letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "בקאליסיס",
+  "freimann": "בקאליסום",
+  "at": "177:15",
+  "kind": "word",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "באהבים",
+  "freimann": "באחבים",
+  "at": "177:20",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "פירירא",
+  "freimann": "סירירא",
+  "at": "177:21",
+  "kind": "one letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "לפיסא",
+  "freimann": "לפיזא",
+  "at": "177:23",
+  "kind": "one letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "האזן,",
+  "freimann": "אוזן",
+  "at": "177:23",
+  "kind": "word",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "טבעות",
+  "freimann": "שבעות",
+  "at": "177:24",
+  "kind": "one letter",
+  "part": 9,
+  "para": "118",
+  "score": 1
+ },
+ {
+  "1885": "פיסא.",
+  "freimann": "סיזא.",
+  "at": "177:30",
+  "kind": "word",
+  "part": 9,
+  "para": "119",
+  "score": 1
+ },
+ {
+  "1885": "וכל",
+  "freimann": "גם",
+  "at": "179:19",
+  "kind": "word",
+  "part": 9,
+  "para": "121",
+  "score": 1
+ },
+ {
+  "1885": "שבעה\"ר",
+  "freimann": "שבעונה\"ר",
+  "at": "179:19",
+  "kind": "word",
+  "part": 9,
+  "para": "121",
+  "score": 1
+ },
+ {
+  "1885": "טובים",
+  "freimann": "מובים",
+  "at": "179:22",
+  "kind": "look-alike letter",
+  "part": 9,
+  "para": "121",
+  "score": 1
+ },
+ {
+  "1885": "באיספייאג\"ה",
+  "freimann": "באיספייאנא",
+  "at": "180:1",
+  "kind": "word",
+  "part": 9,
+  "para": "123",
+  "score": 1
+ },
+ {
+  "1885": "קאפיטאן",
+  "freimann": "קפיטאן",
+  "at": "180:2",
+  "kind": "word",
+  "part": 9,
+  "para": "123",
+  "score": 1
+ },
+ {
+  "1885": "האנקורא",
+  "freimann": "אנקורא",
+  "at": "180:3",
+  "kind": "word",
+  "part": 9,
+  "para": "123",
+  "score": 1
+ },
+ {
+  "1885": "בלאזריטו.",
+  "freimann": "בלאזאריטו.",
+  "at": "180:3",
+  "kind": "word",
+  "part": 9,
+  "para": "123",
+  "score": 1
+ },
+ {
+  "1885": "ע\"כ החסדים",
+  "freimann": "על כל החמדים",
+  "at": "49:1",
+  "kind": "passage",
+  "part": 0,
+  "para": "ix",
+  "score": 0
+ },
+ {
+  "1885": "העושה כהור עכני",
+  "freimann": "העונה נהור עננ\"י",
+  "at": "49:6",
+  "kind": "passage",
+  "part": 0,
+  "para": "x",
+  "score": 0
+ },
+ {
+  "1885": "בשנת תקכ\"ד בבואי מצרים בא לידי ספר",
+  "freimann": "",
+  "at": "59:2",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ונתעוררתי",
+  "at": "59:6",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xii",
+  "score": 0
+ },
+ {
+  "1885": "בסיון תקל\"ג הגביר ה\"ר שמואל היה חולה הרבה ומרתע כולי גופאי והרביתי בתפלה ועשיתי לו פדיונות וממוני כוסף על אשר עשו מממונו. וימים רבים של צער עברתי בזה עד שריחם עלינו הקב\"ה שלח דברו וירפאהו. וביני ביני אני מצטער לא ידעתי אנה אפנה אם אמרתי ללכת לליוורנו ירא אנכי משום סכנת שביה כי המוסקו\"ף הכה ויקף ראש והים מלא מקורסאלי\"ם ונמס לבי בקרבי ויהי למים עד ששמעתי שמצד תונס ליכא מוסקיף. והיתה ספינה הולכת לתונס ומשם לליוורנו וגמרתי בדעתי ליסע בה. ויום ג' מטות ומסעי נסעתי בספינה הנזכרת. אך רב החובל היה רשע גדול. גאה ושוטה ועשה בי משפטים גדולים וציוה שלא יתנו לי מים וכשארצה איזה דבר אשאל לו. ועשיתי תקרובת לו טבא\"קו חשוב וכמה צלוחיות שארו\"פי ולא שוה לי. והוא ברשעו מתחלתו ועד סופו. וכל השבוע לא הייתי אוכל שיעור בהמ\"ז מפני מים של נטילה. וכמה צער היה לי על זה בסעודות שבת קודש. יום ד' תצא הגענו לעיר סוסא, יו\"א תבא בא רשות ויצאנו לשלום. יו\"ד נצבים באנו לתונס והבעה\"ב עשה לי כבוד ביותר. עד שכמה נשים היו באות לבית הגביר שהיו מעוברות ורצו לראות אותי",
+  "freimann": "",
+  "at": "56:27",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "נצבות בחלונות ומרחוק רואות אותי ואני איני מרגיש. והייתי מטייל בשבת בחצר שם עם הגביר והרגשתי שהנשים היו מאחורי ולוקחות שולי בגדי מאחרי בנחת וקלות לנשק אותם ומעולם לא ישבו הנשים בשלחן כלל. אך בענין המאכלות אין להם דרך ארץ כלל וכלל כי לא נח\"ם אלהים דרך ארץ. וכבר הייתי אומר להם הדרך ארץ",
+  "freimann": "כלם תאבים לשמוע דברי ובאמת שהם ת\"ח ומעיינים. והגביר הקאייד בעצמו",
+  "at": "56:27",
+  "kind": "passage",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "מטבע פסול בארצם. ושם היה",
+  "freimann": "חריף נדול ומעיין והיה תלמיד",
+  "at": "56:28",
+  "kind": "passage",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "טייבי שהיה מעיין נדול וחיבר הנהות וחידושים על סדר קדשים קודם שיצא לאור ברכת הזבח והרב הנז' באבא סידי'. הסיפרו כי כשיצא ס' פרי חדש הוא היה משתדל להפיל כל מבצריו ארצה ולילה א' חלם עם הרב פרי חדש והיה מתלונן עליו ומאותו היום לא היה רוצה להקשות עליו. והרב אברהם",
+  "at": "56:29",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הנז' היה מתכודד בעיון אסי בדרך",
+  "at": "57:3",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "מתבודד בעיון אפי' בדרך. והיו",
+  "freimann": "",
+  "at": "57:3",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "ר'",
+  "freimann": "יצחק לומבר וזו היה תלמידו הרב המחבר זרע יצחק שנדמם בתונים. והרב יצחק אף שהיה ליגורניז היה רב גם לתוניסינוס והרביץ תורה בישראל. ומורי הרב זלה\"הי כשהיה בתונים ש' תצ\"ח היה חשוב מאד והרב יצחק הנז' כיבדו הרבה והוא היה רב תונים בעת ההיא. וסיפרו שמורי הרב זלה\"ה היה אומר להרב הנז' עלי אני הצעיר שאני הייתי בו בפרק אור לארבעה עשר שנה ומטיבותיה אומרת עלי טובות. והרב יצחק הנז זכה בשקידתו וענותנותו ושלמותו על פי מדותיו כי חיות הנה להעמיד תלמידים הרבה. ומהם הרב",
+  "at": "57:4",
+  "kind": "passage",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "והיו",
+  "freimann": "והוא יש",
+  "at": "57:11",
+  "kind": "passage",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ונתתי",
+  "at": "57:14",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ונחזור לענין הרב אברהם טאייב שהוא היה גדול הדור ותלמיד הרבנים הרב אברהם הכהן שקורין לו באבא רביי, והרב צמח צרפתיי ועמהם למד הרב אברהם טייב. וקודם להם לא היו לומדים תוספות בתונים, רק גמרא ורשי לבד. והרבנים הנז' הסליאו עצה בעיון התוס' ומהרש\"ל ומהרש\"א בעיון נמרץ. ומאד היו מעמיקים בדברי מהרש\"ל ומחבבים דבריו. ולרוב חשקם בתירה ערב כיפור אחת היו נושאים ונותנים כל כך זמן בדבור מהרש\"ל עד שהגיע זמן סעודה המפסקת ושכחו לקנות שום דבר לאכול מרוב טרדתם בלמוד. וסיפרו לי נדולות על הרבנים הנז'. ובכלל שהרב צמח צרפתי היה חולה כמה חדשים שוכב במטה הנוט\"ה ונגלה אליו אליהו ז\"ל ורפאהו והענין הוא נורא ואיני זוכר. באופן שהרבנים הנז' הרביצו תורה וגדיים נעשו תישים.",
+  "at": "57:15",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "העיינים וחריפים",
+  "freimann": "מעיינים וחריסים",
+  "at": "57:25",
+  "kind": "passage",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "כל",
+  "at": "57:27",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "מאר",
+  "at": "57:29",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "מאד:",
+  "freimann": "",
+  "at": "57:29",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xiii",
+  "score": 0
+ },
+ {
+  "1885": "בחג הסוכות",
+  "freimann": "",
+  "at": "57:32",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xiv",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "העם שם אצל הקאייד. ערב החג סייעתי לסכך הסוכה בעצמי. ליל סוכות רציתי לישן בסוכה וכן כל החג ונלוה עמי ר' יאודה חיים רפאל נטף יצ\"ו בן נדולים בעל האשה הצנועה והצדקת נאזאלא בת הגביר הקאייד. וכל",
+  "at": "57:32",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xiv",
+  "score": 0
+ },
+ {
+  "1885": "ושם בעיר תונס הגם שהיו שם חכמים עצומים וחריפים ואנכי רש ונקלה מצאתי חן הרבה בעיניהם והיו מחזיקים אותי לגברא רבא. וזה מחסד עליון כי בער אנכי מאיש. והיה",
+  "freimann": "",
+  "at": "60:30",
+  "kind": "only in 1885",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "עם החר\"י זרקא נר\"ו ועם קצת תלמידיו. ובת",
+  "freimann": "ונתן לי כמה ספרים במתנה ותיבת כסף וקנה שם הגדולים וברכי יוסף עד שלא נתחברו כמעט. וגם ר' עוזיאל האייך אף שהיה מנגד לשלוחים והוא חריף ויש לו זכירה היה עושה לי כבוד גדול מאד. ובאמת כמעט כל הגבירים שלחו לי מתנות גדולות ובפרט קאייד אברהם סדבון׳ ובנו שמואל סדבון הגדילו והפליאו חסדם מאד גם בת",
+  "at": "60:30",
+  "kind": "passage",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "הבעה\"ב",
+  "freimann": "בעה\"ב גאזאלא",
+  "at": "60:35",
+  "kind": "passage",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בחדרי",
+  "at": "60:35",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "ויניציאנו\"ס",
+  "freimann": "וויניציאנו\"ם וגם התנדבה שיעור סיקינוס שעוות שאלמוד בהן וקופה א' מלאה פירות לדרך,",
+  "at": "61:1",
+  "kind": "passage",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וגם גיסו ר' משה הגדיל לעשות יקר.",
+  "at": "61:3",
+  "kind": "only in Freimann",
+  "part": 0,
+  "para": "xv",
+  "score": 0
+ },
+ {
+  "1885": "יום כ\"ב",
+  "freimann": "",
+  "at": "61:5",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "ואחר",
+  "freimann": "א' ויקהל. אחר",
+  "at": "61:6",
+  "kind": "passage",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "הזאת",
+  "freimann": "",
+  "at": "61:11",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שהיה שם אצל הקאייד וכן אנשים אחרים",
+  "at": "61:13",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "אבלות",
+  "at": "61:15",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "ושמ\"ל",
+  "freimann": "ושמן למאור",
+  "at": "61:17",
+  "kind": "passage",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "(ס)",
+  "at": "61:21",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "רבים",
+  "at": "61:22",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "על הספינה",
+  "freimann": "בספינה",
+  "at": "61:22",
+  "kind": "passage",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הקאייד יאודה הכהן יאונתן והוא",
+  "at": "61:24",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "ההי\"ב:",
+  "freimann": "",
+  "at": "61:26",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "1",
+  "score": 0
+ },
+ {
+  "1885": "ויום",
+  "freimann": "",
+  "at": "61:25",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "2",
+  "score": 0
+ },
+ {
+  "1885": "קודש",
+  "freimann": "למנוחתו, והדרוש הוא דבר קשה שם שדורשים ענין של פלסול וכולם מקשים על הדרשן וצריך להשיב וכמה הלבנות יש. ז' יום ש\"ק",
+  "at": "61:25",
+  "kind": "passage",
+  "part": 1,
+  "para": "2",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ניסן א' ויקרא. המנהג שליל ר\"ח ניסן נאספים גדולי החכמים אצל הקאייד ומפלפלים בתורה ונתמלאו שתי בתים והקב\"ה נתן לי כח ושכל טוב לפלפל עמהם בגבורה וחריפות. ובכלל קראו ספק א' של הרב מש\"ל בקדשים ותכף התחלתי להביא ראיות ולצדד בספק והייתי מפלפל בתוקף. ואח\"ז קראו דברי הרב שא' היה קורא לבד וכלנו שומעים",
+  "at": "61:30",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "2",
+  "score": 0
+ },
+ {
+  "1885": "אצל הגביר ספר קבלת מעשיית מהרב אליהו שפירא זלה\"ה שנפטר בתונס בתענית. והיה אומר מנחה בטלית ותפילין והתפלל עמידה והאריך וסיים עושה שלום ונפל ונח נפשיה. והיתה אשתו ובתו שם והגביר לקח זה הספר והנה הספר בידו כמשלש חדשים:",
+  "freimann": "",
+  "at": "61:34",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "2",
+  "score": 0
+ },
+ {
+  "1885": "ורבו כמו רבו הענינים שאירעו לי בתונס ואשר המקום ריחם עלי וישם בפי מענה לשון. מה אשיב",
+  "freimann": "",
+  "at": "63:21",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "3",
+  "score": 0
+ },
+ {
+  "1885": "כל תגמולוהי עלי כוס ישועות אשא ובשם ה' אקרא",
+  "freimann": "והביאו הנמ' וראה והלך. שבת א' אחר מנחה קורין פר\"ח י\"ד והיו מקשים קו' גדולה ר\"יזרקא ותלמידיו ואמרתי לפי מטבע הלשון שהביא הפר\"ח מוכרח שקודם יאמר הש\"ם בסגנון זה וא\"ב אין מקום לקושיתכם והביאו הש\"ם ונמצא כדברי. וכמה פעמים כשבא ת\"ח אצלי ואומר שרוצה לתרץ קושיא אני אומר לו התירוץ מקודם ואני מכוין לדעתו. ואני מוכיחם שאינם לומדים בית יוסף ופוסקים וכל ימיהם הם בש\"ס ומהרש\"א.",
+  "at": "63:21",
+  "kind": "passage",
+  "part": 1,
+  "para": "3",
+  "score": 0
+ },
+ {
+  "1885": "בשמוט הי\"ו",
+  "freimann": "בושמוט נ\"י",
+  "at": "63:27",
+  "kind": "passage",
+  "part": 1,
+  "para": "3",
+  "score": 0
+ },
+ {
+  "1885": "והוא פלא.",
+  "freimann": "והיה סלא.",
+  "at": "63:29",
+  "kind": "passage",
+  "part": 1,
+  "para": "3",
+  "score": 0
+ },
+ {
+  "1885": "סעדתי",
+  "freimann": "",
+  "at": "64:22",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ש\"ק",
+  "at": "64:22",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "להתפלל בק\"ק אשר מתפלל הנביר אברהם סדבון ועשו נדבה רבה וגדולה. וגם ברשות הלכתי לבית אברהם סדבון יום א', וסעדתי יום",
+  "at": "64:22",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "וברוך ה'",
+  "freimann": "וב\"ה",
+  "at": "64:24",
+  "kind": "passage",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "נגדה",
+  "at": "64:28",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "ואמר לי",
+  "freimann": "וא\"ל",
+  "at": "64:29",
+  "kind": "passage",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "גדול",
+  "at": "64:30",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "קומידייא אחת.",
+  "freimann": "קומידיא א'",
+  "at": "64:33",
+  "kind": "passage",
+  "part": 1,
+  "para": "4",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לבי נזארת,",
+  "at": "64:36",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "5",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "אולי צ\"ל: נבקת נפשו בקרב קדושים תלין לנחת רוח. בלי נדר. עי' לעיל ע'",
+  "at": "64:37",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "5",
+  "score": 0
+ },
+ {
+  "1885": "על כל",
+  "freimann": "ע\"ב",
+  "at": "65:1",
+  "kind": "passage",
+  "part": 1,
+  "para": "5",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ושמחו",
+  "at": "65:4",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "5",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "כל ק\"ק בינזארת וכל הבאים מתונם",
+  "at": "65:24",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "6",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "עושות זאגלוטאם",
+  "at": "65:25",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "6",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "והקאפיטאנו מיסיר סאמואל והיה ספינה מהגורנאדה של תונים והולכת לחתני ואחיו לליוורנו היא שלוחה מר' שמואל סדבון. והיקר יאודה סדבון הוא בא עמנו והוא מירקאנט' של הספינה ובאו ב' אנשים מתונס נ\"כ",
+  "at": "65:27",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "6",
+  "score": 0
+ },
+ {
+  "1885": "והיה לנו",
+  "freimann": "והי\"ל",
+  "at": "65:29",
+  "kind": "passage",
+  "part": 1,
+  "para": "6",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לש'",
+  "at": "65:32",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "6",
+  "score": 0
+ },
+ {
+  "1885": "בהר א' הגענו ללאזאריטו והזמינו לי בית טובה",
+  "freimann": "",
+  "at": "66:8",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "7",
+  "score": 0
+ },
+ {
+  "1885": "והמפורסמים והביאו",
+  "freimann": "והמסורסמים סי' ליאון סי' פירירא סי רקח סי' ריקאנאטי סי' עניבי סי' בונפיל סי' קראבאליו וסי' פראנקו שלח המיניסטרו׳ כי הוא זקן מאד וגם סי' ליאון אחר וגבירים אחדים והחכמים היו באים כמה פעמים ובני סי' פירירא׳ ובתי מ' וחתני יצ\"ו היו באים בכל שבוע. וח\"ר יצחק אלגאזי יצ\"ו בכל יום. ובאו",
+  "at": "66:9",
+  "kind": "passage",
+  "part": 1,
+  "para": "7",
+  "score": 0
+ },
+ {
+  "1885": "איספאניא. הר\"י",
+  "freimann": "היספאניא'. חר\"י",
+  "at": "66:14",
+  "kind": "passage",
+  "part": 1,
+  "para": "7",
+  "score": 0
+ },
+ {
+  "1885": "חלי\"ש:",
+  "freimann": "",
+  "at": "66:18",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "7",
+  "score": 0
+ },
+ {
+  "1885": "בליוורנו",
+  "freimann": "",
+  "at": "67:12",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "9",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וגם אתה תחתים והוא ענה דברים בטלים וקמתי והלכתי ומסרתי הנייר ביד סי' בונפיל והם הלכו וחתמו עד",
+  "at": "67:12",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "9",
+  "score": 0
+ },
+ {
+  "1885": "תבא",
+  "freimann": "",
+  "at": "67:24",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "11",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וראיתי שם בפיזא טורי טואירטה' פתחי דומו' מבחוץ. פלאסא די קאבאליירי מצויירים כל דוכסי טוסקאנא, ובאמצע גראן דוקי פירדינאנדו ואצלו עין המים דמות אשה יושבת וזרועותיה מגולות פשוטות אוחזות בידיה באסינ\"א שיש ומפיה וקשרי ידיה עינות מים דבר יפה ומהולל.",
+  "at": "67:25",
+  "kind": "only in Freimann",
+  "part": 1,
+  "para": "11",
+  "score": 0
+ },
+ {
+  "1885": "ובא פולאקו אחד והפליא לדבר מתעתועי האשכנזים ודופי קבוציהם ע\"כ יאמרו המושלים עלובה עיסה וכו':",
+  "freimann": "",
+  "at": "67:30",
+  "kind": "only in 1885",
+  "part": 1,
+  "para": "11",
+  "score": 0
+ },
+ {
+  "1885": "בבואי בפ\"ירינצי",
+  "freimann": "",
+  "at": "68:28",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "קצת",
+  "at": "68:29",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "ובלילה",
+  "freimann": "כסלו ג בלילה",
+  "at": "68:31",
+  "kind": "passage",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "לוי הי\"ו",
+  "freimann": "לויב נ\"י",
+  "at": "68:32",
+  "kind": "passage",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "והלכתי",
+  "freimann": "כסלו ד' הלכתי",
+  "at": "68:35",
+  "kind": "passage",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "והלכתי",
+  "freimann": "כסלו ה' הלכתי",
+  "at": "68:36",
+  "kind": "passage",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "והלכתי לביבליאוטיקה",
+  "freimann": "אושפיזא של גוים אושוא של גים כסלו ב' וישלח הלכתי לביבליאוטיקא",
+  "at": "68:37",
+  "kind": "passage",
+  "part": 2,
+  "para": "12",
+  "score": 0
+ },
+ {
+  "1885": "באו לליוורנו מוהרי\"ט",
+  "freimann": "היו בליוורנו חר\"י בורלא וח\"ר יקר ובאו מהרי\"ט",
+  "at": "69:24",
+  "kind": "passage",
+  "part": 2,
+  "para": "13",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ש\"ק בא פולייו מליוורנו ועלה קמשונים והייתי מוכן ליסע יום א' ונתעכבתי והייתי בצער. תמוז חקת",
+  "at": "70:23",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "15",
+  "score": 0
+ },
+ {
+  "1885": "ויו\"א",
+  "freimann": "ויום א'",
+  "at": "70:25",
+  "kind": "passage",
+  "part": 2,
+  "para": "15",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שהוא ר\"ת",
+  "at": "70:27",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "15",
+  "score": 0
+ },
+ {
+  "1885": "בעיר סיניגאלייא הייתי אצל",
+  "freimann": "",
+  "at": "71:25",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "בק\"ק ואחר תפלה בחצות",
+  "freimann": "של הקק\"י וביום כחצות",
+  "at": "71:25",
+  "kind": "passage",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "לאנקונא איזה מילין",
+  "freimann": "לאנקונה",
+  "at": "71:26",
+  "kind": "passage",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "והקאליסו",
+  "freimann": "ונפל הקאליסו",
+  "at": "71:26",
+  "kind": "passage",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "וברוך ה' קמנו",
+  "freimann": "ות\"ל שקמנו תכף",
+  "at": "71:27",
+  "kind": "passage",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "כמאז ומקדם",
+  "at": "71:27",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "לאנקונא",
+  "freimann": "לש' לאנקונה ונחנה",
+  "at": "71:28",
+  "kind": "passage",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "פנחם הכהן יצ\"ו. אב יום ש\"ק המיניסטרו גדול של",
+  "at": "71:28",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "בכ\"ר אברהם הכהן ס\"ט:",
+  "freimann": "",
+  "at": "71:29",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "16",
+  "score": 0
+ },
+ {
+  "1885": "שנת תקל\"ו",
+  "freimann": "",
+  "at": "73:26",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "17",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ידידי",
+  "at": "73:26",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "17",
+  "score": 0
+ },
+ {
+  "1885": "שנת תקל\"ו",
+  "freimann": "",
+  "at": "74:3",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "18",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ונתעסקתי בנשואי בת יאושע ש\"ץ קק\"י איט' עם בן ר' יאודה השוחט שהיה קשה כברזל וכמה המצאות רבות היה בכל הנז' ויותר מהמה שלא ניתנו ליכתב ואפי' ברמז. ור' יואל הנז' ור' שלמה משה סיפילי לא זזו מלשמש ולהראות עוצם אהבתם וחסדם ימים ולילות בכל.",
+  "at": "74:5",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "18",
+  "score": 0
+ },
+ {
+  "1885": "ההנהגה",
+  "freimann": "הנהגת הנז'",
+  "at": "115:5",
+  "kind": "passage",
+  "part": 2,
+  "para": "19",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ש אכי\"ר:",
+  "freimann": "",
+  "at": "115:6",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "19",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "83:15",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "20",
+  "score": 0
+ },
+ {
+  "1885": "נצבים ש' תקל\"ו",
+  "freimann": "",
+  "at": "83:15",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "20",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שום",
+  "at": "83:16",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "20",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ח",
+  "freimann": "",
+  "at": "83:15",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ד' יצאתי מפאדובה ובאתי לפונינה ומשם בנונדולא לויניציא ות\"ל שלא קרב שום איזבירו שעושים משפטים לבלש הבגדים ויהי לנס ולקחתי בית אצל מ' מז\"ט דן' יקר בת חר\"ש אבוהב נכד הרב דבר שמואל אלול ח'",
+  "at": "83:15",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "83:18",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "החי השלם",
+  "freimann": "הח' הש'",
+  "at": "83:18",
+  "kind": "passage",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "בגונדולה לפלאסה סאן",
+  "freimann": "נ\"י בגונדולא לפלאסא האן",
+  "at": "83:18",
+  "kind": "passage",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "שם",
+  "freimann": "",
+  "at": "83:19",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "21",
+  "score": 0
+ },
+ {
+  "1885": "תקל\"ז",
+  "freimann": "",
+  "at": "83:25",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "22",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "תשרי ג' הברכה",
+  "at": "83:26",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "22",
+  "score": 0
+ },
+ {
+  "1885": "מראגוזה",
+  "freimann": "מראנוזה דו",
+  "at": "83:26",
+  "kind": "passage",
+  "part": 2,
+  "para": "22",
+  "score": 0
+ },
+ {
+  "1885": "יו\"א",
+  "freimann": "",
+  "at": "83:28",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "חה\"מ סוכות",
+  "freimann": "ח\"ה",
+  "at": "83:28",
+  "kind": "passage",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "כל",
+  "freimann": "מחוט ועד שרוך לוחות חבלים קאניונים וילאות מסמרים מכל המינים וכל",
+  "at": "83:30",
+  "kind": "passage",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שם מצוי",
+  "at": "83:31",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "מהודרים למראה",
+  "at": "84:3",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ושחקו לפנינו ד' תינוקות זה למעלה מזה.",
+  "at": "84:16",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "לטרין:",
+  "freimann": "",
+  "at": "84:17",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "23",
+  "score": 0
+ },
+ {
+  "1885": "אחד סאן",
+  "freimann": "א' חאן",
+  "at": "84:24",
+  "kind": "passage",
+  "part": 2,
+  "para": "24",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הם",
+  "at": "84:25",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "24",
+  "score": 0
+ },
+ {
+  "1885": "ממנו",
+  "freimann": "ונותן לו אחור",
+  "at": "84:27",
+  "kind": "passage",
+  "part": 2,
+  "para": "24",
+  "score": 0
+ },
+ {
+  "1885": "לו",
+  "freimann": "",
+  "at": "84:27",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "24",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "84:29",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "25",
+  "score": 0
+ },
+ {
+  "1885": "בראגאדין שמחזיק",
+  "freimann": "בראנדין שמחזיקה",
+  "at": "84:29",
+  "kind": "passage",
+  "part": 2,
+  "para": "25",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "84:33",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "26",
+  "score": 0
+ },
+ {
+  "1885": "נח",
+  "freimann": "",
+  "at": "84:33",
+  "kind": "only in 1885",
+  "part": 2,
+  "para": "26",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "סי'",
+  "at": "85:4",
+  "kind": "only in Freimann",
+  "part": 2,
+  "para": "27",
+  "score": 0
+ },
+ {
+  "1885": "שסי' גרשון",
+  "freimann": "שמי' נרשון",
+  "at": "85:5",
+  "kind": "passage",
+  "part": 2,
+  "para": "27",
+  "score": 0
+ },
+ {
+  "1885": "גדולים מגוים",
+  "freimann": "נדולים מנויים",
+  "at": "85:8",
+  "kind": "passage",
+  "part": 2,
+  "para": "28",
+  "score": 0
+ },
+ {
+  "1885": "כסליו",
+  "freimann": "",
+  "at": "85:10",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "29",
+  "score": 0
+ },
+ {
+  "1885": "סימן י\"ג",
+  "freimann": "מי' \"ג",
+  "at": "85:11",
+  "kind": "passage",
+  "part": 3,
+  "para": "29",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "כבואי",
+  "at": "85:14",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "29",
+  "score": 0
+ },
+ {
+  "1885": "רמזתיה:",
+  "freimann": "",
+  "at": "85:15",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "29",
+  "score": 0
+ },
+ {
+  "1885": "כסליו ח\"י",
+  "freimann": "",
+  "at": "85:24",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "30",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ד",
+  "freimann": "",
+  "at": "85:25",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "30",
+  "score": 0
+ },
+ {
+  "1885": "רח\"ל:",
+  "freimann": "",
+  "at": "85:26",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "30",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "85:16",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "31",
+  "score": 0
+ },
+ {
+  "1885": "ועתה אם",
+  "freimann": "ועוד שאם",
+  "at": "85:18",
+  "kind": "passage",
+  "part": 3,
+  "para": "31",
+  "score": 0
+ },
+ {
+  "1885": "פירות כמה שנים למחצית שכר.",
+  "freimann": "סירות למחציתם ועתה",
+  "at": "85:19",
+  "kind": "passage",
+  "part": 3,
+  "para": "31",
+  "score": 0
+ },
+ {
+  "1885": "לי",
+  "freimann": "",
+  "at": "85:19",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "31",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ודין ישראל",
+  "at": "85:23",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "31",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "מאד",
+  "at": "85:28",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "32",
+  "score": 0
+ },
+ {
+  "1885": "הגבירים אלמידה שעשו הסעודה",
+  "freimann": "השר סי' משה חיים הכהן עם אהובי חמודי חר\"י פיסארו ומי' יוסף מנחם מינירבי בן הגדול",
+  "at": "90:17",
+  "kind": "passage",
+  "part": 3,
+  "para": "33",
+  "score": 0
+ },
+ {
+  "1885": "הברית בשבת:",
+  "freimann": "",
+  "at": "90:18",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "33",
+  "score": 0
+ },
+ {
+  "1885": "ז'",
+  "freimann": "",
+  "at": "85:31",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שם",
+  "at": "85:32",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "טריויס הנזכר.",
+  "freimann": "טריוים הנד'",
+  "at": "85:36",
+  "kind": "passage",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "מאנקונא. ויו\"א של חוה\"מ",
+  "freimann": "כהנים מאנקונה. ויום (א' ב)ח\"ה",
+  "at": "86:1",
+  "kind": "passage",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "ה\"י מבוזנא",
+  "freimann": "יצ\"ו מבוסנא",
+  "at": "86:3",
+  "kind": "passage",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "והח\"הש",
+  "freimann": "והח' חש'",
+  "at": "86:4",
+  "kind": "passage",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "נדול",
+  "at": "86:6",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "גד בכ' שמואל פואה יצ\"ו המדפיס היה אהובי הרבהה",
+  "at": "86:6",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ג\"כ",
+  "at": "86:7",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "גם הגביר",
+  "freimann": "נם הנביר",
+  "at": "86:8",
+  "kind": "passage",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "אכי\"ר:",
+  "freimann": "",
+  "at": "86:10",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "34",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "עם סי' מנשה ואלמארין וסי' אליעזר דוד כהן וסי' ניטה וגיסה",
+  "at": "86:11",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "35",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ואח\"כ ליוונו עד מיסטרי סי' שלמה ומשה פסח וסי' יעקב הלוי ובאנו בשתי נונדולאם וחסד ה' גבר עלינו שלא באו אלינו איזבירום המחפשים הבנדים כאשר גבר עלינו חסדו בביאתי לויניציא ובאנו בשני קאליסוס לקונילייאנו.",
+  "at": "86:13",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "35",
+  "score": 0
+ },
+ {
+  "1885": "הפיריול קודם גראדיסקא יש ישוב קטן שמו ירושלים:",
+  "freimann": "",
+  "at": "86:16",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "35",
+  "score": 0
+ },
+ {
+  "1885": "י\"א",
+  "freimann": "",
+  "at": "91:16",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "שעת מנחה הגענו למודינא. יום",
+  "freimann": "ב' ב' צו בלילה בא הנביר הזקן סי' קלמן חמיו של הנביר בעה\"ב וכלותיו הנברת סי' מרים אלמנה אחות סי' כהנים ממנטובא ובת סי' יוסף מורפורנו. אדר ב' הלכתי לבקר להרבנים והממונים והנבירים עם סי' רפאל בן הגביר בעה\"ב. אדר ב' ז' ליל",
+  "at": "91:16",
+  "kind": "passage",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "באו הרבנים והגבירים לבקר וסעד שם הרב ישמעאל",
+  "freimann": "סעד עמנו מי' משה בן סי' קלמן וביום מעד מי' קלמן והריי",
+  "at": "91:21",
+  "kind": "passage",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "אליהו",
+  "freimann": "אליאו כ\"ץ",
+  "at": "91:24",
+  "kind": "passage",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "ליפשין מאיכנשין",
+  "freimann": "ליפשיץ מחינטשין",
+  "at": "91:28",
+  "kind": "passage",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "הרב\"ן הורה",
+  "freimann": "הרביץ תורה",
+  "at": "91:28",
+  "kind": "passage",
+  "part": 3,
+  "para": "36",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "91:29",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "37",
+  "score": 0
+ },
+ {
+  "1885": "מס'",
+  "freimann": "",
+  "at": "91:29",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "37",
+  "score": 0
+ },
+ {
+  "1885": "להר\"מ קורדובירו",
+  "freimann": "להרמ\"ק'",
+  "at": "91:32",
+  "kind": "passage",
+  "part": 3,
+  "para": "37",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ותמורות",
+  "at": "91:35",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "37",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "והנביר בעה\"ב ובניו ובני אחיו סי' י\"ט וכל ביתו והנביר חמיו הפליאו לעשות עמדי חסדים נדולים וגם השתדלו בנדבות הכולל והפרטים והם העדיפו מטובם ונם סי' משה הנז' עשה לי כבוד ואהבה וביחוד סי' עזריה בר י\"ט חסיד וחכם עשה לי כבוד ואהבה רבה וכן הבחור ירא אלהים ומשכיל סי' אהרן רווינו היה אהובי מאד ונתן לי ספרים במתנה",
+  "at": "92:2",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "37",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ר\"ח עם הבחורים הלומדים הנז' הלכתי לנארדין עירון שהוא מכירם וברכתי ברכת אילנות וראיתי פאוון דבר פלא, והנקבח כמעט שחורה. ופאוון לבן כלו והנקבה לבנה. ופאפאנאלו ירוק קטן. ניסן",
+  "at": "92:11",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "38",
+  "score": 0
+ },
+ {
+  "1885": "לסדר תזריע",
+  "freimann": "",
+  "at": "92:14",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "38",
+  "score": 0
+ },
+ {
+  "1885": "לריגיי\"ו",
+  "freimann": "לרינייו עם ידידי ח\"ר עזריה חיים בר י\"ט הנז' ושניו סי' רפאל מרדכי סא' ונתאכסנתי בבית הנביר סי' משה בנימין פואה וכבוד נדול עשה לי.",
+  "at": "92:14",
+  "kind": "passage",
+  "part": 3,
+  "para": "38",
+  "score": 0
+ },
+ {
+  "1885": "ש' גמר\"א.",
+  "freimann": "שנת נמר\"א",
+  "at": "92:18",
+  "kind": "passage",
+  "part": 3,
+  "para": "38",
+  "score": 0
+ },
+ {
+  "1885": "בקרתי להרב ישמעאל וקרא לי",
+  "freimann": "",
+  "at": "93:8",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "39",
+  "score": 0
+ },
+ {
+  "1885": "והביא",
+  "freimann": "ויום ח' של פסח ראיתי בבית סי' מאיר רווינו ס' אלימה. אשל אברהם ח\"ב וח\"נ ר' ישעיה על ס' מועד וריא\"ו על קצתו. ס' התמונה נדול, חס\"ל ווהרי חמה ח\"ב. רמו הרומו. אור החמה ב' חלקים ס' הבהיר ס' ערכין מחי' הזהר כל זה ספרי כ\"י. ובערב דרש הרב דוד כהן יצ\"ו דרוש יפה. ניסן ה' הביאו",
+  "at": "93:9",
+  "kind": "passage",
+  "part": 3,
+  "para": "39",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וגופו אזול",
+  "at": "93:14",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "39",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וצבע ראשו אזול עמוק",
+  "at": "93:14",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "39",
+  "score": 0
+ },
+ {
+  "1885": "עוד להרב",
+  "freimann": "לה'",
+  "at": "93:17",
+  "kind": "passage",
+  "part": 3,
+  "para": "40",
+  "score": 0
+ },
+ {
+  "1885": "סידוכין:",
+  "freimann": "",
+  "at": "93:18",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "40",
+  "score": 0
+ },
+ {
+  "1885": "בעיר מנטובה יום",
+  "freimann": "",
+  "at": "94:12",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "מס'",
+  "freimann": "",
+  "at": "94:12",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "סיני ש' התקל\"ז",
+  "freimann": "",
+  "at": "94:12",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בית הסי' כהנים",
+  "at": "94:12",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "וכשהייתי",
+  "freimann": "אייר ב' באו כתבים מליוורנו ובתוכם כתב בני יצ\"ו ואחרים והי\"ל צרות נדולות והחליתי והסחתי עם סי' אהרן כל עניני ועניני הרגל באורך ולא שוה לי. אייר נ' חייתי",
+  "at": "94:14",
+  "kind": "passage",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "גברה",
+  "freimann": "",
+  "at": "94:17",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "נברה",
+  "at": "94:17",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "חש\"ב:",
+  "freimann": "",
+  "at": "94:17",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "41",
+  "score": 0
+ },
+ {
+  "1885": "כולו ובגדי",
+  "freimann": "כלו ובנדי",
+  "at": "94:23",
+  "kind": "passage",
+  "part": 3,
+  "para": "42",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "והייתי נכון לילך וואצטאלה וסי' אהרן בטענות עכבני",
+  "at": "94:24",
+  "kind": "only in Freimann",
+  "part": 3,
+  "para": "42",
+  "score": 0
+ },
+ {
+  "1885": "ואמרו",
+  "freimann": "אייר ב' אמרו",
+  "at": "94:26",
+  "kind": "passage",
+  "part": 3,
+  "para": "42",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ה",
+  "freimann": "",
+  "at": "102:34",
+  "kind": "only in 1885",
+  "part": 3,
+  "para": "43",
+  "score": 0
+ },
+ {
+  "1885": "תקל\"ז",
+  "freimann": "נ' בא אצלי המחבר ונתתי לו החיבור שלו ולא אמר דבר ובערב הייתי מפציר בר\"ם דר\"ם ולא הועלתי כלום. רק שחזר ודיבר דברים קשים. תמוז ד'",
+  "at": "102:34",
+  "kind": "passage",
+  "part": 3,
+  "para": "43",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ו",
+  "freimann": "",
+  "at": "103:12",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "תקל\"ז בעיר אביניון אחת מערי צרפת היום הזה",
+  "freimann": "ה'",
+  "at": "103:12",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "סך גדול.",
+  "freimann": "מך נדול",
+  "at": "103:16",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "כעול",
+  "freimann": "כפחות וכעול",
+  "at": "103:20",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "צער",
+  "freimann": "",
+  "at": "103:20",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "לי בתחלה",
+  "freimann": "בתחילה",
+  "at": "103:22",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "אליהו",
+  "freimann": "אליאו רוניט",
+  "at": "103:22",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "ד' לוידו\"ר וגערתי",
+  "freimann": "לוי דור. ונערתי",
+  "at": "103:23",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בכל",
+  "at": "103:27",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "רוניט",
+  "at": "103:30",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "אחד ואחד",
+  "freimann": "א' וא'",
+  "at": "103:31",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "ליתן כמו",
+  "freimann": "במה",
+  "at": "103:31",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "ואמרתי לו",
+  "freimann": "וא\"ל",
+  "at": "103:32",
+  "kind": "passage",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "שלום:",
+  "freimann": "",
+  "at": "103:33",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "44",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד",
+  "freimann": "",
+  "at": "87:24",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "47",
+  "score": 0
+ },
+ {
+  "1885": "ש' התקל\"ז",
+  "freimann": "ז' ש\"ק סעודה נ' סעדתי אצל הנ' סי' שמואל חי מורפורנו שבט ב' בשלח סעדתי אצל סי' ברוך פינקירלי חתנו של הרב מהר\"י פורמינינ\"י נ\"י בכבוד והזמין כמה קרואים ועשה משתה גדול. שבט ד'",
+  "at": "87:24",
+  "kind": "passage",
+  "part": 4,
+  "para": "47",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "סי'",
+  "at": "87:27",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "47",
+  "score": 0
+ },
+ {
+  "1885": "ישעיה סיניגאליא",
+  "freimann": "ישעיא מיניגאליא",
+  "at": "87:27",
+  "kind": "passage",
+  "part": 4,
+  "para": "47",
+  "score": 0
+ },
+ {
+  "1885": "ט\"ו",
+  "freimann": "",
+  "at": "87:27",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "48",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ד' נסעתי בקארוסה עם בן סי' ר' ישעיא מיניגאליא ואחר חצי מיל לקחני סי' יעקב קוזין בקאליסו ובאנו בפוסטא למריאיסטי והייתי חלילה בביתו וידעתי שתמול שלשום בא הרב מסעוד בונאן נר\"ו מוויינה ונצטערתי. שבט ה'",
+  "at": "87:27",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "48",
+  "score": 0
+ },
+ {
+  "1885": "לבהכ\"נ",
+  "freimann": "לבית הכנסת",
+  "at": "87:30",
+  "kind": "passage",
+  "part": 4,
+  "para": "48",
+  "score": 0
+ },
+ {
+  "1885": "וכן הגביר",
+  "freimann": "ובא הנביר",
+  "at": "88:1",
+  "kind": "passage",
+  "part": 4,
+  "para": "48",
+  "score": 0
+ },
+ {
+  "1885": "סי' מארקו",
+  "freimann": "מי' מרקו",
+  "at": "88:1",
+  "kind": "passage",
+  "part": 4,
+  "para": "48",
+  "score": 0
+ },
+ {
+  "1885": "טו\"ב",
+  "freimann": "",
+  "at": "88:3",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "50",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ו' בלילה הלכתי לבקר לסי' מרקו והוא חריף נדול ואני השבתיו בחורפותיו ואמרו להר\"ם בונאן שילך לבה\"כ אחר לכבדם כי הבה\"כ שהיה בא בתחי' הוא קרוב לבית הרב ואני שם. שבט ז'",
+  "at": "88:3",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "50",
+  "score": 0
+ },
+ {
+  "1885": "ח\"י",
+  "freimann": "",
+  "at": "88:9",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "51",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לוי",
+  "at": "88:9",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "51",
+  "score": 0
+ },
+ {
+  "1885": "לאפדון:",
+  "freimann": "",
+  "at": "88:10",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "51",
+  "score": 0
+ },
+ {
+  "1885": "כ\"א שבט הלכתי",
+  "freimann": "",
+  "at": "88:18",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "52",
+  "score": 0
+ },
+ {
+  "1885": "הגבירים הנ\"ל",
+  "freimann": "הנבירים הנזי",
+  "at": "88:18",
+  "kind": "passage",
+  "part": 4,
+  "para": "52",
+  "score": 0
+ },
+ {
+  "1885": "ט' סיקיני",
+  "freimann": "ש' סיקינו",
+  "at": "88:20",
+  "kind": "passage",
+  "part": 4,
+  "para": "52",
+  "score": 0
+ },
+ {
+  "1885": "גדול ושלחתי לועד לומר שאין אני שואל כי אם הקופה ואיזה תוספת לחשבון הקופה ושיתנו רשות לגבות מיחידים והוטב בעיניהם",
+  "freimann": "נדול",
+  "at": "88:20",
+  "kind": "passage",
+  "part": 4,
+  "para": "52",
+  "score": 0
+ },
+ {
+  "1885": "סדר שלח יום ו' היו מגדולי העיר אצלי לתווך השלום ביניהם והייתי סר וזעף. ובבקר",
+  "freimann": "",
+  "at": "78:2",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וקדחת",
+  "at": "78:2",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "מצטער",
+  "freimann": "",
+  "at": "78:2",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "שבת קודש",
+  "freimann": "בצער. סיון ז ש\"ק",
+  "at": "78:2",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "הלכתי לבהכ\"נ ובדוחק",
+  "freimann": "אנסתי עצמי והלכתי לבה\"כ ובדחק",
+  "at": "78:4",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "עד שעשיתי",
+  "freimann": "עשיתי",
+  "at": "78:4",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "דבר מועט",
+  "at": "78:4",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "וביו\"א ס'",
+  "freimann": "סיון א'",
+  "at": "78:6",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "תמוז ר\"ח. ב' קרח בצער גדול הלכתי לבה\"כ והיו מפצירים ליקח רופא ולא רציתי בטענות ובא סי' משה כהן מבני בניו של ח\"ר אליעזר כהן מליוורנו והראני שלשלת יחוסו בעדות רבני ארם צובא הקדמונים שנמצא בין ננזיהם עד מהר\"ש הכהן מבית דינו של הרשב\"א בברצילונה וזה הרופא נתן לי ג\"ם תרוסה ופסק הקיא. בו ביום בא הנביר סי' ח\"ר אהרן שמואל חי כהן ממנטובה וביקרני תכף והזמין אותי לביתו למנטובה. תמוז",
+  "at": "78:7",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "ראיתי כי",
+  "freimann": "",
+  "at": "78:14",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "ה\"י עדכ\"ש ברוך",
+  "freimann": "והלכתי בקאליסו לטייל על החומות עם הידידים האחים סי' מינירבי ונכדיו יצ\"ו. תמוז ה' הלכתי לבהכ\"נ ובירכתי",
+  "at": "78:14",
+  "kind": "passage",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "לח\"ט שגכ\"ט:",
+  "freimann": "",
+  "at": "78:16",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "53",
+  "score": 0
+ },
+ {
+  "1885": "ה' הלכתי לבהכ\"נ וברכתי הגומל",
+  "freimann": "ראשון בהשכמה אעפ\"י שאפשר שהיינו עוברים הנהר ח\"ו אח\"ך בשטף מים רבים הבאים בתוך דרכנו אזי מה היה לנו.",
+  "at": "39:33",
+  "kind": "passage",
+  "part": 4,
+  "para": "54",
+  "score": 0
+ },
+ {
+  "1885": "שנת התקל\"ח כ\"ב כסליו הגעתי לפאריץ. וזאת",
+  "freimann": "",
+  "at": "120:5",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "ב' קארוסאס",
+  "freimann": "שתי קארוסאם",
+  "at": "120:6",
+  "kind": "passage",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "גשר גדול",
+  "freimann": "נשר א' רחב",
+  "at": "120:8",
+  "kind": "passage",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ואמרו שאין רגע בכ\"ד שעות של יום ולילה שלא נמצא בגשר הנז' סוס לבן וגלח וזונה. והעיר יפה ונמצא בה הכל רק שהכל הוא ביוקר אבל הזנות בזול ופרסום אמרו שיש שלשים אלף זונות מופקרות כתובות בפנקם חוץ מרבבות שאינם מופקרות לכל עובר.",
+  "at": "120:10",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "והיהודים",
+  "freimann": "ופאבריקאם מכל דבר והיאודים",
+  "at": "120:13",
+  "kind": "passage",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ויש",
+  "at": "120:14",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "פורטוגיזיס:",
+  "freimann": "",
+  "at": "120:14",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "55",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ו כסליו",
+  "freimann": "",
+  "at": "120:24",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "אלי",
+  "freimann": "",
+  "at": "120:24",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "לה סינסייא והי'",
+  "freimann": "לא סיסיניאם והיה",
+  "at": "120:25",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "ובקבלת",
+  "freimann": "בחכמות ובקבלה",
+  "at": "120:25",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "ויום",
+  "freimann": "כסלו יום",
+  "at": "120:27",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "בלשון צרפת",
+  "freimann": "בצרפת",
+  "at": "120:28",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "והגוי הנז'",
+  "freimann": "והנוי",
+  "at": "120:29",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "שם עם",
+  "freimann": "ז",
+  "at": "120:30",
+  "kind": "passage",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "ה' פעלו:",
+  "freimann": "",
+  "at": "120:30",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "56",
+  "score": 0
+ },
+ {
+  "1885": "יום כ\"ח כסליו",
+  "freimann": "",
+  "at": "121:6",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "57",
+  "score": 0
+ },
+ {
+  "1885": "אליהו פירפיגייאן",
+  "freimann": "אליאו פירפינייאן",
+  "at": "121:6",
+  "kind": "passage",
+  "part": 4,
+  "para": "57",
+  "score": 0
+ },
+ {
+  "1885": "וביום כ\"ט",
+  "freimann": "",
+  "at": "121:10",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "מס' ויגש",
+  "freimann": "",
+  "at": "121:10",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "אומר",
+  "at": "121:12",
+  "kind": "only in Freimann",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "אומר",
+  "freimann": "",
+  "at": "121:12",
+  "kind": "only in 1885",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "אביניון",
+  "freimann": "אבניון וקק\"ק וכו'",
+  "at": "121:15",
+  "kind": "passage",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "פיזינאס, כרבונא, בורדיאוס,",
+  "freimann": "פיזינאם. נדבונא. בורדיאום.",
+  "at": "121:18",
+  "kind": "passage",
+  "part": 4,
+  "para": "58",
+  "score": 0
+ },
+ {
+  "1885": "טבת התקל\"ח",
+  "freimann": "ד' וינש.",
+  "at": "121:33",
+  "kind": "passage",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "ספ' בלשון צרפת",
+  "freimann": "ספר בצרפת קצור",
+  "at": "121:34",
+  "kind": "passage",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "מרע\"ה",
+  "freimann": "משה רבינו",
+  "at": "121:34",
+  "kind": "passage",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "ואמרתי לו",
+  "freimann": "וא\"ל",
+  "at": "121:35",
+  "kind": "passage",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "די אספאניא והי'",
+  "freimann": "היספאניא והיה",
+  "at": "121:37",
+  "kind": "passage",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ודברתי לה",
+  "at": "122:3",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "59",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "והיא",
+  "at": "122:27",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "60",
+  "score": 0
+ },
+ {
+  "1885": "ליל",
+  "freimann": "",
+  "at": "123:14",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "מס' ויחי ד' טבת",
+  "freimann": "הלילה",
+  "at": "123:14",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "שם",
+  "freimann": "",
+  "at": "123:17",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "והלכתי לוירסאלייאס או",
+  "freimann": "והלכנו לוירסאלייאם",
+  "at": "123:18",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "ויש וירסאליאר",
+  "freimann": "ניש וירסאליאם",
+  "at": "123:18",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "הי' סי'",
+  "freimann": "היה מי'",
+  "at": "123:19",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "הגוי ואנחנו",
+  "freimann": "הנוי ואנו",
+  "at": "123:20",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "לי קאגא\"ס לשום",
+  "freimann": "קאנ'אם לשים",
+  "at": "123:36",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "והקאגא\"ס של זכוכית",
+  "freimann": "והקאנ'אם מזכוכית",
+  "at": "123:36",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "כבגד, ואמרה לי",
+  "freimann": "כבנד וא\"ל",
+  "at": "123:36",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "ואמרתי לה בצים",
+  "freimann": "וא\"ל ביצים",
+  "at": "123:37",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "שם",
+  "freimann": "",
+  "at": "124:2",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "הגדיל שמי,",
+  "freimann": "הנדיל שמו",
+  "at": "124:7",
+  "kind": "passage",
+  "part": 5,
+  "para": "61",
+  "score": 0
+ },
+ {
+  "1885": "בליל",
+  "freimann": "",
+  "at": "124:9",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בלילה",
+  "at": "124:9",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "השם מלונדרא,",
+  "freimann": "שם מלונדריז",
+  "at": "124:12",
+  "kind": "passage",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "לה על פי",
+  "freimann": "ע\"פ",
+  "at": "124:13",
+  "kind": "passage",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "גויים",
+  "at": "124:15",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "קבלת מעשי'",
+  "freimann": "קבלה מעשית",
+  "at": "124:16",
+  "kind": "passage",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "רבינו ישעי' ז\"ל",
+  "freimann": "ר' ישעיא",
+  "at": "124:18",
+  "kind": "passage",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לא",
+  "at": "124:21",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "62",
+  "score": 0
+ },
+ {
+  "1885": "יום א' מס' וארא נסענו לשלום",
+  "freimann": "",
+  "at": "125:5",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "63",
+  "score": 0
+ },
+ {
+  "1885": "וליוונו עד חוץ לפאריץ בקארוסה עם קצת אהובים ה\"י.",
+  "freimann": "והיא שתצוה עלי לאיזה עיר או במכס הוא ענה לא יש לי למי לכתוב ואמר לגוי שבא עמי תאמר במכס שאל יתעללו בו. ויצאתי משם בפחי נפש. ובפאריץ א\"ל הנוי מוסו פאברי שידע שהנם שהבהולים יהפשום בפאריץ ויחתום בעיר פירוני מנהגם לשבור החותם ולחפש חיפוש מחיפוש ולכך לא חתמתי בבהולים בפאריץ. וחזרתי לאושפיזא עייף ויגע ולא יכולתי לסעוד",
+  "at": "125:5",
+  "kind": "passage",
+  "part": 5,
+  "para": "63",
+  "score": 0
+ },
+ {
+  "1885": "הפאסאפורטו",
+  "freimann": "פאסא פורטו",
+  "at": "125:11",
+  "kind": "passage",
+  "part": 5,
+  "para": "63",
+  "score": 0
+ },
+ {
+  "1885": "ובצאתנו מהעי'",
+  "freimann": "וכצאתנו מן העיר",
+  "at": "125:13",
+  "kind": "passage",
+  "part": 5,
+  "para": "63",
+  "score": 0
+ },
+ {
+  "1885": "יום ה' בשבת באנו לעיר ואלאסינא והי'",
+  "freimann": "",
+  "at": "125:25",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הרבה מהם וביחוד מהמלך. ונמצא שם מי שמדבר בלשון ספרד ודיבר להם ולקחו המאסא פורטו מהמלך וקראוהו ופטרנו לש' ולקחו עוד כ\"ד סולדוס והלכנו לאוש\"ג ועשו לנו כבוד גדול. והי\"ל",
+  "at": "125:25",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ושלח לי קומפלימינטו שהוא מזומן לתת את שאלתי,",
+  "at": "125:29",
+  "kind": "only in Freimann",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "ברוסאלאס ותיכף",
+  "freimann": "ברוסילאם ותכף",
+  "at": "125:30",
+  "kind": "passage",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "פאסאפורטו מקומאנדאנטי. והראיתים",
+  "freimann": "פאסא פו' מהקומאנדאנטי והראתים",
+  "at": "125:32",
+  "kind": "passage",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "ואחר זה",
+  "freimann": "ואח\"ז",
+  "at": "125:33",
+  "kind": "passage",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "פטרונו לשלום:",
+  "freimann": "",
+  "at": "125:33",
+  "kind": "only in 1885",
+  "part": 5,
+  "para": "64",
+  "score": 0
+ },
+ {
+  "1885": "צר",
+  "freimann": "",
+  "at": "127:24",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "66",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בכבוד",
+  "at": "127:26",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "66",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בשמחת הרגל בעזרתו",
+  "at": "127:26",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "66",
+  "score": 0
+ },
+ {
+  "1885": "יום ב' מס' בא הבקר",
+  "freimann": "",
+  "at": "128:27",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "68",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ולקחנו קארוסה ובאנו לבית אשכנזי ר' יעקב בשוק בריט היסטראם שהשכיר לנו שם סי' דוד הכהן אזיוידו יצ\"ו ע\"פ כתבי שני חדרים יפים. ותכף בא סי' דוד הנז' וסי' מנחם אשכנזי מקושט' שהיה עמי בויניציא וסי' יחיאל שלם בן הרב יצ\"ו ואח\"ו התפללתי",
+  "at": "128:28",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "68",
+  "score": 0
+ },
+ {
+  "1885": "ח\"ר אברהם",
+  "freimann": "החכם השלם חר\"א",
+  "at": "128:32",
+  "kind": "passage",
+  "part": 6,
+  "para": "68",
+  "score": 0
+ },
+ {
+  "1885": "ככולם. גם",
+  "freimann": "ככלם. נם",
+  "at": "129:5",
+  "kind": "passage",
+  "part": 6,
+  "para": "69",
+  "score": 0
+ },
+ {
+  "1885": "לשלום:",
+  "freimann": "",
+  "at": "129:5",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "69",
+  "score": 0
+ },
+ {
+  "1885": "אור ד' הלכתי לבקר להגאון",
+  "freimann": "",
+  "at": "129:7",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "שאול",
+  "freimann": "צבי אבר' ברלין והם בני בת הג' הנ' מהר\"ץ",
+  "at": "129:7",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "יוחסין. והסבי'",
+  "freimann": "היוחסין. והסביר",
+  "at": "129:9",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "גדול",
+  "freimann": "נדול ואח\"ז הלכתי לבית ר' דוד כהן אזיוידו הנז' והיה שם בנו ר' דניאל ואשכנזי א' חכם תלמיד הרב יהונתן ותכף הק' לי קושיא א' ותירצתי לו והודה ואני פלפלתי בענין חקה ותורה.",
+  "at": "129:11",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ברכות מבן סי' לוב'ו סופר הקק\"י ושלח סאליאה ללכת לז'",
+  "at": "129:13",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "אחת יחידית",
+  "freimann": "א' יחידי",
+  "at": "129:16",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "לי",
+  "freimann": "",
+  "at": "129:17",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "תיכף",
+  "freimann": "",
+  "at": "129:18",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "תכף",
+  "at": "129:18",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "לומר לי שהי'",
+  "freimann": "שהיה",
+  "at": "129:22",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "לבא אצלי בליל', ואמרתי לו",
+  "freimann": "לבוא בלילה וא\"ל",
+  "at": "129:22",
+  "kind": "passage",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "שהי' חול':",
+  "freimann": "",
+  "at": "129:23",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "70",
+  "score": 0
+ },
+ {
+  "1885": "מוצאי ש\"ק",
+  "freimann": "מש\"ק",
+  "at": "129:28",
+  "kind": "passage",
+  "part": 6,
+  "para": "72",
+  "score": 0
+ },
+ {
+  "1885": "א'",
+  "freimann": "",
+  "at": "129:29",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "73",
+  "score": 0
+ },
+ {
+  "1885": "אצלי",
+  "freimann": "",
+  "at": "129:29",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "73",
+  "score": 0
+ },
+ {
+  "1885": "ענייני הגוים",
+  "freimann": "עניני הנויים",
+  "at": "129:34",
+  "kind": "passage",
+  "part": 6,
+  "para": "73",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בלילה",
+  "at": "130:24",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "74",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בלילה",
+  "at": "130:25",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "74",
+  "score": 0
+ },
+ {
+  "1885": "ומוהרימ\"ט",
+  "freimann": "ודברי מהרימ\"ט",
+  "at": "130:28",
+  "kind": "passage",
+  "part": 6,
+  "para": "74",
+  "score": 0
+ },
+ {
+  "1885": "י\"ג",
+  "freimann": "",
+  "at": "137:30",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "75",
+  "score": 0
+ },
+ {
+  "1885": "ביום",
+  "freimann": "אדר הו' ליל פורים קראו המנילה בבית הכנסת מלה במילה וכל העם שומעים בלי שום ערבוב. ואני קריתי במגילה יפה טובה ורחבה והדורה שנתן לי במתנה אהובי חביבי הח\"ר יוסף אלואריש וביום בסעודה סעדתי אצלו והוא ואשתו ומר אביו ואמו הפליאו לעשות סעודה נאה נקיה ויפה ומיני מנדים ויין מוסקאטיל והייתי שם בשמחה. וביום",
+  "at": "137:31",
+  "kind": "passage",
+  "part": 6,
+  "para": "75",
+  "score": 0
+ },
+ {
+  "1885": "ופורטוקאליס ולימוניס.",
+  "freimann": "ופורטאנאלים ולימונים.",
+  "at": "137:36",
+  "kind": "passage",
+  "part": 6,
+  "para": "75",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "אזיוידו",
+  "at": "137:37",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "75",
+  "score": 0
+ },
+ {
+  "1885": "יום ש\"ק ט\"ו אדר הלכתי",
+  "freimann": "",
+  "at": "138:9",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "76",
+  "score": 0
+ },
+ {
+  "1885": "בבהכ\"נ",
+  "freimann": "בבית הכנסת",
+  "at": "138:11",
+  "kind": "passage",
+  "part": 6,
+  "para": "76",
+  "score": 0
+ },
+ {
+  "1885": "ליב הי\"ו",
+  "freimann": "לב נר\"ו",
+  "at": "138:12",
+  "kind": "passage",
+  "part": 6,
+  "para": "76",
+  "score": 0
+ },
+ {
+  "1885": "ברכתי בהמ\"ז ועכבני",
+  "freimann": "בירכתי ברהמ\"ז. אדר א' ויקהל עכבני",
+  "at": "138:13",
+  "kind": "passage",
+  "part": 6,
+  "para": "76",
+  "score": 0
+ },
+ {
+  "1885": "ערוך,",
+  "freimann": "",
+  "at": "138:15",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "76",
+  "score": 0
+ },
+ {
+  "1885": "באופן שהי' שלחן מלכים והתחילו לבא למדנים וחשובים והי' הרב מדבר ד\"ת. וגם אני הצעיר דברתי",
+  "freimann": "",
+  "at": "138:33",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "77",
+  "score": 0
+ },
+ {
+  "1885": "חנן אלהים את עבדו. ובאו מיני זמר ועמד בתוך",
+  "freimann": "הכין לו תנא לו הכין האמת שכך היה. אבל בשעה שחשב המן",
+  "at": "138:34",
+  "kind": "passage",
+  "part": 6,
+  "para": "77",
+  "score": 0
+ },
+ {
+  "1885": "אחד הריקים ועשה דמות דרוש ועשה דברים בלה\"ק בחרוז מלוכלך,",
+  "freimann": "מה סימנים יש דלו הכין ואמר דבשמעתא דהכנה ריש ביצה פירש\"י דסעודת שבת דחשיבה בעיא הכנה אך סעודת חול דלא חשיבה לא בעיא הכנה והנה המן היה מרדכי בזוי בעיניו כמש\"ה ויבז מעיניו לשלוח יד במרדכי. וא\"כ אם הוא בזוי פשוט דלא בעי הכנה דאפי' סעודת חול דאינה בזויה כל שאינה חשובה לא בעיא הכנה ומת\"ל אשר הכין לו אלא ודאי לו הכין דהוא היה חשוב מאד משנה למלך ובעי הכנה וא\"כ לו הכין.",
+  "at": "138:34",
+  "kind": "passage",
+  "part": 6,
+  "para": "77",
+  "score": 0
+ },
+ {
+  "1885": "מרקדין ומתהוללין",
+  "freimann": "מרקדים ומתהוללים",
+  "at": "139:9",
+  "kind": "passage",
+  "part": 6,
+  "para": "77",
+  "score": 0
+ },
+ {
+  "1885": "חגרים ותורקים",
+  "freimann": "הגרין ותורקום",
+  "at": "139:9",
+  "kind": "passage",
+  "part": 6,
+  "para": "77",
+  "score": 0
+ },
+ {
+  "1885": "ח\"י אדר",
+  "freimann": "",
+  "at": "139:13",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "78",
+  "score": 0
+ },
+ {
+  "1885": "המזג:",
+  "freimann": "",
+  "at": "139:14",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "78",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "139:15",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "שהפסידו הגבירים",
+  "freimann": "שהמסידו הנבירים",
+  "at": "139:16",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "אהרן קאפאדוס",
+  "freimann": "אחרן קאפאדוסי שהוא ראש האקסיוניסטאם",
+  "at": "139:17",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "מפקפקין",
+  "freimann": "מהנדזין ומפקפקין",
+  "at": "139:19",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וחורקים",
+  "at": "139:19",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "בן דאנא",
+  "freimann": "ז' דנא",
+  "at": "139:20",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "על ידי",
+  "freimann": "מ'",
+  "at": "139:21",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "כשהי' בסאלוניקי.",
+  "freimann": "כשהיה בשלוניקי",
+  "at": "139:22",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "להדפיס ס'",
+  "freimann": "להדפים",
+  "at": "139:23",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "הי' להם",
+  "freimann": "הי\"ל",
+  "at": "139:24",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ומאחר",
+  "at": "139:26",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "שבשמעי את",
+  "freimann": "שבשומעי",
+  "at": "139:27",
+  "kind": "passage",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "טעמים:",
+  "freimann": "",
+  "at": "139:29",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "79",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שבת ואני לא רציתי לגלות לשום אדם ועשיתי כל הג' סעודות בביתי ת\"ל. אדר",
+  "at": "139:30",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "80",
+  "score": 0
+ },
+ {
+  "1885": "מס'",
+  "freimann": "",
+  "at": "139:32",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "80",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שעבר",
+  "at": "139:33",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "80",
+  "score": 0
+ },
+ {
+  "1885": "שיש באמשטרדם",
+  "freimann": "שוש באמשטי",
+  "at": "139:34",
+  "kind": "passage",
+  "part": 6,
+  "para": "80",
+  "score": 0
+ },
+ {
+  "1885": "החירות",
+  "freimann": "",
+  "at": "139:35",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "80",
+  "score": 0
+ },
+ {
+  "1885": "ביום כ\"ז",
+  "freimann": "",
+  "at": "140:14",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "81",
+  "score": 0
+ },
+ {
+  "1885": "פירנאנדו. ונתנו",
+  "freimann": "בירנאנדי-. ועשו",
+  "at": "140:15",
+  "kind": "passage",
+  "part": 6,
+  "para": "81",
+  "score": 0
+ },
+ {
+  "1885": "כבוד גדול",
+  "freimann": "ככוד נדול",
+  "at": "140:15",
+  "kind": "passage",
+  "part": 6,
+  "para": "81",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ט",
+  "freimann": "",
+  "at": "140:14",
+  "kind": "only in 1885",
+  "part": 6,
+  "para": "82",
+  "score": 0
+ },
+ {
+  "1885": "שבת קדש",
+  "freimann": "ה' הלכתי עם סי' ז' דנא לבקר לנוים. בריטאנו. פיבילזמאן קארלו בירנאנדי-. ועשו לי ככוד נדול וביותר פיבילזמאן ונתן לי ב' ליטרי ניקולאטי להיותו עשוי בביתו. אדר ז'",
+  "at": "140:14",
+  "kind": "passage",
+  "part": 6,
+  "para": "82",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ש\"ק",
+  "at": "140:17",
+  "kind": "only in Freimann",
+  "part": 6,
+  "para": "82",
+  "score": 0
+ },
+ {
+  "1885": "ובליל שבת קדש",
+  "freimann": "ובלילה",
+  "at": "140:17",
+  "kind": "passage",
+  "part": 6,
+  "para": "82",
+  "score": 0
+ },
+ {
+  "1885": "ניסן",
+  "freimann": "",
+  "at": "141:1",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "83",
+  "score": 0
+ },
+ {
+  "1885": "לקומידייאס ותענוגים",
+  "freimann": "לקומידיאם ותענונכם",
+  "at": "141:5",
+  "kind": "passage",
+  "part": 7,
+  "para": "83",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "עיסתכם.",
+  "at": "141:6",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "83",
+  "score": 0
+ },
+ {
+  "1885": "ורובם",
+  "freimann": "וגם רובם",
+  "at": "141:6",
+  "kind": "passage",
+  "part": 7,
+  "para": "83",
+  "score": 0
+ },
+ {
+  "1885": "קבלוני:",
+  "freimann": "",
+  "at": "141:6",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "83",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "נ'",
+  "at": "141:8",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "84",
+  "score": 0
+ },
+ {
+  "1885": "להגאון מוהר\"ר שאול הי\"ו",
+  "freimann": "להנ' מהר\"ש נר\"ו",
+  "at": "141:8",
+  "kind": "passage",
+  "part": 7,
+  "para": "84",
+  "score": 0
+ },
+ {
+  "1885": "יום שבת קדש ס' ויקרא דרש הרב שלם בבהכ\"נ ספרדים ובסוף",
+  "freimann": "",
+  "at": "143:9",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "85",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "רובו ככלו. ועתה",
+  "at": "143:10",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "85",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הדבר",
+  "at": "143:10",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "85",
+  "score": 0
+ },
+ {
+  "1885": "שבת הגדול הייתי",
+  "freimann": "",
+  "at": "143:14",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "86",
+  "score": 0
+ },
+ {
+  "1885": "ברמז:",
+  "freimann": "",
+  "at": "143:15",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "86",
+  "score": 0
+ },
+ {
+  "1885": "יו\"ב של",
+  "freimann": "",
+  "at": "143:14",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "88",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ואנכי תרגלתי באיטליא רבים לוחמים אצל מי אסב וכאן אין קול ואין עונה אפי' ברמו. ניסן ליל פסח עשינו הסדר יחידים ובאמת שלא הייתי כל כך בטוב אבל לא דברתי הלילה והייתי בענין הסדר בינוני. וביום באו לבקר איזה רשומים ונער יכתבם. נימן",
+  "at": "143:14",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "88",
+  "score": 0
+ },
+ {
+  "1885": "וגם הרב",
+  "freimann": "ונם ה'",
+  "at": "143:20",
+  "kind": "passage",
+  "part": 7,
+  "para": "88",
+  "score": 0
+ },
+ {
+  "1885": "ענייני רק",
+  "freimann": "עניני קר",
+  "at": "143:25",
+  "kind": "passage",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "עסקו וגם",
+  "freimann": "עסקיו ונם",
+  "at": "143:26",
+  "kind": "passage",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "פלוריני\"ם באקאסיונים",
+  "freimann": "פלו' באקסיונים",
+  "at": "143:26",
+  "kind": "passage",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "הלילה",
+  "freimann": "הליל ש\"ק",
+  "at": "143:31",
+  "kind": "passage",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "עדכ\"ש אכי\"ר. ועוד הייתי סר וזעף",
+  "at": "143:34",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "דבר כבוד שמו אכי\"ר:",
+  "freimann": "",
+  "at": "143:35",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "89",
+  "score": 0
+ },
+ {
+  "1885": "גבאי",
+  "freimann": "",
+  "at": "143:35",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "תהלים קי\"ב מ'. אויח ס' תפט ד\"ה שמעתי מי שהביא ראי' וכר מהא דפריך בערכין דף יויד והרי יציאת מצרים דנס שבחו\"ל הוא וכו'. בכ\"י על.",
+  "at": "143:37",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "חגרי ופסחי",
+  "at": "144:2",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "שטיות",
+  "freimann": "בעשותו שמיות",
+  "at": "144:3",
+  "kind": "passage",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וגם הוא נצב בבא אדם חשוב לעשות לו סירמוניא כנשי ארצנו ויננא אין בונורה וכדאי בזיון.",
+  "at": "144:4",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "סי' אזוידו",
+  "freimann": "מי' אזיוידו",
+  "at": "144:6",
+  "kind": "passage",
+  "part": 7,
+  "para": "90",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "144:11",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "סד'",
+  "freimann": "",
+  "at": "144:11",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "הגאון מוהר\"ש נר\"ו",
+  "freimann": "הג' מהר\"ש",
+  "at": "144:12",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "וסיפר",
+  "freimann": "ניסן ד' סיפר",
+  "at": "144:14",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "כל",
+  "freimann": "",
+  "at": "144:16",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "פירוש דיבו' תוספות ואמ'",
+  "freimann": "פי' דיבור תוס' ואמר",
+  "at": "144:16",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "לו",
+  "freimann": "",
+  "at": "144:17",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "ואמ' לו פי'",
+  "freimann": "וא\"ל פירוש",
+  "at": "144:18",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "התוספות וצוהו ליזה'",
+  "freimann": "התום' וציוהו ליזחר",
+  "at": "144:18",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "להרב העשיל",
+  "freimann": "לה' העשל",
+  "at": "144:19",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "גדול",
+  "at": "144:20",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "התוספות.",
+  "freimann": "דברי התוס'",
+  "at": "144:20",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "הרב העשיל",
+  "freimann": "ה' העשל",
+  "at": "144:20",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "שאמרו לו",
+  "freimann": "שא\"ל",
+  "at": "144:20",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "הרב העשיל",
+  "freimann": "ה' העשל",
+  "at": "144:21",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "הבחו' וא\"ל אפש'",
+  "freimann": "הבחור אפ'",
+  "at": "144:24",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "הרב העשיל",
+  "freimann": "ה' העשל",
+  "at": "144:26",
+  "kind": "passage",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לכתוב",
+  "at": "144:28",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "91",
+  "score": 0
+ },
+ {
+  "1885": "ובערב",
+  "freimann": "",
+  "at": "144:31",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "92",
+  "score": 0
+ },
+ {
+  "1885": "ממנו",
+  "freimann": "",
+  "at": "144:31",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "92",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ו",
+  "freimann": "",
+  "at": "145:3",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "מיסב ג'",
+  "freimann": "מסב נ'",
+  "at": "145:3",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "הנהגתו בעיר בילוגראדו. וביום ז\"ך",
+  "freimann": "הנהנתו בבילוגראדו. ואחר מנחה הלכתי אצל הקצין ר' יעקב סג\"ל והוא למדן",
+  "at": "145:3",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "אור הששי",
+  "at": "145:5",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "גוי וידאנאנדי בקאריסא",
+  "freimann": "נוי וירנאנדי בקארוסה",
+  "at": "145:5",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "ריקומינדאסיון ללונדריס",
+  "freimann": "ריקומי' ללונדרים",
+  "at": "145:7",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "בטיב ירושלם",
+  "freimann": "בטוב ירושי ואם יש הכר ואות ומופת שהיה ירושלים",
+  "at": "145:9",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "ע\"כ טענותיהם",
+  "freimann": "על כל מענותיהם",
+  "at": "145:10",
+  "kind": "passage",
+  "part": 7,
+  "para": "93",
+  "score": 0
+ },
+ {
+  "1885": "ליל ר\"ח אייר הייתי אצל הגאון מוהר\"ש נר\"ו ודברנו בענין ס' קבלה ומגידים וסיפורי מוהרח\"ו זצ\"ל מס' חזיונות כ\"י. יום",
+  "freimann": "",
+  "at": "150:7",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "94",
+  "score": 0
+ },
+ {
+  "1885": "ביום העשירי לחדש",
+  "freimann": "",
+  "at": "150:11",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "95",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ישראל",
+  "at": "150:11",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "95",
+  "score": 0
+ },
+ {
+  "1885": "(ונלע\"ד דאתנח סימנא נחית כצאן עמך ביד משה ואהרן)",
+  "freimann": "",
+  "at": "150:12",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "95",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד",
+  "freimann": "",
+  "at": "150:22",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "א' פ' אמור בערב הלכנו הסי' הנז' ואני בקארוסה לוועד אשכנזים ונכנסנו לועד והיו טוענים טענות ונשאר הדבר ליום ד'. ובחוץ כשיצאנו היה בשוק כמאתים יאודים לראות אותנו. אייר ב'",
+  "at": "150:22",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "וביום ט\"ו",
+  "freimann": "",
+  "at": "150:26",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "הלכתי",
+  "freimann": "ג' הייתי",
+  "at": "150:27",
+  "kind": "passage",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "יום ט\"ז",
+  "freimann": "אחר מנחה.",
+  "at": "150:27",
+  "kind": "passage",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "שכ\"ל",
+  "freimann": "שם כבודו",
+  "at": "150:32",
+  "kind": "passage",
+  "part": 7,
+  "para": "96",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ט",
+  "freimann": "",
+  "at": "151:30",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "97",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ב' בהר. הלכתי עם הפאדרינוס בקארוסה לפרנסי אשכנזים ולא מצאנו כי אם שנים לבד והשאר אמרו שאינם בבית. אייר ג' הלכתי עם הב\"ח קולונימום אצל הפרנסים והיחידים וגם ביום ד' וה' וקצתם התנדבו מעט. אייר ה'",
+  "at": "151:30",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "97",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שם",
+  "at": "151:34",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "97",
+  "score": 0
+ },
+ {
+  "1885": "משה",
+  "freimann": "",
+  "at": "151:34",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "97",
+  "score": 0
+ },
+ {
+  "1885": "וביום ש\"ק ס' בהר",
+  "freimann": "",
+  "at": "153:1",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "98",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וכמה אנשי צורה",
+  "at": "153:1",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "98",
+  "score": 0
+ },
+ {
+  "1885": "לשלום:",
+  "freimann": "",
+  "at": "153:2",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "98",
+  "score": 0
+ },
+ {
+  "1885": "קאפאדוס הי\"ו",
+  "freimann": "קאפאדוסי",
+  "at": "153:3",
+  "kind": "passage",
+  "part": 7,
+  "para": "99",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לספינה ובצאתי בפתח החצר היו כמאתים בני אדם ללויה. והלכתי",
+  "at": "153:6",
+  "kind": "only in Freimann",
+  "part": 7,
+  "para": "100",
+  "score": 0
+ },
+ {
+  "1885": "וליוונו מאמשטרדם",
+  "freimann": "אייר ג' נסענו בבארקו לליידן והיינו בלילה וביום. בבקר שכרנו מליידן לכפר גילישדם ושם באנו בבארקה אחרת להאייא ומצאנו קארוסה מסי' פינטו לקבלנו ובאנו לאושפיזת דוד אינריקים. וליונו מאמשט'",
+  "at": "153:8",
+  "kind": "passage",
+  "part": 7,
+  "para": "100",
+  "score": 0
+ },
+ {
+  "1885": "האיוא הבחור קלונימוס:",
+  "freimann": "",
+  "at": "153:10",
+  "kind": "only in 1885",
+  "part": 7,
+  "para": "100",
+  "score": 0
+ },
+ {
+  "1885": "סיון בעיר איוא",
+  "freimann": "ד' במדבר",
+  "at": "153:12",
+  "kind": "passage",
+  "part": 8,
+  "para": "101",
+  "score": 0
+ },
+ {
+  "1885": "הגאון מוהר\"ר",
+  "freimann": "הנ' מהר\"ר",
+  "at": "153:14",
+  "kind": "passage",
+  "part": 8,
+  "para": "101",
+  "score": 0
+ },
+ {
+  "1885": "הגאון מוהר\"ש השיגה",
+  "freimann": "הג' מהר\"ש השינה",
+  "at": "153:16",
+  "kind": "passage",
+  "part": 8,
+  "para": "101",
+  "score": 0
+ },
+ {
+  "1885": "היא",
+  "freimann": "",
+  "at": "153:16",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "101",
+  "score": 0
+ },
+ {
+  "1885": "פינטו",
+  "freimann": "פינא פריזידינטי",
+  "at": "153:17",
+  "kind": "passage",
+  "part": 8,
+  "para": "101",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד",
+  "freimann": "",
+  "at": "156:3",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "103",
+  "score": 0
+ },
+ {
+  "1885": "בשלום:",
+  "freimann": "",
+  "at": "156:6",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "103",
+  "score": 0
+ },
+ {
+  "1885": "ביום ט\"ו סיון הלכתי לגאביניטו",
+  "freimann": "",
+  "at": "156:16",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "פרינציפי.",
+  "freimann": "החזן ר' שלמה ושם סי' אהרן די משה די פינטי הנבאי והלכנו לנאביניטו של הפרינציפי",
+  "at": "156:16",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "ודמות",
+  "freimann": "",
+  "at": "156:20",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "דמות",
+  "at": "156:20",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "השינא",
+  "at": "156:20",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "ליטרין בלי",
+  "freimann": "לימרין כלי",
+  "at": "156:26",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "סידורי עצים",
+  "freimann": "סדרי ביצים",
+  "at": "156:28",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "עניינים",
+  "freimann": "מיני ענינים",
+  "at": "156:36",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "ובאמת",
+  "freimann": "ועין בסמוך נמר הענין. ור\"ד מילדולא בא להשיא בתו פה האייא ובא לבקרני ופיו מילא לדבר על ה' שלם. וסיפר כי כאשר היה הפר\"ח באמשט' היה הרב יצחק אבוהב זקן מופלא וביקשו הקהל ממנו להיות רב והרב הזקן יהיה בכבודו וכשיפטר ישאר הכל לו. והוא אמר שרצונו שלא יתנו לו שום מתנה ולכן צריך שיתנו מהק\"ק בשופע. וגם שאינו רוצה להיות תחת אנשי המעמד בדבר הנוגע לדין ואמרו שמקבלים שבדבר הנונע לדין תורה המעמד לא יוכלו לבא נגדו ולענין הפרס יוסיפו לו אך שיהיה כפל הענין ותו לא והוא אמר שאין פחות מאלף טוקטוני והיו אנשי המעמד נושאים ונותנים וסוף דבר הסכימו לתת לו האלף טוקאטוני הכל כמו ששאל ויגידו לו בשמחה והוא השיב שעדין",
+  "at": "157:2",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "פלא והפלא. והכל מתוקן בסד' יפה ונאה ונחמד דבר המבהיל ומעט מהנשאר בזכרוני כתבתי. ועל כל דבר קטון",
+  "freimann": "יחשוב. וביום א' הלך למעמד וא\"ל שחשב שלא אפשר ליה והתחילו לחלוק עמו. והשיב א\"כ מחר אשלח לכל היחידים להודיעם שקבלוני ויום ג' אלך לבקר ושבת אדרוש ויום א' אלך לו' להם שכבר התחילה מלכותי ואני אומר ליחידי הק\"ק שאינם נזהרים בכמה דברים וישובו מדרכם הרעה ובתחילה אני",
+  "at": "157:11",
+  "kind": "passage",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "גדול אפילו שרצים קטנים ותולעים בכל אחד יש נייר קטן מאד כתוב הנומירו. באופן שלגבי זה החדר של פאדובה הנז\"ל הוא כקיף בפני אדם ומה דמות יערוך לזה:",
+  "freimann": "",
+  "at": "157:15",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "105",
+  "score": 0
+ },
+ {
+  "1885": "לס' בהעלותך הלכתי לבית הרב והוא",
+  "freimann": "",
+  "at": "158:3",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "106",
+  "score": 0
+ },
+ {
+  "1885": "גדולה והיה לי",
+  "freimann": "נדולה והי\"ל",
+  "at": "158:4",
+  "kind": "passage",
+  "part": 8,
+  "para": "106",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "(כתובה)",
+  "at": "158:7",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "106",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "וגם לא היה עצה בענין כאשר יתבאר ממש\"ל.",
+  "at": "158:9",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "106",
+  "score": 0
+ },
+ {
+  "1885": "מלונדריס שלא",
+  "freimann": "שלונדרים לא",
+  "at": "158:11",
+  "kind": "passage",
+  "part": 8,
+  "para": "106",
+  "score": 0
+ },
+ {
+  "1885": "יום א\"ך",
+  "freimann": "",
+  "at": "159:3",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "107",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ב'. ביקרתי לר' טוביה ור' אברהם ור' אליעזר קאן והרב ובא שונים לביתי ר' שמעון קאן בן ר' ליב בן ר' משה קאן ועשה נדבה בסתר לחברון ונתן מתנה בשביל ברכי יוסף בעין יפה ישלם ה' פעלו סיון ג'. באו בלילה החזן ובנו ור' יחזקאל לוי גולשמיט לבקר וביום",
+  "at": "159:3",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "107",
+  "score": 0
+ },
+ {
+  "1885": "יום כ\"ו סיון עשו לי טיול",
+  "freimann": "",
+  "at": "160:10",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "108",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ואהבה ה' ינמור לטובה כי\"ר. ובעגלה אני והבחורים חיינו כמעט כל הדרך בד\"ת ואני הייתי בשמחה ומשיב על דבריהם במהירות גדול והיינו יותר מששה שעות עד שבאנו לבית, ובאו שם כלם וגם שם היינו בשמחה והתפללנו מעריב בזמנה והכל שלום.",
+  "at": "160:11",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "108",
+  "score": 0
+ },
+ {
+  "1885": "הפליאו לדבר",
+  "freimann": "הפלינו לכבד",
+  "at": "160:15",
+  "kind": "passage",
+  "part": 8,
+  "para": "108",
+  "score": 0
+ },
+ {
+  "1885": "הרויח בלונט",
+  "freimann": "הרויה בלו\"ט",
+  "at": "160:16",
+  "kind": "passage",
+  "part": 8,
+  "para": "108",
+  "score": 0
+ },
+ {
+  "1885": "ה' חסדך לעולם מיא\"ת:",
+  "freimann": "",
+  "at": "160:21",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "108",
+  "score": 0
+ },
+ {
+  "1885": "יום ו' תמוז ב' שעות קודם חצות נסענו בדיליזינ'סא והיינו הולכים כל",
+  "freimann": "",
+  "at": "162:26",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "וכל היום עד ז' שעות",
+  "freimann": "והלכנו לאושפיזא לש' תמזו ה' שכה אברהם החי\"ראם ובבקר",
+  "at": "162:26",
+  "kind": "passage",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "חצות שהגענו לשלום בפאריץ.",
+  "freimann": "תפלה שלחתיו ומצאו בתוך העגלה ב\"ה.",
+  "at": "162:27",
+  "kind": "passage",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "ואמרתי לו",
+  "freimann": "וא\"ל",
+  "at": "162:31",
+  "kind": "passage",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "א\"י. ובבואי פעם ראשונה א\"ל",
+  "freimann": "ואח\"ז הלכתי לסי' פירירה. תמוז הר' בטורח הדרך הייתי מעוך וכתות ותכף ביום ד' מצאתי כתב מהמוצלה החביב",
+  "at": "162:33",
+  "kind": "passage",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "רפאל יצ\"ו ואהיה שעשועים נם אור הו' ס\"ל כתב אחר והראשון היה בתוקף אהבה וכבוד. ומרוב תלאת הדרך נשבר הבהול הגדול נם שעה ריפיטיסיון נשבר החבל. ובתיבה הקטנה שלי היו כמה אפים ונתקו ונטחנו ונתלכלכו כמה כתבים וכמה חפצים. וגם הקסת קטנה לבנה נשברה ונתפחמה ונתקלקלה. והוצרכתי לקנות בהול. והחפצים הנז' נתתים לאומן והייתי סר וזעף. ואברהם בשטותו שלא רצה לישן בלילה והתרים ננדי. גם היום בענין המכבסת הטיח דברים וכמו צער בנפשי לסבול שטותו ותוקף העזות שלו תמוז ש\"ק היינו אצל יר\"א סי' דוד נאקיט ובאו ס'",
+  "at": "162:35",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "שאתפלל על המלכה שתתעבר וזה ד' חדשים שנתעברה וא\"ל מוסייו פ'אברי ראה שתפלתך עשתה פירות. והשבתי לא בצדקתי אלא בזכות אבותי ז\"ל:",
+  "freimann": "",
+  "at": "163:6",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "109",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד",
+  "freimann": "",
+  "at": "163:22",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "110",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ג' רחמתי על גבאי ודברתי לו וקרבתיו. וכמעט אין יום שאינו מכעיס אותי. תמוז ה'",
+  "at": "163:22",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "110",
+  "score": 0
+ },
+ {
+  "1885": "אשר בביבליאוטיקה",
+  "freimann": "בביבליאותיקא",
+  "at": "163:25",
+  "kind": "passage",
+  "part": 8,
+  "para": "110",
+  "score": 0
+ },
+ {
+  "1885": "משם",
+  "freimann": "",
+  "at": "163:26",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "110",
+  "score": 0
+ },
+ {
+  "1885": "ואח\"כ באותו יום",
+  "freimann": "",
+  "at": "164:2",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "לי",
+  "freimann": "חייב וכיוצא ולמפרע הוא התל בי שנראה שהוא קנה השק והלך וקרע הקופה והיה עושה כ\"כ שקרים ומצערני בהבליו ועוד שהשק היה קטן מאד והוכרה להביא נם הקופה עוד הי\"ל",
+  "at": "164:2",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "גראדיץ בבורדיאוס",
+  "freimann": "נראדיץ בבורדיאום",
+  "at": "164:5",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "ואמר לי",
+  "freimann": "וא\"ל",
+  "at": "164:6",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "פיגוט\"ו שרצה",
+  "freimann": "פינ'וטו שהוא במשפט פה שרוצה",
+  "at": "164:8",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "בגט. ומשה",
+  "freimann": "בנט. ועשה",
+  "at": "164:8",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "מפני",
+  "freimann": "",
+  "at": "164:10",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "עליו",
+  "freimann": "",
+  "at": "164:12",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "קלמיר",
+  "freimann": "קאלמיר בארון די פיקיניי וידאמי דמיין",
+  "at": "164:14",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "אחת.",
+  "freimann": "א' והולך שם וכורע ויושב במיצה",
+  "at": "164:15",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "פיגוט\"ו קלמי\"ר",
+  "freimann": "פ'יג'ושו ק'אלמיר",
+  "at": "164:16",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "לאמשטרדם לונדרי\"ס בורדיא\"ו",
+  "freimann": "לאמשט' לונדרים בורדיאום",
+  "at": "164:17",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "וגם הייתי בצרה גדולה לראות חוצפתו של אברהם גבאי ואין אפי'",
+  "freimann": "כי\"ר. תמוז יום הששי הי\"ל צער גדול שהייתי רוצה ליסע",
+  "at": "164:18",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "שאינו מצער אותי. ובאמת אם באתי לכתוב ענייני אברהם היה צריך קובץ",
+  "freimann": "בבקר וכבר חננאל דמילייאב הלך כמה פעמים לדיליחינסיא שנוסעת לליאון ועשה מקח על הבנדים וא\"ל שלא יחתוך הדבר עד יום הו' והוא לא נזדרז והלך יום הו' אחר ד' שעות שאחר חצות וא\"ל שלא יש מקום ואני כבר קשרתי וסידרתי הכל להוליך ביום הו' כדי שליל מש\"ק אישן שם וכן כתבתי לחביב סי' רפאל ולאמשט' והי\"ל צער מאד כל עכבה לטובה. תמוז ליל ש\"ק סעדתי אצל האחוב מי' דוד נאקיט בכבוד",
+  "at": "164:20",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "אצל אברהם. ואני חס על איבוד זמן וגם שלא לכתוב כל גנותו וה' יודע",
+  "freimann": "אך הייתי סר וזעף",
+  "at": "164:25",
+  "kind": "passage",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "צר לי אפי' בזה. אבל זאת אעשה לפכוחי צערין ודאגה בלב איש ישיחנה, לכן במקל\"י עברתי בבוא דוא\"ג וה' הטוב יכפר בעד כי\"ר:",
+  "freimann": "",
+  "at": "164:26",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "111",
+  "score": 0
+ },
+ {
+  "1885": "כ\"ו",
+  "freimann": "",
+  "at": "167:3",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "112",
+  "score": 0
+ },
+ {
+  "1885": "בא אלי",
+  "freimann": "נ'",
+  "at": "167:3",
+  "kind": "passage",
+  "part": 8,
+  "para": "112",
+  "score": 0
+ },
+ {
+  "1885": "אליה פירפיגייאן ואחרים עמו והביאו",
+  "freimann": "אליא פירפינייאן וראו' משה ומנשה הנז' הביאו",
+  "at": "167:3",
+  "kind": "passage",
+  "part": 8,
+  "para": "112",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד אב",
+  "freimann": "הו'",
+  "at": "169:27",
+  "kind": "passage",
+  "part": 8,
+  "para": "113",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "נדול",
+  "at": "169:28",
+  "kind": "only in Freimann",
+  "part": 8,
+  "para": "113",
+  "score": 0
+ },
+ {
+  "1885": "רוח",
+  "freimann": "",
+  "at": "169:31",
+  "kind": "only in 1885",
+  "part": 8,
+  "para": "113",
+  "score": 0
+ },
+ {
+  "1885": "יום",
+  "freimann": "",
+  "at": "172:28",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "תפלה השמש מנחם בקי שאשתה ג'יקולאטי בביתו ואחריו הזמינני סי' מרדכי הלוי והיה שם הרב והחבר ר' יצחק ואח\"ז הלכתי אצל סי' וואצטאלה לבקרו. ואחר",
+  "at": "172:28",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "מאדאמה אדי",
+  "freimann": "מאדאמא אדילאאידה",
+  "at": "172:31",
+  "kind": "passage",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "יפות ואמ'",
+  "freimann": "ואמר",
+  "at": "173:1",
+  "kind": "passage",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "שם",
+  "at": "173:3",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "מהגארדי\"ן של",
+  "freimann": "מגארדין",
+  "at": "173:5",
+  "kind": "passage",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "ובלילה",
+  "freimann": "אלול ג' בלילה",
+  "at": "173:7",
+  "kind": "passage",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "פיימונטי ובוך סאסיא",
+  "freimann": "פיומונטי ודוקי סאבויא",
+  "at": "173:11",
+  "kind": "passage",
+  "part": 9,
+  "para": "114",
+  "score": 0
+ },
+ {
+  "1885": "יום יו\"ד",
+  "freimann": "",
+  "at": "174:27",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "ט\"ז",
+  "freimann": "",
+  "at": "174:29",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "שלוש רגזה",
+  "freimann": "שלשה רנזה",
+  "at": "174:29",
+  "kind": "passage",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "ע\"כ נוסח",
+  "freimann": "ע\"ב נסח",
+  "at": "174:31",
+  "kind": "passage",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "ישראל מגן",
+  "freimann": "ישר' מנן",
+  "at": "174:33",
+  "kind": "passage",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "עזרם ומגנם:",
+  "freimann": "",
+  "at": "174:33",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "115",
+  "score": 0
+ },
+ {
+  "1885": "י\"ד",
+  "freimann": "היה מזמין בני אדם כשבוע חופה ואני חתן. ובשעת מנחה הלכתי לבה\"כ ודרשתי בס\"ד כשעה וחצי וייטב בעיניהם.",
+  "at": "175:6",
+  "kind": "passage",
+  "part": 9,
+  "para": "116",
+  "score": 0
+ },
+ {
+  "1885": "מוש\"ק",
+  "freimann": "א' תבא. מש\"ק",
+  "at": "175:9",
+  "kind": "passage",
+  "part": 9,
+  "para": "116",
+  "score": 0
+ },
+ {
+  "1885": "כדי",
+  "freimann": "",
+  "at": "175:10",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "116",
+  "score": 0
+ },
+ {
+  "1885": "לו",
+  "freimann": "",
+  "at": "175:11",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "116",
+  "score": 0
+ },
+ {
+  "1885": "שנת תקל\"ח כ\"ה",
+  "freimann": "",
+  "at": "177:1",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "הגעתי לפיסא מהשליחות",
+  "freimann": "ה' לננו בעיר מאמא בפוסטא והשכמנו ללכת ובאנו בחצות לפיזא וחסדי ה' אזכיר תהלות ה' כעל כל אשר גמלנו ה' שבסתח פיזא כמעט לא ראו הבהול רק שפתחוהו ע\"ג הקרון פתיחה וסנירה בעלמא ויהי לנס.",
+  "at": "177:1",
+  "kind": "passage",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "וב' פאצוליטו\"ס",
+  "freimann": "ב' פאצוליטום",
+  "at": "177:6",
+  "kind": "passage",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "ואחד משלי",
+  "freimann": "וא' מעלי",
+  "at": "177:6",
+  "kind": "passage",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "פאצוליטו אחר חשוב. היסטונ' כסף שנתן לי סי' ביבאנטי? ומסרתי לה באקראנ' כסף וב' פוזאדאם כסף וב' לדרך סכין ונארפו מחושקים. וסל של הנחשת וקאנוקיאלי. והקאנאבימיקה.",
+  "at": "177:7",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "שאר דברים כהנה וכהנה:",
+  "freimann": "",
+  "at": "177:9",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "117",
+  "score": 0
+ },
+ {
+  "1885": "יום כ\"ח",
+  "freimann": "",
+  "at": "177:12",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "118",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ז' שבת שלנו בשמחה הודו לה' כי טוב כליח. אלול א' וילך",
+  "at": "177:12",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "118",
+  "score": 0
+ },
+ {
+  "1885": "מפיסא",
+  "freimann": "",
+  "at": "177:13",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "118",
+  "score": 0
+ },
+ {
+  "1885": "ובא",
+  "freimann": "ובאיסטאניו בא",
+  "at": "177:13",
+  "kind": "passage",
+  "part": 9,
+  "para": "118",
+  "score": 0
+ },
+ {
+  "1885": "פראנקי\"ס הי\"ו. ובלילה",
+  "freimann": "פראנקום ומסרתי לזקן העתק הכתב ששלח לי לבייאונה והתלונן בכתבו לאמשט' שלא שלחתיה שהיא לימרה די קאמבייו והודעתיו שהיא חספא בעלמא וביקרתי איזה ביקורים ונם באו אלי לבקר איזה אהובים בכבוד גדול ת\"ל. אלול ב' בלילה",
+  "at": "177:16",
+  "kind": "passage",
+  "part": 9,
+  "para": "118",
+  "score": 0
+ },
+ {
+  "1885": "היא שנת תקל\"ט. ביום ז'",
+  "freimann": "ד'",
+  "at": "177:28",
+  "kind": "passage",
+  "part": 9,
+  "para": "119",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "בביתה",
+  "at": "177:29",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "119",
+  "score": 0
+ },
+ {
+  "1885": "ובמזל צו\"ע",
+  "freimann": "ומול צומח ועולה",
+  "at": "177:30",
+  "kind": "passage",
+  "part": 9,
+  "para": "119",
+  "score": 0
+ },
+ {
+  "1885": "שנת תקמ\"ג י\"ב",
+  "freimann": "",
+  "at": "178:18",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "ויצא יום א' נסעו בני ובנו הי\"ו לפלורינציא לש'. כסלו וישלח יום א' בא לי כתב מידידי בני הגדול יצ\"ו הנז' מעיר פלורינציא שמוכן ליסע למודונא ה' יוליכהו לש' ויצליחהו בכל כי\"ר. כסלו יום ב'",
+  "at": "178:18",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "מטראבליס ומינה ידעתי",
+  "freimann": "ממראבלום זמנה",
+  "at": "178:21",
+  "kind": "passage",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "מן הספינה",
+  "freimann": "מהספינה",
+  "at": "178:22",
+  "kind": "passage",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "שנה זו",
+  "freimann": "הלכ\"ט כל\"ח. כסלו יום ד' סמוך לערב נפלו מים רותחין על ידי חימנית והייתי בצער כמו ד' שעות ואח\"ך נח ושקט הכאב הלכ\"ט כל\"ח. אלול",
+  "at": "178:23",
+  "kind": "passage",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "מחדש אלול",
+  "freimann": "",
+  "at": "178:26",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "הג'",
+  "freimann": "",
+  "at": "178:27",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "הנ'",
+  "at": "178:27",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "120",
+  "score": 0
+ },
+ {
+  "1885": "שנת התקמ\"ה",
+  "freimann": "",
+  "at": "179:13",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "121",
+  "score": 0
+ },
+ {
+  "1885": "והיה לי",
+  "freimann": "אצל סי' אשחר\"י והי\"ל",
+  "at": "179:13",
+  "kind": "passage",
+  "part": 9,
+  "para": "121",
+  "score": 0
+ },
+ {
+  "1885": "ט'",
+  "freimann": "",
+  "at": "179:17",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "121",
+  "score": 0
+ },
+ {
+  "1885": "משורש די אלטיאה",
+  "freimann": "משרש דילאלטיאת",
+  "at": "179:22",
+  "kind": "passage",
+  "part": 9,
+  "para": "121",
+  "score": 0
+ },
+ {
+  "1885": "אלאייולים הי\"ו וטפס",
+  "freimann": "אצאייולים הרי וטפם",
+  "at": "179:27",
+  "kind": "passage",
+  "part": 9,
+  "para": "122",
+  "score": 0
+ },
+ {
+  "1885": "",
+  "freimann": "לבא אצלי",
+  "at": "179:30",
+  "kind": "only in Freimann",
+  "part": 9,
+  "para": "122",
+  "score": 0
+ },
+ {
+  "1885": "ליכנס אצלי",
+  "freimann": "",
+  "at": "179:30",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "122",
+  "score": 0
+ },
+ {
+  "1885": "קדושה וברכו. ויום",
+  "freimann": "וקדושה נימן יום",
+  "at": "179:31",
+  "kind": "passage",
+  "part": 9,
+  "para": "122",
+  "score": 0
+ },
+ {
+  "1885": "בכתף",
+  "freimann": "כשאמרו וברכו נשמת",
+  "at": "179:32",
+  "kind": "passage",
+  "part": 9,
+  "para": "122",
+  "score": 0
+ },
+ {
+  "1885": "ח\"י",
+  "freimann": "",
+  "at": "179:36",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "ג' בתחלת",
+  "freimann": "נ' בתחילת",
+  "at": "179:36",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "בה\"ש",
+  "freimann": "בין השמשות",
+  "at": "179:36",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "יו\"ד",
+  "freimann": "יום ד'",
+  "at": "180:1",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "וביו\"ד",
+  "freimann": "וביום ד'",
+  "at": "180:1",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "שלא כזה",
+  "freimann": "הלאנג'\"ה",
+  "at": "180:2",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "כל\"ח",
+  "freimann": "",
+  "at": "180:4",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "שנת תקמ\"ה כ\"ו",
+  "freimann": "",
+  "at": "180:5",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "ברכתי",
+  "freimann": "מש-ק אמרו חג הלכתי לערבית וחזר החולי למקומו וכל הלילה אני בצער ישנתי בחצות וקמתי אחר שעה וחצי והייתי מצטער עד הבקר. וגם היום מחצות ואילך הייתי בצער גדול עד ג' או ד' שעות מהלילה. ניסן כשישנתי סמוך לחצות ישנתי עד הבקר תלי\"ת וביום נחתי מתוקף הצער ה' יגמור לטובה לעבודתו וליראתו. ניסן יום ד' בבקר בירכתי",
+  "at": "180:6",
+  "kind": "passage",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ },
+ {
+  "1885": "התקי\"ז. שנת תקנ\"ג י\"ד אב חליתי מאד ומ' יום לא התפללתי בישיבה. ועברתי צרות הרבה וע\"פ הנס התעניתי כפור הודו לה' כי טוב כי לעולם חסדו:",
+  "freimann": "",
+  "at": "180:11",
+  "kind": "only in 1885",
+  "part": 9,
+  "para": "123",
+  "score": 0
+ }
+]
