@@ -264,42 +264,55 @@ abbreviations are left as printed.</p>
     return len(he_paras)
 
 
+def toc_html(complete, full_rows):
+    """The contents, in the shared layout (openseforim-site/tools/toc.py): the full diary by journey, then the
+    1885 printing (closed), with the indexes and the 1885 front matter apart."""
+    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+    import toc
+    groups = []
+    if full_rows:
+        secs = {}
+        for n, f, pt, a, b, k in full_rows:
+            label, _, title = pt["title"].partition(": ")
+            if not title:
+                label, title = "", pt["title"]
+            label = {"First journey": "First journey, 1753–58", "Second journey": "Second journey, 1772–78"}.get(label, label)
+            secs.setdefault(label, []).append({"href": f, "n": n, "title": e(title[0].upper() + title[1:])})
+        groups.append({"title": "The full diary", "desc": "Both journeys, from A. Freimann's edition (1921–34)", "open": True,
+                       "sections": [{"label": l, "items": it} for l, it in secs.items()]})
+    diary = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS) if 1 <= k <= 9]
+    added = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS) if k >= 10]
+    secs = [{"label": "The diary" if added else "", "items": diary}]
+    if added:
+        secs.append({"label": "The editors' additions", "items": added})
+    groups.append({"title": "The 1885 printing", "open": not full_rows,
+                   "desc": "Part of the second journey, as printed at Przemyśl in 1885, with the editors' additions",
+                   "sections": secs})
+    extras = [("names.html", "Index of people, places and books"), ("words.html", "Index of foreign words"),
+              ("citations.html", "Index of biblical and rabbinic citations")]
+    if 0 in PARTS:
+        extras.append(("part-00.html", "1885 printing: title page, prefaces and the opening"))
+    return toc.render(groups, note=None if complete else "The rest of the 1885 printing is not yet translated.",
+                      extras=("Indexes, and the title page and prefaces of the 1885 printing", extras))
+
+
 def index_page(counts, complete, full_rows=()):
-    rows = "\n".join(
-        f'<tr class="done"><td><a href="part-{k:02d}.html">{k if k else "–"}</a></td><td><a href="part-{k:02d}.html">{e(PARTS[k][0])}</a>: {e(PARTS[k][1])}</td>'
-        f'<td><a href="{ia(scan_list(PARTS[k][2])[0])}" rel="noopener">{shown(PARTS[k][2])}</a></td><td>{counts[k]} paragraphs</td></tr>' for k in sorted(PARTS))
-    page = HEAD.format(title="Ḥida, Ma'agal Tov: Hebrew and English") + f"""<header>
+    page = HEAD.format(title="Ḥida, Ma'agal Tov: Hebrew and English") + f"""<header class="home">
 <h1>Ḥida, <i>Ma'agal Tov</i></h1>
-<p class="sub">The travel diary of Ḥayyim Yosef David Azulai, with an English translation paragraph by paragraph · <span lang="he" dir="rtl">מעגל טוב</span></p>
-<p class="meta">Ḥayyim Yosef David Azulai (the Ḥida, 1724–1806) travelled twice as an emissary of the Jews of Hebron and the
+<p class="sub">The travel diary of the Ḥida, in Hebrew with an English translation · <span lang="he" dir="rtl">מעגל טוב</span></p>
+</header>
+<article>
+<p class="about-link"><a href="background.html">About the book →</a> · <a href="map.html">Map of the journeys →</a></p>
+{toc_html(complete, full_rows)}
+
+<details class="os-edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
+<p>Ḥayyim Yosef David Azulai (the Ḥida, 1724–1806) travelled twice as an emissary of the Jews of Hebron and the
 Land of Israel, in the 1750s and the 1770s, through Egypt, Italy, Germany, Holland, France, England and Tunisia. His diary,
 <i>Ma'agal Tov</i> ("the good circuit"), records the money he raised, the scholars he argued with, the libraries and courts
 he saw, and his own grief and melancholy. It was not printed in his lifetime.</p>
-</header>
-<article>
-{full_section(full_rows)}
-<h2>{"The 1885 printing" if full_rows else "Parts"}</h2>
-<div class="tablewrap">
-<table>
-<tr><th>Part</th><th>Contents</th><th>Scans</th><th>Status</th></tr>
-{rows}
-{"" if complete else f'<tr><td>{max(PARTS) + 1}–</td><td>The rest of the printing</td><td>–76</td><td>OCR only, not checked or translated</td></tr>'}
-</table>
-</div>
-<a class="cta" href="part-01.html">Read part 1, side by side →</a>
-<p>The title page, the two prefaces and the opening of the diary are in the <a href="part-00.html">front matter</a>.</p>
-<p><b><a href="background.html">Background for the reader</a></b>: the Ḥida's missions, Hebron and the emissaries,
-the places he passed through, dates and hours, money, people and titles, travel, books, and the history of the text,
-with a list of further reading.</p>
-<p><b><a href="map.html">Map of the journeys</a></b>: the two missions, 1753–58 and 1772–78, stop by stop on a map,
-with the date of each stop and a link to its paragraph in the full diary.</p>
-<p><b><a href="names.html">Index of people, places and books</a></b>: the Ḥida's family, the rabbis, gevirim and
-noblemen he met, the earlier authors he names, the places, his own works and the other books he read or saw, each with links to the paragraphs.</p>
-<p><b><a href="words.html">Index of foreign words</a></b>: the Italian, Spanish, French, Turkish and Arabic words that the Ḥida writes in Hebrew letters,
-with the Hebrew spelling, the meaning and links to the paragraphs of the full diary.</p>
-<p><b><a href="citations.html">Index of biblical and rabbinic citations</a></b>: the verses and the passages of the Mishnah, the Talmud and the Midrash
-that the Ḥida quotes or plays on in the full diary, in the order of the books.</p>
-
+<p>The full diary follows A. Freimann's edition, <i>Ma'agal Tov ha-Shalem</i> (Berlin 1921, Jerusalem 1934), in its order.
+The 1885 printing has only parts of the second journey, rearranged by its editors; paragraphs of the full diary link to the
+matching 1885 paragraph and back.</p>
 <h2>The Hebrew text</h2>
 <ul>
 <li><b>Base text:</b> the printing of Przemyśl, 1885 (<i>Sefer Ma'agal Tov</i>), which reprints the Livorno printing of 1879 (Eliyahu Ben Amozegh). Its editor, Joseph Shabbetai Farḥi, says in his preface that R. Abraham Ḥai Musafia had seen the autograph in the hands of the Ḥida's grandson in Ancona, and came to Livorno with his extracts in Tammuz 5627 (1867). It holds
@@ -333,32 +346,13 @@ paragraph by paragraph. Freimann's notes and introduction are not reproduced. In
 <li>English: B. Cymerman, <i>The Diaries of Rabbi Ha'im Yosef David Azulai</i> (Jerusalem, 1997), in copyright.</li>
 <li>French: <i>Les voyageurs juifs du XVIIIe siècle</i> (1997), in copyright.</li>
 </ul>
+</details>
 </article>
 </body>
 </html>
 """
     (DOCS / "index.html").write_text(page, encoding="utf-8")
     print("wrote docs/index.html")
-
-
-def full_section(full_rows):
-    """The index rows of the full diary (Freimann's edition), or nothing while none is translated."""
-    if not full_rows:
-        return ""
-    rows = "\n".join(
-        f'<tr class="done"><td><a href="{f}">{n}</a></td><td><a href="{f}">{e(pt["title"])}</a>: {e(pt["subtitle"])}</td>'
-        f'<td>{a}–{b}</td><td>{k} paragraphs</td></tr>' for n, f, pt, a, b, k in full_rows)
-    return f"""<h2>The full diary</h2>
-<p>Both journeys, 1753–58 and 1772–78, from A. Freimann's edition, <i>Ma'agal Tov ha-Shalem</i> (Berlin 1921, Jerusalem 1934),
-in its order. The 1885 printing below has only parts of the second journey, rearranged by its editors; rows of the full diary
-link to the matching 1885 paragraph and back.</p>
-<div class="tablewrap">
-<table>
-<tr><th>Part</th><th>Contents</th><th>Freimann pp.</th><th>Status</th></tr>
-{rows}
-</table>
-</div>
-<a class="cta" href="full-01.html">Read the full diary from the start →</a>"""
 
 
 def work_json():
