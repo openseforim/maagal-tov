@@ -2,7 +2,7 @@
   "title": "Ḥida, Ma'agal Tov: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The Ḥida's travel diary as an emissary of the Land of Israel, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.</p><p>Read online: <a href=\"https://openseforim.org/maagal-tov/\">https://openseforim.org/maagal-tov/</a></p>",
+  "description": "<p>The Ḥida's travel diary as an emissary of the Land of Israel, with an English translation paragraph by paragraph.</p><p>Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scans of both editions.</p><p>Read online: <a href=\"https://openseforim.org/maagal-tov/\">https://openseforim.org/maagal-tov/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -25,7 +25,7 @@
       "resource_type": "publication-other"
     },
     {
-      "identifier": "https://archive.org/details/maagaltob00azul",
+      "identifier": "https://www.nli.org.il/he/books/NNL_ALEPH990011568950205171/NLI",
       "relation": "isDerivedFrom",
       "resource_type": "publication-book"
     }
