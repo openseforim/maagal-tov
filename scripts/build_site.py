@@ -303,7 +303,7 @@ def index_page(counts, complete, full_rows=()):
 <p class="sub">The travel diary of the Ḥida, in Hebrew with an English translation · <span lang="he" dir="rtl">מעגל טוב</span></p>
 </header>
 <article>
-<p class="about-link"><a href="background.html">About the book →</a> · <a href="map.html">Map of the journeys →</a></p>
+<p class="about-link"><a href="background.html">Background for the reader →</a> · <a href="map.html">Map of the journeys →</a></p>
 {toc_html(complete, full_rows)}
 
 <details class="os-edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
