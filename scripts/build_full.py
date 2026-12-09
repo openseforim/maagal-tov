@@ -14,6 +14,10 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+seg_hash, seg_split = oslib.seg_hash, oslib.seg_split
+
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 FR = ROOT / "data" / "fr"
@@ -108,16 +112,6 @@ def fmt_he(text):
     out = e(text, quote=False)
     return FR_PAGE.sub(lambda m: f'<a class="scanlink" href="{FR_SCAN}" rel="noopener" title="Freimann p. {m.group(1)}: '
                        f'the scan is at the National Library of Israel">p. {m.group(1)}</a>', out)
-
-
-def seg_hash(s):
-    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
-
-
-def seg_split(text, cuts):
-    """The sentence pieces of a row at the cut positions of data/seg/full-NN.seg.json (scripts/seg_align.py)."""
-    b = [0] + cuts + [len(text)]
-    return [text[b[i]:b[i + 1]].strip() for i in range(len(b) - 1)]
 
 
 def part_groups(paras):

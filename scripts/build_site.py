@@ -103,35 +103,10 @@ PARTS = {
          "72–77"),
 }
 
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/reader.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
-
-
-def read_blocks(path):
-    blocks, cur = [], []
-    for raw in path.read_text(encoding="utf-8").split("\n"):
-        line = raw.strip()
-        if line:
-            cur.append(line)
-        elif cur:
-            blocks.append(" ".join(cur))
-            cur = []
-    if cur:
-        blocks.append(" ".join(cur))
-    return blocks
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD = oslib.HEAD_OWN_CSS
+read_blocks = oslib.read_blocks
 
 
 def fmt_en(text):
@@ -372,7 +347,7 @@ def work_json():
         "doi": "10.5281/zenodo.24502156",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
     }
-    (DOCS / "work.json").write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    oslib.work_json(DOCS, w)
 
 
 def background_page():
@@ -601,8 +576,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    import subprocess
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), "maagal-tov", str(DOCS)], check=True)
+    oslib.postbuild("maagal-tov", DOCS)
