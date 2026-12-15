@@ -1,17 +1,18 @@
 # Ḥida, *Ma'agal Tov*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/maagal-tov/>
-
 Ḥayyim Yosef David Azulai (the Ḥida, 1724–1806) travelled twice as an emissary of the Jews of Hebron and the Land of
 Israel, through Egypt, Italy, Germany, Holland, France, England and Tunisia. His diary, *Ma'agal Tov*, records the
 money he raised, the scholars he argued with, the libraries and courts he saw, and his own grief and melancholy.
 This repository holds a Hebrew text checked against the scan, an English translation paragraph by paragraph, and the
 scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/maagal-tov](https://openseforim.org/maagal-tov/)**
+
+- **Status:** Complete · both journeys (Freimann) and the 1885 printing
+- **Cite:** Ḥayyim Yosef David Azulai, *Ma'agal Tov*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/maagal-tov/>. DOI: [10.5281/zenodo.24502156](https://doi.org/10.5281/zenodo.24502156)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/maagal-tov/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -103,3 +104,10 @@ Build: `py -3.13 -I scripts/build_site.py` (then the Open Seforim post-build run
 ## Licence
 
 Texts, translation and data: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `LICENSE`).
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
