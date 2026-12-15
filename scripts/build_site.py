@@ -103,8 +103,7 @@ PARTS = {
          "72–77"),
 }
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD_OWN_CSS
 read_blocks = oslib.read_blocks
 
@@ -241,10 +240,9 @@ abbreviations are left as printed.</p>
 
 
 def toc_html(complete, full_rows):
-    """The contents, in the shared layout (openseforim-site/tools/toc.py): the full diary by journey, then the
+    """The contents, in the shared layout (oskit.toc, the build kit): the full diary by journey, then the
     1885 printing (closed), with the indexes and the 1885 front matter apart."""
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     groups = []
     if full_rows:
         secs = {}
