@@ -204,7 +204,7 @@ def build(head_html, roman):
         pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
         note_rows = "\n".join(
             f'<li id="n{k}"><a href="#r{k}">{note_label(k, v)}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-            f' — {e(v["note"], quote=False)}</li>' for k, v in notes)
+            f' — {re.sub(r"\*([^*\n]+)\*", r"<i>\1</i>", e(v["note"], quote=False))}</li>' for k, v in notes)
         page = head_html.format(title=f"{e(part['title'])} — Ḥida, Ma'agal Tov, the full diary") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · {nm(num)}</span>{pn}</nav>
 <p class="title-he" lang="he" dir="rtl">מעגל טוב השלם</p>
