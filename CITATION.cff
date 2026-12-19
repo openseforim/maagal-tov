@@ -9,10 +9,18 @@ abstract: "The Ḥida's travel diary as an emissary of the Land of Israel, with 
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/maagal-tov/"
 repository-code: "https://github.com/openseforim/maagal-tov"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Hayyim Yosef David Azulai"
+  - "Hida"
+  - "travel diary"
+  - "emissaries of the Land of Israel"
+  - "18th century"
 doi: "10.5281/zenodo.24502156"
