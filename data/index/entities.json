@@ -2418,6 +2418,7 @@
   "name": "Rashba",
   "patterns": [
    "Rashba(?!tz)",
+   "Solomon ibn Adret",
    "R\\. Solomon ben Adret"
   ]
  },
@@ -5350,6 +5351,7 @@
   "name": "The Rif (Isaac Alfasi)",
   "patterns": [
    "(?<=the )Rif",
+   "(?<!Isaac )Alfasi",
    "Rif"
   ],
   "desc": "His Halakhot are the pattern for the Ramban's rulings that the Ḥida saw in Reggio."
@@ -5361,7 +5363,8 @@
   "patterns": [
    "Ramban",
    "Ramban(?:'s)?",
-   "Naḥmanides"
+   "Naḥmanides",
+   "Nahmanides"
   ],
   "desc": "The Ḥida saw his rulings on Nedarim and Bekhorot in manuscript in Reggio."
  },
@@ -11787,7 +11790,8 @@
   "type": "book",
   "name": "Semag (Sefer Mitzvot Gadol)",
   "patterns": [
-   "(?<!Kitzur )Semag"
+   "(?<!Kitzur )Semag",
+   "Sefer Mitzvot Gadol"
   ]
  },
  {
