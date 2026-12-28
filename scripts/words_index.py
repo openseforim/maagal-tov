@@ -103,7 +103,10 @@ def collect(paras, cur=None):
     """{word: {"hits": [(no, anchor)], "he": Counter-like dict, "mean": dict}}"""
     words = {}
     for p in paras:
-        for m in GLOSS.finditer(p.get("en", "")):
+        # also the form of the rule of 23-Dec-2026, "piatta [flat boat]", for a word that words.json has with its "form"
+        swapped = [m for k, c in (cur or {}).items() if isinstance(c, dict) and c.get("form")
+                   for m in re.finditer(rf"(?<=\b{re.escape(c['form'])} \[)({re.escape(k)})(?=\])", p.get("en", ""))]
+        for m in [*GLOSS.finditer(p.get("en", "")), *swapped]:
             g = m.group(1).strip()
             if g in STOP or " or " in g or g.startswith(("the ", "a ", "an ", "in ", "of ", "so ", "as ", "for ", "that ", "with ")):
                 continue
